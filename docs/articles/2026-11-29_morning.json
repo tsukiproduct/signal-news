@@ -1,0 +1,111 @@
+{
+  "id": "2026-11-29_morning-gemini-api-gpt6-protein-design",
+  "file_key": "2026-11-29_morning",
+  "date": "2026-11-29",
+  "generated_at": "2026-11-28T18:35:38.119437+00:00",
+  "title": "Gemini API機能拡充とGPT-6タンパク質設計",
+  "slug": "gemini-api-gpt6-protein-design",
+  "summary": "Gemini APIにGenie 4等新機能、GPT-6がタンパク質設計で実験的成果",
+  "tags": [
+    "Gemini API",
+    "GPT-6",
+    "タンパク質設計",
+    "AI開発",
+    "エージェント"
+  ],
+  "sections": [
+    {
+      "type": "overview",
+      "heading": "今日のAI概観",
+      "body": "GoogleがGemini APIにGenie 4、ファイルスライシング、ツール検索の3機能を追加し、開発者向け機能を大幅拡充した。一方、OpenAIはGPT-6モデルがタンパク質構造・配列設計で実験的検証をクリアしたと発表。生成AIがコード生成・推論を通じて実世界の科学課題へ踏み込む流れが加速している。"
+    },
+    {
+      "type": "deep_dive",
+      "heading": "注目トピック詳説",
+      "body": "Gemini APIの更新はエージェント開発の実用性を高める3点セットだ。Genie 4は720pインタラクティブワールドとネイティブオーディオ、リアルタイム制御をAPI経由で可能にし、シミュレーション・ゲーム・ロボティクス用途の幅を広げる。ファイルスライシングは巨大ドキュメントから必要範囲のみをモデルに渡せるため、トークン消費とレイテンシを抑制し、Office形式ネイティブ対応で前処理コストも削減する。ツール検索は数百関数を登録してもプロンプトに全定義を含めず、必要時のみ動的取得する仕組みで、大規模エージェントのコンテキスト圧迫を解消する。これらはVertex AIとAI Studio両方でプレビュー提供中。\n\nGPT-6のタンパク質設計は、モデルが推論とコード生成を組み合わせて5標的への結合タンパク質を設計し、湿式実験で結合が確認された点が意義深い。従来の専用ツール（AlphaFold等）と異なり、汎用LLMが設計から検証コード生成まで一貫して行えたことで、科学発見プロセスへのLLM統合が一段進んだ。論文・コード公開予定とのことで、再現性検証が待たれる。",
+      "source_title": "Genie 4 is now available on the Gemini API / GPT-6 models demonstrate intrinsic protein-design capabilities",
+      "source_url": "https://blog.google/innovation-and-ai/technology/developers-tools/genie-4-in-gemini-api/"
+    },
+    {
+      "type": "imagevideo",
+      "heading": "画像・動画生成AIの最前線",
+      "body": "Genie 4は720p解像度のインタラクティブワールド生成をAPI化し、リアルタイム制御・ネイティブオーディオ同期に対応。従来の動画生成が一方向の出力だったのに対し、ユーザー操作に応じて環境が動的に変化する「遊べる動画」をプログラマブルに構築可能になった。ゲームプロトタイピング、ロボットシミュレーション、教育コンテンツへの応用が想定される。詳細仕様・料金・利用上限は公式ドキュメントで確認必要。",
+      "source_title": "Genie 4 is now available on the Gemini API",
+      "source_url": "https://blog.google/innovation-and-ai/technology/developers-tools/genie-4-in-gemini-api/"
+    },
+    {
+      "type": "prompt_of_day",
+      "heading": "今日のプロンプト",
+      "prompt_title": "API設計レビュー",
+      "prompt_body": "あなたはシニアAPI設計者です。以下のOpenAPI仕様をレビューし、エラー処理・バージョニング・レート制限・認証の観点で改善案を3つ提示してください。出力はMarkdown表形式で。\n\n[ここにOpenAPI YAML/JSONを貼り付け]",
+      "prompt_usecase": "新規API設計時や既存APIの技術的負債洗い出しに。Geminiのファイルスライシングで巨大仕様書の関連部分のみ渡せばトークン節約可能。",
+      "prompt_source": "https://blog.google/innovation-and-ai/technology/developers-tools/file-slicing-controls/"
+    },
+    {
+      "type": "wow",
+      "heading": "これはすごい！今週のバイラル",
+      "body": "GPT-6が専用ツールなしでタンパク質設計→湿式実験検証まで完遂。HackerNewsでも「汎用LLMが湿式実験をパスした初事例では」と議論沸騰。再現性・汎化性・安全性（悪用リスク）の三点が今後の焦点。OpenAIは責任ある公開プロセスを強調しており、コミュニティ検証を経て詳細公開予定。",
+      "source_title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
+      "source_url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities"
+    },
+    {
+      "type": "practical",
+      "heading": "実践：ビジネスへの応用",
+      "body": "Gemini APIの新機能群は、社内ドキュメント検索・問い合わせ対応エージェントの実装ハードルを下げる。ファイルスライシングで契約書・マニュアル等の大量PDF/Officeから条項のみ抽出し、ツール検索で社内システムAPI（人事・経理・CRM）を数百登録してもプロンプト肥大化せず運用可能。Genie 4は現場作業のシミュレーション動画を対話的に作成し、研修・安全教育に転用できる。まずはAI Studioで少量データ・少数ツールからPoCを回し、トークン消費・レイテンシ・コストを実測してからスケールするのが現実的。Vertex AI移行時のIAM・VPC設定も並行検討推奨。料金・SLA・データ居住地は契約前に公式確認必須。"
+    },
+    {
+      "type": "weekly_watch",
+      "heading": "今週注目すべきこと",
+      "body": "Gemini APIの3機能がGA移行する時期と価格体系。ツール検索の認証・認可モデル（OAuth/OIDC連携等）の詳細。GPT-6タンパク質設計の論文・コード公開と、コミュニティ再現実験の成否。AlphaFold 3等専用モデルとのベンチマーク比較。datasette-charts等OSSプラグイン生態系の拡張性がデータ可視化ワークフローにどう組み込まれるか。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Genie 4 is now available on the Gemini API.",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/genie-4-in-gemini-api/",
+      "source": "Google Developers",
+      "category": "Tech"
+    },
+    {
+      "title": "Introducing file slicing controls in the Gemini API",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/file-slicing-controls/",
+      "source": "Google Developers",
+      "category": "Tech"
+    },
+    {
+      "title": "Introducing Tool Retrieval in the Gemini API",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval/",
+      "source": "Google Developers",
+      "category": "Tech"
+    },
+    {
+      "title": "AI原稿作成のやり方を解説！種類別プロンプト例とおすすめツール6選",
+      "url": "https://ainow.ai/2026/11/27/278565/?utm_source=rss&utm_medium=rss&utm_campaign=ai%25e5%258e%259f%25e7%25a8%25bf%25e4%25bd%259c%25e6%2588%2590%25e3%2581%25ae%25e3%2582%2584%25e3%2582%258a%25e6%2596%25b9%25e3%2582%2592%25e8%25a7%25a3%25e8%25aa%25ac%25ef%25bc%2581%25e7%25a8%25ae%25e9%25a1%259e%25e5%2588%25a5%25e3%2583%2597%25e3%2583%25ad%25e3%2583%25b3%25e3%2583%2597%25e3%2583%2588%25e4%25be%258b%25e3%2581%25a8",
+      "source": "AINOW",
+      "category": "AI"
+    },
+    {
+      "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
+      "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
+      "source": "OpenAI Blog",
+      "category": "Research"
+    },
+    {
+      "title": "datasette-charts 0.4a0",
+      "url": "https://simonwillison.net/2026/Nov/27/datasette-charts/",
+      "source": "Simon Willison",
+      "category": "Prompts"
+    }
+  ],
+  "affiliate": {
+    "label": "AIを学ぶための入門書セレクション",
+    "url": "https://www.amazon.co.jp/s?k=人工知能+機械学習+入門&tag=tsukiproduct-22",
+    "cta": "Amazon で探す →",
+    "disclosure": "※本リンクはアフィリエイトリンクです（PR）"
+  },
+  "legal": {
+    "ai_disclosure": "この記事はAI（OpenRouter経由のオープンソースLLM）が生成したコンテンツを含みます。",
+    "editorial_note": "事実関係は参照元記事をご確認ください。",
+    "copyright_note": "引用部分の著作権は各原著作者に帰属します。"
+  }
+}

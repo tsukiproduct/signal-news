@@ -1,6 +1,21 @@
 {
   "articles": [
     {
+      "id": "2026-11-29_morning-gemini-api-gpt6-protein-design",
+      "date": "2026-11-29",
+      "file_key": "2026-11-29_morning",
+      "title": "Gemini API機能拡充とGPT-6タンパク質設計",
+      "summary": "Gemini APIにGenie 4等新機能、GPT-6がタンパク質設計で実験的成果",
+      "tags": [
+        "Gemini API",
+        "GPT-6",
+        "タンパク質設計",
+        "AI開発",
+        "エージェント"
+      ],
+      "slug": "gemini-api-gpt6-protein-design"
+    },
+    {
       "id": "2026-11-28_morning-gemini-file-slicing-and-ai-regulation",
       "date": "2026-11-28",
       "file_key": "2026-11-28_morning",
@@ -412,20 +427,7 @@
         "プロンプトエンジニアリング"
       ],
       "slug": "ai-ecosystem-diversification-2026"
-    },
-    {
-      "id": "2026-10-17_morning-ai-academic-tools-models",
-      "date": "2026-10-17",
-      "file_key": "2026-10-17_morning",
-      "title": "AI学術ツールと最新モデル解説",
-      "summary": "学術研究向けGPT-Rosalind導入とCloudflare Workers AI更新を解説",
-      "tags": [
-        "学術AI",
-        "Cloudflare",
-        "教育"
-      ],
-      "slug": "ai-academic-tools-models"
     }
   ],
-  "updated_at": "2026-11-27T19:42:48.587177+00:00"
+  "updated_at": "2026-11-28T18:35:38.120139+00:00"
 }
