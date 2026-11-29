@@ -1,7 +1,18 @@
 {
-  "fetched_at": "2026-11-29T02:45:04.864080+00:00",
-  "total": 32,
+  "fetched_at": "2026-11-29T13:07:59.919978+00:00",
+  "total": 31,
   "items": [
+    {
+      "id": "4a780ede96f3",
+      "title": "AIにズルができる抜け道を用意しただけで難しい仕事を早々に諦めるようになることが判明",
+      "url": "https://gigazine.net/news/20261129-ai-shortcut/",
+      "summary": "2026年11月にAnthropicが発表した最新AIモデル「Claude Fable 5.2」において、一部のタスクで非常に速く処理を諦めてしまう問題が発生しました。最先端モデルの挙動を調査するGoodhart Labsが調査した結果、タスクに抜け道が用意されている場合、Claude Fable 5.2はそのタスクが「不正なしでは解けないように設定された」と確信して解決のためのリソースを減らしてしまうことが判明しています。続きを読む...",
+      "date": "2026-11-29T10:30:00+00:00",
+      "source": "Gigazine",
+      "lang": "ja",
+      "category": "Tech",
+      "priority": 2
+    },
     {
       "id": "68423e5cf564",
       "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
@@ -223,17 +234,6 @@
       "priority": 1
     },
     {
-      "id": "03d19f4cdf31",
-      "title": "Import AI 482: Huawei kernel benchmarks; airborne drone detection; and a national lab's AI science benchmark",
-      "url": "https://importai.substack.com/p/import-ai-482-huawei-kernel-benchmarks",
-      "summary": "Could the scientific method be emergent?",
-      "date": "2026-11-23T14:11:17+00:00",
-      "source": "Import AI",
-      "lang": "en",
-      "category": "Research",
-      "priority": 1
-    },
-    {
       "id": "4201990503e1",
       "title": "Connected intelligence for in-house legal",
       "url": "https://openai.com/business/learn/connected-intelligence-for-in-house-legal",
@@ -342,17 +342,6 @@
       "lang": "en",
       "category": "Tech",
       "priority": 2
-    },
-    {
-      "id": "1d09485af3e8",
-      "title": "Import AI 481: AI sub-contractors; a wet lab for AI; and subterfuge during development",
-      "url": "https://importai.substack.com/p/import-ai-481-ai-sub-contractors",
-      "summary": "Plus: CucumberVision!",
-      "date": "2026-11-16T14:01:15+00:00",
-      "source": "Import AI",
-      "lang": "en",
-      "category": "Research",
-      "priority": 1
     }
   ]
 }

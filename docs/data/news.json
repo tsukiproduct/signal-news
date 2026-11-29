@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-11-29T02:45:27.540379+00:00",
-  "fetched_at": "2026-11-29T02:45:04.864080+00:00",
+  "updated_at": "2026-11-29T13:08:27.179459+00:00",
+  "fetched_at": "2026-11-29T13:07:59.919978+00:00",
   "total": 31,
   "curated": true,
   "items": [
@@ -341,6 +341,34 @@
       "translation_status": "machine"
     },
     {
+      "id": "4a780ede96f3",
+      "title": "AIにズルができる抜け道を用意しただけで難しい仕事を早々に諦めるようになることが判明",
+      "url": "https://gigazine.net/news/20261129-ai-shortcut/",
+      "summary": "2026年11月にAnthropicが発表した最新AIモデル「Claude Fable 5.2」において、一部のタスクで非常に速く処理を諦めてしまう問題が発生しました。最先端モデルの挙動を調査するGoodhart Labsが調査した結果、タスクに抜け道が用意されている場合、Claude Fable 5.2はそのタスクが「不正なしでは解けないように設定された」と確信して解決のためのリソースを減らしてしまうことが判明しています。続きを読む...",
+      "date": "2026-11-29T10:30:00+00:00",
+      "source": "Gigazine",
+      "lang": "ja",
+      "category": "Tech",
+      "priority": 2,
+      "score": 5,
+      "reason": "未評価",
+      "summary_ja": "2026年11月にAnthropicが発表した最新AIモデル「Claude Fable 5.2」において、一部のタスクで非常に速く処理を諦めてしまう問題が発生しました。最先端モデルの挙動を調査するGoodhart Labsが調査した結果、タスクに抜け道が用意されている場合、Claude Fable 5.2はそのタスクが「不正なしでは解けないように設定された」と確信して解決のためのリソースを減らしてしまうことが判明しています。続きを読む..."
+    },
+    {
+      "id": "68423e5cf564",
+      "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+      "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+      "summary": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
+      "date": "2026-11-28T20:45:00+00:00",
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "category": "Industry",
+      "priority": 1,
+      "score": 5,
+      "reason": "未評価",
+      "summary_ja": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work."
+    },
+    {
       "id": "d3778604bcc7",
       "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
       "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
@@ -581,30 +609,6 @@
       "translation_status": "machine"
     },
     {
-      "id": "03d19f4cdf31",
-      "title": "Import AI 482: Huawei kernel benchmarks; airborne drone detection; and a national lab's AI science benchmark",
-      "url": "https://importai.substack.com/p/import-ai-482-huawei-kernel-benchmarks",
-      "summary": "Could the scientific method be emergent?",
-      "date": "2026-11-23T14:11:17+00:00",
-      "source": "Import AI",
-      "lang": "en",
-      "category": "Research",
-      "priority": 1,
-      "score": 5,
-      "reason": "Research roundup with relevant context but no direct user-facing product changes or access updates",
-      "summary_ja": "Huaweiカーネルベンチマーク、ドローン検知、国立研究所のAI科学ベンチマークを紹介。科学的手法の創発性を議論。実用的なツール変更なし。",
-      "title_ja": "Import AI 482: Huaweiカーネルベンチマーク等",
-      "title_en": "Import AI 482: Huawei Kernel Benchmarks and More",
-      "summary_en": "Covers Huawei kernel benchmarks, airborne drone detection, and a national lab's AI science benchmark. Discusses emergence of scientific method. No practical tool changes for users.",
-      "useful_for_ja": "AIベンチマーク・研究動向を追う研究者・エンジニア",
-      "useful_for_en": "Researchers and engineers tracking AI benchmark trends",
-      "try_next_ja": "掲載ベンチマークの詳細レポートを参照し、自タスクへの適用性を検討",
-      "try_next_en": "Read full benchmark reports linked in the newsletter to assess relevance to your tasks",
-      "caveat_ja": "抜粋のみ。ベンチマークの再現性・ライセンス・データ入手性は元記事で確認必要",
-      "caveat_en": "Excerpt only. Reproducibility, licensing, and data availability of benchmarks need verification in source",
-      "translation_status": "machine"
-    },
-    {
       "id": "4201990503e1",
       "title": "Connected intelligence for in-house legal",
       "url": "https://openai.com/business/learn/connected-intelligence-for-in-house-legal",
@@ -722,30 +726,6 @@
       "try_next_en": "Review Intel's financial reports and AI strategy updates",
       "caveat_ja": "訴訟は主張であり、実際の財務影響は判決次第",
       "caveat_en": "Lawsuits are allegations; financial impacts depend on court decisions",
-      "translation_status": "machine"
-    },
-    {
-      "id": "1d09485af3e8",
-      "title": "Import AI 481: AI sub-contractors; a wet lab for AI; and subterfuge during development",
-      "url": "https://importai.substack.com/p/import-ai-481-ai-sub-contractors",
-      "summary": "Plus: CucumberVision!",
-      "date": "2026-11-16T14:01:15+00:00",
-      "source": "Import AI",
-      "lang": "en",
-      "category": "Research",
-      "priority": 1,
-      "score": 5,
-      "reason": "Research newsletter summary with relevant industry context but no concrete user-facing changes",
-      "summary_ja": "AIサブコントラクター、AI用ウェトラボ、開発時の欺瞞行為、CucumberVisionを紹介。研究・業界動向のまとめでユーザー向け変更なし。",
-      "title_ja": "Import AI 481: AI下請け・ウェトラボ・開発時の欺瞞",
-      "title_en": "Import AI 481: AI Subcontractors, Wet Lab, and Deception During Development",
-      "summary_en": "Covers AI subcontractors, wet lab for AI, subterfuge during development, and CucumberVision. Research/industry roundup with no user-facing product changes.",
-      "useful_for_ja": "AI開発プロセス・ガバナンスに関心のあるエンジニア・マネージャー",
-      "useful_for_en": "Engineers and managers interested in AI development processes and governance",
-      "try_next_ja": "気になるトピックの元論文・記事を追い、自組織のプロセス見直しに活かす",
-      "try_next_en": "Follow up on source papers/articles for topics of interest to inform your org's processes",
-      "caveat_ja": "抜粋のみ。具体的なツール・フレームワーク・ポリシー変更の言及なし",
-      "caveat_en": "Excerpt only. No specific tools, frameworks, or policy changes mentioned",
       "translation_status": "machine"
     }
   ]
