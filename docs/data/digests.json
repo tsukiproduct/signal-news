@@ -1,6 +1,21 @@
 {
   "articles": [
     {
+      "id": "2026-11-30_morning-gemini-api-genie4-tool-retrieval",
+      "date": "2026-11-30",
+      "file_key": "2026-11-30_morning",
+      "title": "Gemini APIに新機能、Genie 4とツール検索が登場",
+      "summary": "Gemini APIにGenie 4、ファイルスライシング、ツール検索が追加。開発者向け機能拡充。",
+      "tags": [
+        "Gemini API",
+        "Genie 4",
+        "ツール検索",
+        "ファイル処理",
+        "AI開発"
+      ],
+      "slug": "gemini-api-genie4-tool-retrieval"
+    },
+    {
       "id": "2026-11-29_morning-gemini-api-gpt6-protein-design",
       "date": "2026-11-29",
       "file_key": "2026-11-29_morning",
@@ -412,22 +427,7 @@
         "学術研究"
       ],
       "slug": "edge-multimodal-regulated-ai-oct-2026"
-    },
-    {
-      "id": "2026-10-17_evening-ai-ecosystem-diversification-2026",
-      "date": "2026-10-17",
-      "file_key": "2026-10-17_evening",
-      "title": "AIエコシステムの多様化：新規制とツール拡充がビジネスへ波及",
-      "summary": "AppleがAI生成コンテンツの誤用防止ルールを強化し、GPT-Rosalindを通じて学術研究支援が拡大。一方Cloudflare Workers AIでPhiLLCM MiniやClef-omniの新機能追加も進み、プロンプト最適化の手法も注目される。",
-      "tags": [
-        "AI規制",
-        "生成AI",
-        "ツール拡張",
-        "ビジネス応用",
-        "プロンプトエンジニアリング"
-      ],
-      "slug": "ai-ecosystem-diversification-2026"
     }
   ],
-  "updated_at": "2026-11-28T18:35:38.120139+00:00"
+  "updated_at": "2026-11-29T18:56:55.630530+00:00"
 }

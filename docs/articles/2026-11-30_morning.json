@@ -1,0 +1,104 @@
+{
+  "id": "2026-11-30_morning-gemini-api-genie4-tool-retrieval",
+  "file_key": "2026-11-30_morning",
+  "date": "2026-11-30",
+  "generated_at": "2026-11-29T18:56:55.629804+00:00",
+  "title": "Gemini APIに新機能、Genie 4とツール検索が登場",
+  "slug": "gemini-api-genie4-tool-retrieval",
+  "summary": "Gemini APIにGenie 4、ファイルスライシング、ツール検索が追加。開発者向け機能拡充。",
+  "tags": [
+    "Gemini API",
+    "Genie 4",
+    "ツール検索",
+    "ファイル処理",
+    "AI開発"
+  ],
+  "sections": [
+    {
+      "type": "overview",
+      "heading": "今日のAI概観",
+      "body": "GoogleがGemini APIの開発者向け機能を相次いで拡充した。インタラクティブなワールド生成が可能なGenie 4、大容量ファイルの必要箇所のみを指定できるスライシング制御、数百のツールから必要なものを動的に選択するツール検索の3機能がプレビュー含め提供開始された。一方、DeepMindからは新モデル「Gemini 4 Neon」が発表されたが、詳細な性能やアクセス方法、料金、日本での利用可否については原典確認が必要だ。"
+    },
+    {
+      "type": "deep_dive",
+      "heading": "注目トピック詳説",
+      "body": "今回のアップデートで最もインパクトが大きいのは、エージェント開発の実用性を高める3機能の同時提供だ。Genie 4は720p解像度のインタラクティブ環境をリアルタイム制御可能にし、ネイティブオーディオ対応によりマルチモーダルな体験構築の幅が広がる。ファイルスライシングは、Officeファイルのネイティブ対応と合わせて、巨大ドキュメント全体をコンテキストに入れずに済むため、トークン消費とコストの削減に直結する。ツール検索は、数百のツール定義をプロンプトに含めずにエージェントが動的に取得できる仕組みで、コンテキストウィンドウの圧迫を防ぐ。これらはAI StudioとVertex AIの両方で利用可能だが、正式版移行時期や料金体系、利用上限については公式ドキュメントの原典確認が必要だ。",
+      "source_title": "Genie 4 is now available on the Gemini API / Introducing file slicing controls in the Gemini API / Introducing Tool Retrieval in the Gemini API",
+      "source_url": "https://blog.google/innovation-and-ai/technology/developers-tools/genie-4-in-gemini-api/"
+    },
+    {
+      "type": "imagevideo",
+      "heading": "画像・動画生成AIの最前線",
+      "body": "Genie 4の720pインタラクティブワールド生成は、静止画や動画生成を超えて、ユーザー操作に応じてリアルタイムに環境が変化する「遊べる動画」に近い体験をAPIで実現する。ネイティブオーディオ対応により、視覚・聴覚の両面で没入感のあるコンテンツ生成が可能になる。ゲームプロトタイピング、シミュレーション、教育教材などへの応用が期待されるが、生成品質やレイテンシ、商用利用条件は原典確認が必要だ。",
+      "source_title": "Genie 4 is now available on the Gemini API",
+      "source_url": "https://blog.google/innovation-and-ai/technology/developers-tools/genie-4-in-gemini-api/"
+    },
+    {
+      "type": "prompt_of_day",
+      "heading": "今日のプロンプト",
+      "prompt_title": "大量ドキュメントから必要箇所を抽出",
+      "prompt_body": "あなたは文書解析エージェントです。与えられた大量のドキュメント群から、ユーザーの質問に関連するセクションのみをファイルスライシング機能で特定し、要約して回答してください。無関係なページは読み込まないでください。",
+      "prompt_usecase": "Gemini APIのファイルスライシング機能を活用し、数百ページの仕様書や契約書から必要な条項のみを効率的に抽出する際に使用。トークン節約と精度向上の両立が狙い。",
+      "prompt_source": "https://blog.google/innovation-and-ai/technology/developers-tools/file-slicing-controls/"
+    },
+    {
+      "type": "practical",
+      "heading": "実践：ビジネスへの応用",
+      "body": "ファイルスライシングとツール検索の組み合わせで、社内ナレッジベース連携エージェントの実用性が大きく向上する。従来は全文ベクトル検索やRAGで対応していたが、Officeファイルをネイティブ解析し、関連ページのみをスライスで指定してツール検索経由で社内システム（CRM、ERP、チケット管理等）を呼び出せば、幻覚リスクを下げつつ実務フローへ組み込める。Genie 4は営業研修や製品デモのシミュレーション環境を低コストで作れる可能性がある。導入時は、Vertex AIのエンタープライズ機能（VPC-SC、CMEK、監査ログ）との兼ね合いでセキュリティ要件を確認し、PoCでトークン消費とレイテンシを実測することを推奨する。"
+    },
+    {
+      "type": "weekly_watch",
+      "heading": "今週注目すべきこと",
+      "body": "Gemini 4 Neonの詳細発表と、今回の3機能がプレビューからGAへ移行するタイミングだ。特にツール検索はエージェントアーキテクチャの標準化を促す可能性があり、LangChainやLlamaIndex等のフレームワーク側の対応も注目される。ファイルスライシングの対応形式拡大（PDF、CAD、医療画像等）と、Genie 4の解像度・フレームレート向上ロードマップも継続ウォッチが必要。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Genie 4 is now available on the Gemini API.",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/genie-4-in-gemini-api/",
+      "source": "Google Developers",
+      "category": "Tech"
+    },
+    {
+      "title": "Introducing file slicing controls in the Gemini API",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/file-slicing-controls/",
+      "source": "Google Developers",
+      "category": "Tech"
+    },
+    {
+      "title": "Introducing Tool Retrieval in the Gemini API",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval/",
+      "source": "Google Developers",
+      "category": "Tech"
+    },
+    {
+      "title": "Introducing Gemini 4 Neon",
+      "url": "https://deepmind.google/blog/introducing-gemini-4-neon/",
+      "source": "Google DeepMind",
+      "category": "Research"
+    },
+    {
+      "title": "AI原稿作成のやり方を解説！種類別プロンプト例とおすすめツール6選",
+      "url": "https://ainow.ai/2026/11/27/278565/?utm_source=rss&utm_medium=rss&utm_campaign=ai%25e5%258e%259f%25e7%25a8%25bf%25e4%25bd%259c%25e6%2588%2590%25e3%2581%25ae%25e3%2582%2584%25e3%2582%258a%25e6%2596%25b9%25e3%2582%2592%25e8%25a7%25a3%25e8%25aa%25ac%25ef%25bc%2581%25e7%25a8%25ae%25e9%25a1%259e%25e5%2588%25a5%25e3%2583%2597%25e3%2583%25ad%25e3%2583%25b3%25e3%2583%2597%25e3%2583%2588%25e4%25be%258b%25e3%2581%25a8",
+      "source": "AINOW",
+      "category": "AI"
+    },
+    {
+      "title": "datasette-charts 0.4a0",
+      "url": "https://simonwillison.net/2026/Nov/27/datasette-charts/",
+      "source": "Simon Willison",
+      "category": "Prompts"
+    }
+  ],
+  "affiliate": {
+    "label": "AIを学ぶための入門書セレクション",
+    "url": "https://www.amazon.co.jp/s?k=人工知能+機械学習+入門&tag=tsukiproduct-22",
+    "cta": "Amazon で探す →",
+    "disclosure": "※本リンクはアフィリエイトリンクです（PR）"
+  },
+  "legal": {
+    "ai_disclosure": "この記事はAI（OpenRouter経由のオープンソースLLM）が生成したコンテンツを含みます。",
+    "editorial_note": "事実関係は参照元記事をご確認ください。",
+    "copyright_note": "引用部分の著作権は各原著作者に帰属します。"
+  }
+}
