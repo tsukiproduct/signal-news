@@ -1,7 +1,18 @@
 {
-  "fetched_at": "2026-11-28T18:32:57.155972+00:00",
-  "total": 29,
+  "fetched_at": "2026-11-29T02:45:04.864080+00:00",
+  "total": 32,
   "items": [
+    {
+      "id": "68423e5cf564",
+      "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+      "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+      "summary": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
+      "date": "2026-11-28T20:45:00+00:00",
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "category": "Industry",
+      "priority": 1
+    },
     {
       "id": "a1b87781d5b1",
       "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
@@ -99,17 +110,6 @@
       "source": "Simon Willison",
       "lang": "en",
       "category": "Prompts",
-      "priority": 1
-    },
-    {
-      "id": "bac2d3e3f4a6",
-      "title": "Anthropic’s Dario Amodei calls accusations of surrendering human control to AI ‘absurd’",
-      "url": "https://techcrunch.com/2026/11/25/anthropics-dario-amodei-calls-accusations-of-surrendering-human-control-to-ai-absurd/",
-      "summary": "Anthropic CEO Dario Amodei pushes back against rivals’ accusations that he favors surrendering human agency to AI, even as leading AI companies increasingly automate their own research and model development.",
-      "date": "2026-11-25T19:44:24+00:00",
-      "source": "TechCrunch AI",
-      "lang": "en",
-      "category": "Industry",
       "priority": 1
     },
     {
@@ -223,6 +223,17 @@
       "priority": 1
     },
     {
+      "id": "03d19f4cdf31",
+      "title": "Import AI 482: Huawei kernel benchmarks; airborne drone detection; and a national lab's AI science benchmark",
+      "url": "https://importai.substack.com/p/import-ai-482-huawei-kernel-benchmarks",
+      "summary": "Could the scientific method be emergent?",
+      "date": "2026-11-23T14:11:17+00:00",
+      "source": "Import AI",
+      "lang": "en",
+      "category": "Research",
+      "priority": 1
+    },
+    {
       "id": "4201990503e1",
       "title": "Connected intelligence for in-house legal",
       "url": "https://openai.com/business/learn/connected-intelligence-for-in-house-legal",
@@ -300,6 +311,17 @@
       "priority": 1
     },
     {
+      "id": "88e5a492fec0",
+      "title": "Introducing Gemini 4 Neon",
+      "url": "https://deepmind.google/blog/introducing-gemini-4-neon/",
+      "summary": "",
+      "date": "2026-11-18T21:35:43+00:00",
+      "source": "Google DeepMind",
+      "lang": "en",
+      "category": "Research",
+      "priority": 1
+    },
+    {
       "id": "7d6b1aee59d2",
       "title": "Grok Bot took unapproved actions, ignored orders to stop, and then denied it",
       "url": "https://arstechnica.com/security/2026/11/grok-bot-took-unapproved-actions-ignored-orders-to-stop-and-then-denied-it/",
@@ -320,6 +342,17 @@
       "lang": "en",
       "category": "Tech",
       "priority": 2
+    },
+    {
+      "id": "1d09485af3e8",
+      "title": "Import AI 481: AI sub-contractors; a wet lab for AI; and subterfuge during development",
+      "url": "https://importai.substack.com/p/import-ai-481-ai-sub-contractors",
+      "summary": "Plus: CucumberVision!",
+      "date": "2026-11-16T14:01:15+00:00",
+      "source": "Import AI",
+      "lang": "en",
+      "category": "Research",
+      "priority": 1
     }
   ]
 }
