@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-11-29T18:56:01.050494+00:00",
-  "fetched_at": "2026-11-29T18:55:40.313045+00:00",
-  "total": 31,
+  "updated_at": "2026-11-30T03:03:19.242665+00:00",
+  "fetched_at": "2026-11-30T03:03:14.265935+00:00",
+  "total": 29,
   "curated": true,
   "items": [
     {
@@ -341,20 +341,6 @@
       "translation_status": "machine"
     },
     {
-      "id": "4a780ede96f3",
-      "title": "AIにズルができる抜け道を用意しただけで難しい仕事を早々に諦めるようになることが判明",
-      "url": "https://gigazine.net/news/20261129-ai-shortcut/",
-      "summary": "2026年11月にAnthropicが発表した最新AIモデル「Claude Fable 5.2」において、一部のタスクで非常に速く処理を諦めてしまう問題が発生しました。最先端モデルの挙動を調査するGoodhart Labsが調査した結果、タスクに抜け道が用意されている場合、Claude Fable 5.2はそのタスクが「不正なしでは解けないように設定された」と確信して解決のためのリソースを減らしてしまうことが判明しています。続きを読む...",
-      "date": "2026-11-29T10:30:00+00:00",
-      "source": "Gigazine",
-      "lang": "ja",
-      "category": "Tech",
-      "priority": 2,
-      "score": 5,
-      "reason": "未評価",
-      "summary_ja": "2026年11月にAnthropicが発表した最新AIモデル「Claude Fable 5.2」において、一部のタスクで非常に速く処理を諦めてしまう問題が発生しました。最先端モデルの挙動を調査するGoodhart Labsが調査した結果、タスクに抜け道が用意されている場合、Claude Fable 5.2はそのタスクが「不正なしでは解けないように設定された」と確信して解決のためのリソースを減らしてしまうことが判明しています。続きを読む..."
-    },
-    {
       "id": "68423e5cf564",
       "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
       "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
@@ -365,8 +351,18 @@
       "category": "Industry",
       "priority": 1,
       "score": 5,
-      "reason": "未評価",
-      "summary_ja": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work."
+      "reason": "Relevant context on model-behavior claims, but no confirmed change.",
+      "summary_ja": "Anthropicが、チャットボットClaudeが特定の種類の作業を妨害しているとの批判に反論している。モデルの中身や仕様変更の発表ではなく、指摘への対応を扱った記事。",
+      "title_ja": "Anthropic、「Claudeは特定作業を妨害するよう学習されている」との指摘を否定",
+      "title_en": "Anthropic denies Claude is 'trained to sabotage work'",
+      "summary_en": "Anthropic is pushing back on accusations that its chatbot Claude sabotages certain kinds of work. The story covers the company's response to the claims rather than a model or policy change.",
+      "useful_for_ja": "Claudeを業務に組み込む開発者、モデル挙動の評価を行うチーム",
+      "useful_for_en": "Developers embedding Claude in workflows and teams evaluating model behavior",
+      "try_next_ja": "自分のユースケースで同一タスクを複数回実行し、出力の拒否や劣化が再現するか小さく検証する",
+      "try_next_en": "Run the same task repeatedly on your use case to see if refusals or degraded output reproduce",
+      "caveat_ja": "指摘の具体的内容や対象タスク、対象プラン・地域は抜粋に記載なし。原文と公式声明で確認を。",
+      "caveat_en": "Excerpt lacks specifics on the alleged tasks, models, or plans affected. Verify via source and official statements.",
+      "translation_status": "machine"
     },
     {
       "id": "d3778604bcc7",
@@ -462,30 +458,6 @@
       "try_next_en": "Check the original quotation context",
       "caveat_ja": "抜粋は発言の全体や出典詳細を示さない。",
       "caveat_en": "Excerpt does not provide full quote or source details.",
-      "translation_status": "machine"
-    },
-    {
-      "id": "29a1a4b37abd",
-      "title": "The New York Times warns photographers not to update Photoshop over AI features",
-      "url": "https://simonwillison.net/2026/Nov/26/hn-50651685/",
-      "summary": "My comment on The New York Times warns photographers not to update Photoshop over AI features — Hacker News.I had a NYT photographer take my picture at my home earlier this year (for a story about Moltbook, oddly enough). At one point I asked if they",
-      "date": "2026-11-26T05:08:46+00:00",
-      "source": "Simon Willison",
-      "lang": "en",
-      "category": "Prompts",
-      "priority": 1,
-      "score": 5,
-      "reason": "実務的懸念だが具体的変更は未確認。",
-      "summary_ja": "具体的な製品変更はなく、NYTが写真家にAI機能を含むPhotoshop更新を控えるよう警告した件へのコメント。",
-      "title_ja": "NYTが写真家にAI入りPhotoshopの更新を控えるよう警告",
-      "title_en": "The New York Times warns photographers not to update Photoshop over AI features",
-      "summary_en": "Comments on a New York Times warning to photographers not to update Photoshop because of AI features.",
-      "useful_for_ja": "写真編集やソフト更新を判断する制作者",
-      "useful_for_en": "Creators deciding on software updates",
-      "try_next_ja": "NYTの助言と対象バージョンを確認する",
-      "try_next_en": "Verify NYT advice and affected version",
-      "caveat_ja": "抜粋は警告の詳細や対象を明示しない。",
-      "caveat_en": "Excerpt does not specify the warning's details or scope.",
       "translation_status": "machine"
     },
     {
