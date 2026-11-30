@@ -1,6 +1,19 @@
 {
   "articles": [
     {
+      "id": "2026-12-01_morning-gemini-api-genie4-tool-retrieval-privacy",
+      "date": "2026-12-01",
+      "file_key": "2026-12-01_morning",
+      "title": "Gemini APIにGenie 4、エージェント向け制御も追加",
+      "summary": "Gemini APIのGenie 4提供開始、ファイルスライシングとTool Retrieval追加、検索履歴のAI学習オプトアウトを整理。",
+      "tags": [
+        "Gemini API",
+        "AIエージェント",
+        "プライバシー設定"
+      ],
+      "slug": "gemini-api-genie4-tool-retrieval-privacy"
+    },
+    {
       "id": "2026-11-30_morning-gemini-api-genie4-tool-retrieval",
       "date": "2026-11-30",
       "file_key": "2026-11-30_morning",
@@ -412,22 +425,7 @@
         "マルチモーダル"
       ],
       "slug": "itau-cloudflare-audio-video-ai"
-    },
-    {
-      "id": "2026-10-18_evening-edge-multimodal-regulated-ai-oct-2026",
-      "date": "2026-10-18",
-      "file_key": "2026-10-18_evening",
-      "title": "エッジマルチモーダルと規制産業のAI実装",
-      "summary": "Cloudflareが音声動画入力対応モデルをエッジ提供、ブラジル大手銀行が全顧客向け生成AI展開、Vercelで新モデル急採用",
-      "tags": [
-        "Cloudflare",
-        "マルチモーダル",
-        "エッジAI",
-        "金融規制",
-        "学術研究"
-      ],
-      "slug": "edge-multimodal-regulated-ai-oct-2026"
     }
   ],
-  "updated_at": "2026-11-29T18:56:55.630530+00:00"
+  "updated_at": "2026-11-30T23:49:15.221035+00:00"
 }

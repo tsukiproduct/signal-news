@@ -1,0 +1,102 @@
+{
+  "id": "2026-12-01_morning-gemini-api-genie4-tool-retrieval-privacy",
+  "file_key": "2026-12-01_morning",
+  "date": "2026-12-01",
+  "generated_at": "2026-11-30T23:49:15.220491+00:00",
+  "title": "Gemini APIにGenie 4、エージェント向け制御も追加",
+  "slug": "gemini-api-genie4-tool-retrieval-privacy",
+  "summary": "Gemini APIのGenie 4提供開始、ファイルスライシングとTool Retrieval追加、検索履歴のAI学習オプトアウトを整理。",
+  "tags": [
+    "Gemini API",
+    "AIエージェント",
+    "プライバシー設定"
+  ],
+  "sections": [
+    {
+      "type": "overview",
+      "heading": "今日のAI概観",
+      "body": "今回の材料はGoogle関連の開発者向け更新が中心です。Gemini APIでGenie 4が利用可能になり、720pのインタラクティブワールド、ネイティブオーディオ、リアルタイム制御を構築できると案内されています。あわせて、ファイルの一部だけを渡すスライシング制御とOfficeファイルのネイティブ対応、数百のツールから必要なものを選ぶTool Retrieval（プレビュー提供中）が追加されました。DeepMindはGemini 4 Neonを発表しましたが、抜粋には機能・料金・提供地域の記載がありません。またGoogleは、検索・マップ・ショッピングなどの履歴を保存したまま、生成AIの学習利用のみを拒否できる設定を数カ月かけて世界で段階提供すると発表しています。"
+    },
+    {
+      "type": "deep_dive",
+      "heading": "注目トピック詳説",
+      "body": "実務への影響が大きいのはTool Retrievalです。エージェントに多数のツールを持たせると、ツール定義を毎回プロンプトへ詰め込む形になり、トークン消費と選択ミスの両方が増えがちでした。Tool Retrievalは、エージェントが数百のツールにアクセスしつつトークン使用を削減できる仕組みとして説明されています。つまり「全部を読ませる」から「必要そうなツール定義だけを引く」設計へ変わる可能性があります。関係するのは、社内APIやSaaS連携を多数つないだエージェントを運用する開発者・運用担当です。ただし現時点ではプレビュー提供であり、選ばれるツールの精度、未選択時の挙動、レート制限や課金条件は抜粋に書かれていません。導入判断の前に原典で仕様と提供条件を確認してください。ファイルスライシングも同じ方向で、巨大な資料全体ではなく対象箇所だけを検査させる発想です。こちらは課金に関する記述が抜粋では途切れているため、料金への影響は原典確認が必要です。",
+      "source_title": "Introducing Tool Retrieval in the Gemini API",
+      "source_url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval/"
+    },
+    {
+      "type": "imagevideo",
+      "heading": "画像・動画生成AIの最前線",
+      "body": "Genie 4は一般の動画生成モデルではなく、操作できるインタラクティブな世界を生成する系統として案内されています。Gemini APIから720pのワールド、ネイティブオーディオ、リアルタイム制御を構築できる点が要点です。ゲーム的な試作、シミュレーション、体験型コンテンツの検証に向く可能性がありますが、生成時間、同時接続、商用利用、対応地域、料金は抜粋に記載がありません。制作パイプラインに組み込む前に、原典で利用条件と制約を確認する必要があります。",
+      "source_title": "Genie 4 is now available on the Gemini API.",
+      "source_url": "https://blog.google/innovation-and-ai/technology/developers-tools/genie-4-in-gemini-api/"
+    },
+    {
+      "type": "prompt_of_day",
+      "heading": "今日のプロンプト",
+      "prompt_title": "必要箇所だけ抽出させる",
+      "prompt_body": "あなたは文書調査の補助者です。以下の長い文書から、私の質問に答えるために必要な段落だけを選び、各段落の冒頭20字と引用を出力してください。根拠が不足している場合は「該当箇所なし」と明記し、推測で補完しないでください。質問：（ここに質問）文書：（ここに本文）",
+      "prompt_usecase": "長い仕様書や社内文書をモデルに渡す前に、対象箇所を絞り込む用途。渡す情報量を減らし、確認作業を軽くできます。",
+      "prompt_source": "https://blog.google/innovation-and-ai/technology/developers-tools/file-slicing-controls/"
+    },
+    {
+      "type": "practical",
+      "heading": "実践：ビジネスへの応用",
+      "body": "第一に、エージェント設計の見直しです。ツール数が増えて指示が長くなっているチームは、Tool Retrievalのような「必要なツール定義だけを渡す」構成を検証する価値があります。検証時は、正しいツールを選べたか、選ばなかった場合に安全に失敗するかをログで確認してください。第二に、入力データの絞り込みです。ファイルスライシングとOfficeネイティブ対応により、資料全体を渡さず対象箇所だけを検査させる運用が現実味を帯びます。機密文書では、どの範囲が外部に送られるかを事前に把握することが前提です。第三に、プライバシー設定の棚卸しです。Googleの新設定は履歴保存を維持したままAI学習利用のみを拒否するものですが、提供は数カ月かけた段階展開です。管理コンソールで実際に項目が現れるまでは、既存の保存・共有ポリシーを前提に運用してください。料金や上限は各原典で確認が必要です。"
+    },
+    {
+      "type": "weekly_watch",
+      "heading": "今週注目すべきこと",
+      "body": "今週は「モデルの大型発表」よりも、APIの制御機能が増えたことが実務的な焦点です。トークン削減、入力範囲の限定、学習利用の拒否は、いずれもコストとガバナンスに直結します。一方でTool Retrievalはプレビュー、プライバシー設定は段階展開、Gemini 4 Neonは抜粋に詳細がない状態です。発表と実利用可能な状態は一致しないため、自組織で試す際は提供地域・上限・課金・商用条件を原典で都度確認する姿勢が欠かせません。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Genie 4 is now available on the Gemini API.",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/genie-4-in-gemini-api/",
+      "source": "Google Developers",
+      "category": "Tech"
+    },
+    {
+      "title": "Google、検索履歴のAI学習利用を拒否可能に 履歴保存は維持",
+      "url": "https://www.itmedia.co.jp/news/article/2612/01/2000003580/",
+      "source": "ITmedia News",
+      "category": "Tech"
+    },
+    {
+      "title": "Introducing file slicing controls in the Gemini API",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/file-slicing-controls/",
+      "source": "Google Developers",
+      "category": "Tech"
+    },
+    {
+      "title": "Introducing Tool Retrieval in the Gemini API",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval/",
+      "source": "Google Developers",
+      "category": "Tech"
+    },
+    {
+      "title": "Introducing Gemini 4 Neon",
+      "url": "https://deepmind.google/blog/introducing-gemini-4-neon/",
+      "source": "Google DeepMind",
+      "category": "Research"
+    },
+    {
+      "title": "datasette-charts 0.4a0",
+      "url": "https://simonwillison.net/2026/Nov/27/datasette-charts/",
+      "source": "Simon Willison",
+      "category": "Prompts"
+    }
+  ],
+  "affiliate": {
+    "label": "AIを学ぶための入門書セレクション",
+    "url": "https://www.amazon.co.jp/s?k=人工知能+機械学習+入門&tag=tsukiproduct-22",
+    "cta": "Amazon で探す →",
+    "disclosure": "※本リンクはアフィリエイトリンクです（PR）"
+  },
+  "legal": {
+    "ai_disclosure": "この記事はAI（OpenRouter経由のオープンソースLLM）が生成したコンテンツを含みます。",
+    "editorial_note": "事実関係は参照元記事をご確認ください。",
+    "copyright_note": "引用部分の著作権は各原著作者に帰属します。"
+  }
+}
