@@ -1,6 +1,19 @@
 {
   "articles": [
     {
+      "id": "2026-12-03_evening-aws-claude-onprem-cloudflare-multiprovider-gemini-4-live",
+      "date": "2026-12-03",
+      "file_key": "2026-12-03_evening",
+      "title": "AWSオンプレでClaude、Cloudflareマルチプロバイダ、Gemini 4 Live登場",
+      "summary": "AWSがClaudeをオンプレ提供、Cloudflareがマルチプロバイダ対応、GoogleがGemini 4 LiveとGenie 4をリリース",
+      "tags": [
+        "AWS",
+        "Cloudflare",
+        "Google Gemini"
+      ],
+      "slug": "aws-claude-onprem-cloudflare-multiprovider-gemini-4-live"
+    },
+    {
       "id": "2026-12-01_morning-gemini-api-genie4-tool-retrieval-privacy",
       "date": "2026-12-01",
       "file_key": "2026-12-01_morning",
@@ -410,22 +423,7 @@
         "詐次検知"
       ],
       "slug": "ai-news-weekly-bank-research-cloudflare"
-    },
-    {
-      "id": "2026-10-18_evening-itau-cloudflare-audio-video-ai",
-      "date": "2026-10-18",
-      "file_key": "2026-10-18_evening",
-      "title": "銀行のAI全面導入とCloudflare音声動画対応",
-      "summary": "イタウ銀行のAIファースト戦略、Cloudflare Workers AIのマルチモーダル強化、Vercelで急成長のJevモデルなどを解説。",
-      "tags": [
-        "生成AI",
-        "Cloudflare",
-        "金融DX",
-        "エッジAI",
-        "マルチモーダル"
-      ],
-      "slug": "itau-cloudflare-audio-video-ai"
     }
   ],
-  "updated_at": "2026-11-30T23:49:15.221035+00:00"
+  "updated_at": "2026-12-03T13:06:17.360379+00:00"
 }

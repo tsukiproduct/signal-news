@@ -1,0 +1,121 @@
+{
+  "id": "2026-12-03_evening-aws-claude-onprem-cloudflare-multiprovider-gemini-4-live",
+  "file_key": "2026-12-03_evening",
+  "date": "2026-12-03",
+  "generated_at": "2026-12-03T13:06:17.359828+00:00",
+  "title": "AWSオンプレでClaude、Cloudflareマルチプロバイダ、Gemini 4 Live登場",
+  "slug": "aws-claude-onprem-cloudflare-multiprovider-gemini-4-live",
+  "summary": "AWSがClaudeをオンプレ提供、Cloudflareがマルチプロバイダ対応、GoogleがGemini 4 LiveとGenie 4をリリース",
+  "tags": [
+    "AWS",
+    "Cloudflare",
+    "Google Gemini"
+  ],
+  "sections": [
+    {
+      "type": "overview",
+      "heading": "今日のAI概観",
+      "body": "インフラレイヤーで大きな動きがあった。AWSがAnthropic Claudeを自社マネージド基盤「AI Factories」経由でオンプレミス展開可能にし、データ主権・レイテンシ要件を持つ企業の選択肢が広がった。Cloudflare AI Gatewayは同一モデル呼び出しを複数プロバイダ（Anthropic/Vertex AI等）に振り分けるマルチプロバイダ・ルーティングを12月9日開始し、カスタムメタデータ上限も5→10件に拡張。GoogleはGemini 4 Liveで応答速度3倍化とプロアクティブ動画機能、Genie 4で720pインタラクティブワールド生成をAPI提供した。動画生成ではKling 4.0がAIアシスタントとの対話的なカット割り・カメラワーク指定に対応。GitHub Copilotはレガシー現代化の段階的アプローチをエージェントスキルで支援するチュートリアルを公開した。"
+    },
+    {
+      "type": "deep_dive",
+      "heading": "注目トピック詳説：AWSオンプレミスでのClaude提供が意味するもの",
+      "body": "AWSが「AI Factories」マネージドインフラ上でAnthropic Claudeをオンプレミス実行可能にしたのは、同モデルが顧客データセンター内で動く初のケースになる。これまでClaudeはAnthropic APIやAmazon Bedrock（クラウド）経由のみだったが、データ主権・規制・低レイテンシ要件でパブリッククラウドを避けてきた金融・医療・製造などの企業が、自社ラックでClaudeを推論できるようになる。AWSマネージドサービスとして提供されるため、ハードウェア調達・Kubernetes運用・モデル最適化をAWSが肩代わりし、顧客はAPI互換インターフェースで呼び出せる想定だ。料金体系・提供リージョン・商用利用条件・スループット上限などは原典確認が必要。マルチクラウド戦略を取る組織にとっては、Bedrockオンプレミス版と併せてベンダーロックイン緩和の一手になり得る。",
+      "source_title": "AWS is making Anthropic Claude available on-premises for the first time",
+      "source_url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/"
+    },
+    {
+      "type": "imagevideo",
+      "heading": "画像・動画生成AIの最前線",
+      "body": "Google Genie 4がGemini APIで利用可能になり、720p解像度のインタラクティブワールド生成・ネイティブ音声・リアルタイム制御をAPI経由で組み込めるようになった。動画生成AI「Kling 4.0」はプロンプト指示だけでなく、AIアシスタントと対話しながらカット割り・カメラアングル・日本語リップシンクを詰められる「壁打ち」機能を搭載。クリエイティブ工程の反復サイクルを短縮し、映像ディレクション未経験者でも意図に近い映像を得やすくなっている。両者ともAPI利用料・レート制限・商用利用可否は原典確認。",
+      "source_title": "Genie 4 is now available on the Gemini API. / カット割りもカメラワークも自由自在？ AIアシスタントと“壁打ち”しながら作れる動画生成AI「Kling 4.0」を試す",
+      "source_url": "https://blog.google/innovation-and-ai/technology/developers-tools/genie-4-in-gemini-api/"
+    },
+    {
+      "type": "prompt_of_day",
+      "heading": "今日のプロンプト",
+      "prompt_title": "レガシー現代化の着手ステップ抽出",
+      "prompt_body": "以下のレガシーシステム概要を読み、リスク・影響度・工数を考慮して『最初に手をつけるべき安全なモダナイゼーション範囲』を3つ提案し、それぞれの理由とCopilotエージェントで自動化できる作業を列挙してください。\n[システム概要をここに貼り付け]",
+      "prompt_usecase": "大規模リファクタリングの着手点を客観的に決めたいアーキテクト・TL向け。Copilotエージェントにコード分析・テスト生成・ドキュメント化を委任する前段階のスコープ決定に使う。",
+      "prompt_source": "https://blog.github.com/ai-and-ml/github-copilot/how-to-choose-the-next-safe-step-in-application-modernization/"
+    },
+    {
+      "type": "wow",
+      "heading": "これはすごい！今週のバイラル",
+      "body": "該当情報なし。提供ニュースにHackerNews・Reddit等でのバイラル話題は含まれていません。",
+      "source_title": "",
+      "source_url": ""
+    },
+    {
+      "type": "events",
+      "heading": "今週のAIイベント",
+      "body": "該当情報なし。提供ニュースにイベント告知は含まれていません。",
+      "event_list": []
+    },
+    {
+      "type": "practical",
+      "heading": "実践：ビジネスへの応用",
+      "body": "1) オンプレミスLLM導入検討：データ持ち出し不可のワークロード（顧客PII・医療記録・金融取引ログ等）でClaudeを使いたい場合、AWS AI Factoriesオンプレミス版のPoCを依頼し、既存Bedrock APIコードの互換性・レイテンシ・コストを実測する。2) マルチプロバイダ冗長化：Cloudflare AI Gatewayのマルチプロバイダ・ルーティング（12/9開始）をステージングで有効化し、Anthropic直叩きとVertex AI経由のClaudeを重み付け分散。カスタムメタデータ10件で「コスト上限」「レイテンシ閾値」「リージョン優先度」をタグ付けし、動的フェイルオーバーを実装。3) インタラクティブコンテンツ制作：Genie 4 APIでユーザー操作に応じてワールド状態を更新するデモを週末で構築し、Kling 4.0の壁打ち機能でプロモーション動画を内製。いずれも本番投入前に料金・SLA・データ処理契約を原典で確認。"
+    },
+    {
+      "type": "weekly_watch",
+      "heading": "今週注目すべきこと",
+      "body": "Cloudflareマルチプロバイダ・ルーティングの実運用フィードバック（コスト削減率・フェイルオーバー発火頻度）が開発者コミュニティで共有され始めるはず。AWS AI Factoriesオンプレミスの価格モデル（専有ハードウェア従量課金か定額か）と、Bedrockオンプレミス版との棲み分けが明らかになるか。Gemini 4 Liveのプロアクティブ動画機能がどの程度「先回り」できるか、実装例が出揃うか。Kling 4.0の日本語リップシンク精度が実用レベルか、クリエイター検証動画をウォッチ。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "AWS is making Anthropic Claude available on-premises for the first time",
+      "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
+      "source": "TechCrunch AI",
+      "category": "Industry"
+    },
+    {
+      "title": "AI Gateway - Route requests to any provider that offers a model with multi-provider routing",
+      "url": "https://developers.cloudflare.com/changelog/post/2026-12-02-multi-provider-routing/",
+      "source": "Cloudflare AI Gateway",
+      "category": "Tech"
+    },
+    {
+      "title": "AI Gateway - Send up to 10 custom metadata entries per request",
+      "url": "https://developers.cloudflare.com/changelog/post/2026-11-30-custom-metadata-limit/",
+      "source": "Cloudflare AI Gateway",
+      "category": "Tech"
+    },
+    {
+      "title": "Genie 4 is now available on the Gemini API.",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/genie-4-in-gemini-api/",
+      "source": "Google Developers",
+      "category": "Tech"
+    },
+    {
+      "title": "Google says its new Gemini 4 voice model is faster — and can speak before you do",
+      "url": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
+      "source": "The Verge",
+      "category": "Tech"
+    },
+    {
+      "title": "How to choose the next safe step in application modernization",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-choose-the-next-safe-step-in-application-modernization/",
+      "source": "GitHub AI & ML",
+      "category": "Prompts"
+    },
+    {
+      "title": "カット割りもカメラワークも自由自在？ AIアシスタントと“壁打ち”しながら作れる動画生成AI「Kling 4.0」を試す",
+      "url": "https://www.itmedia.co.jp/news/article/2612/03/2000003704/",
+      "source": "ITmedia News",
+      "category": "ImageVideo"
+    }
+  ],
+  "affiliate": {
+    "label": "AIを学ぶための入門書セレクション",
+    "url": "https://www.amazon.co.jp/s?k=人工知能+機械学習+入門&tag=tsukiproduct-22",
+    "cta": "Amazon で探す →",
+    "disclosure": "※本リンクはアフィリエイトリンクです（PR）"
+  },
+  "legal": {
+    "ai_disclosure": "この記事はAI（OpenRouter経由のオープンソースLLM）が生成したコンテンツを含みます。",
+    "editorial_note": "事実関係は参照元記事をご確認ください。",
+    "copyright_note": "引用部分の著作権は各原著作者に帰属します。"
+  }
+}
