@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-04T05:04:52.819984+00:00",
-  "fetched_at": "2026-12-04T05:03:44.314482+00:00",
-  "total": 33,
+  "updated_at": "2026-12-04T10:54:36.038788+00:00",
+  "fetched_at": "2026-12-04T10:53:25.368777+00:00",
+  "total": 34,
   "curated": true,
   "items": [
     {
@@ -317,52 +317,32 @@
       "translation_status": "machine"
     },
     {
-      "id": "3b564a1fc6b6",
-      "title": "The Download: AI’s impacts on cryptography and medicine",
-      "url": "https://www.technologyreview.com/2026/12/01/1150269/the-download-anthropic-cryptography-ai-medicine/",
-      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Anthropic’s bombshell cryptography breakthrough is kind of fine, actually After days of wild rumors, Anthropic h",
-      "date": "2026-12-01T13:10:00+00:00",
+      "id": "deec46a5550b",
+      "title": "OpenAIの調査で企業ユーザーのAI利用が増加傾向にあることが判明、特に大規模推論モデルが人気",
+      "url": "https://gigazine.net/news/20261204-openai-research-about-demand-for-frontier-intelligence/",
+      "summary": "OpenAIがAIの利用に関する報告書を公開しました。報告によれば、GPT-5.5がリリースされた2026年4月からGPT-6リリース後の2026年11月までの7カ月間で、企業ユーザーによるリクエスト送信が大きく増えており、特に大規模推論モデルへの週間リクエスト数は3.5倍になったとのことです。なお、「大規模推論モデル」とは「GPT-5.5-Thinking」「Astraシリーズ」「Solシリーズ」を指しており、「GPT-5.5-Instant」「Lunaシリーズ」などは含まれません。続きを読む",
+      "date": "2026-12-04T10:30:00+00:00",
+      "source": "Gigazine",
+      "lang": "ja",
+      "category": "Tech",
+      "priority": 2,
+      "score": 5,
+      "reason": "未評価",
+      "summary_ja": "OpenAIがAIの利用に関する報告書を公開しました。報告によれば、GPT-5.5がリリースされた2026年4月からGPT-6リリース後の2026年11月までの7カ月間で、企業ユーザーによるリクエスト送信が大きく増えており、特に大規模推論モデルへの週間リクエスト数は3.5倍になったとのことです。なお、「大規模推論モデル」とは「GPT-5.5-Thinking」「Astraシリーズ」「Solシリーズ」を指しており、「GPT-5.5-Instant」「Lunaシリーズ」などは含まれません。続きを読む"
+    },
+    {
+      "id": "f4c0202f860a",
+      "title": "Here’s how AI is hijacking the drug industry from the inside",
+      "url": "https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/",
+      "summary": "In the film Captain Phillips with Tom Hanks, a hungry-looking pirate boards a cargo ship and delivers the memorable, and menacing, line: “I am the captain now.” Lately, Anthropic, the frontier AI lab that went public in history’s largest stock offeri",
+      "date": "2026-12-04T10:00:00+00:00",
       "source": "MIT Tech Review",
       "lang": "en",
       "category": "Research",
       "priority": 1,
-      "score": 6,
-      "reason": "Newsletter summary with one potentially high-impact claim; needs primary source verification",
-      "summary_ja": "Anthropicの暗号技術ブレイクスルー報道の実態を解説。医療AIの現状も網羅する日刊ニュースレター。",
-      "title_ja": "The Download: AIの暗号・医療への影響",
-      "title_en": "The Download: AI's Impacts on Cryptography and Medicine",
-      "summary_en": "Newsletter examining the reality behind Anthropic's reported cryptography breakthrough and covering medical AI status.",
-      "useful_for_ja": "暗号・医療AIの最新動向を短時間で把握したい技術者",
-      "useful_for_en": "Engineers wanting quick catch-up on crypto/medical AI developments",
-      "try_next_ja": "ニュースレター購読し、暗号ブレイクスルーの技術詳細・論文リンクを確認",
-      "try_next_en": "Subscribe and follow up on technical details/paper links for the crypto claim",
-      "caveat_ja": "ブレイクスルーの実用性・公開時期・ライセンスは未記載。原典確認必須",
-      "caveat_en": "Practical impact, release date, licensing of breakthrough not stated; verify primary sources",
-      "translation_status": "machine"
-    },
-    {
-      "id": "73ffbd7264b7",
-      "title": "Amazon takes another shot at productivity software, this time with AI agents",
-      "url": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/",
-      "summary": "AI agents can make edits, leave comments on documents, spreadsheets, presentations.",
-      "date": "2026-11-30T20:13:36+00:00",
-      "source": "Ars Technica",
-      "lang": "en",
-      "category": "Tech",
-      "priority": 2,
-      "score": 6,
-      "reason": "New AI-agent productivity software announcement lacking confirmed availability and pricing details.",
-      "summary_ja": "Amazonは、ドキュメント、スプレッドシート、プレゼンテーションの編集やコメント残しができるAIエージェントを備えた生産性ソフトに再度挑戦すると発表。",
-      "title_ja": "Amazon、AIエージェント搭載の生産性ソフトに再挑戦",
-      "title_en": "Amazon Retries Productivity Software with AI Agents",
-      "summary_en": "Amazon announces another attempt at productivity software featuring AI agents that can edit documents, spreadsheets, and presentations and leave comments.",
-      "useful_for_ja": "AI搭載ドキュメント共同編集ツールを検討するチーム",
-      "useful_for_en": "Teams evaluating AI-powered document collaboration tools",
-      "try_next_ja": "Amazonの生産性ソフト発表を追跡し、詳細が出たら既存ツールとAIエージェント機能を比較する",
-      "try_next_en": "Track Amazon's productivity software announcement; compare AI agent features with existing tools once details emerge",
-      "caveat_ja": "リリース日、価格、日本提供、対応アプリなどの詳細は抜粋に記載なし。",
-      "caveat_en": "Excerpt does not specify release date, pricing, Japan availability, or supported apps; check Amazon's announcement.",
-      "translation_status": "machine"
+      "score": 5,
+      "reason": "未評価",
+      "summary_ja": "In the film Captain Phillips with Tom Hanks, a hungry-looking pirate boards a cargo ship and delivers the memorable, and menacing, line: “I am the captain now.” Lately, Anthropic, the frontier AI lab that went public in history’s largest stock offeri"
     },
     {
       "id": "fd3583d9e2db",
@@ -377,20 +357,6 @@
       "score": 5,
       "reason": "未評価",
       "summary_ja": "人工知能（AI）が悪用される懸念を背景に、米政府と米IT大手がそれぞれ、官民のサイバーセキュリティ強化を前倒しで進めるよう促す「勧告」を出した。"
-    },
-    {
-      "id": "c299ba76772e",
-      "title": "自社データセンターでClaudeやChatGPTを運用可能に 「AWS AI Factories」がサービス拡充へ",
-      "url": "https://www.itmedia.co.jp/news/article/2612/04/2000003713/",
-      "summary": "米Amazon Web Servicesは、顧客のデータセンターにAI基盤を構築する「AWS AI Factories」の新たなサービスとして、OpenAIとAnthropicが提供するAIモデルの対応を発表しました。",
-      "date": "2026-12-04T01:41:06+00:00",
-      "source": "ITmedia News",
-      "lang": "ja",
-      "category": "Tech",
-      "priority": 2,
-      "score": 5,
-      "reason": "未評価",
-      "summary_ja": "米Amazon Web Servicesは、顧客のデータセンターにAI基盤を構築する「AWS AI Factories」の新たなサービスとして、OpenAIとAnthropicが提供するAIモデルの対応を発表しました。"
     },
     {
       "id": "2bbc3ec16c8a",
@@ -421,20 +387,6 @@
       "summary_ja": "The warnings have become dire. \"Do not ignore this. Do not underestimate it,\" Cloudflare CEO Matthew Prince wrote on X. \"hearing … it's probably over for [Bitcoin],\" read a popular X post. More advanced encryption standards are needed \"as soon as pos"
     },
     {
-      "id": "6a2bb70bd6f9",
-      "title": "「AI社員」が作った資料、人の書類よりチェックが甘くなる？ ボストン大・BCGが管理職800人で実験",
-      "url": "https://www.itmedia.co.jp/news/article/2612/04/2000003675/",
-      "summary": "米ボストン大学とボストン・コンサルティング・グループ（BCG）に所属する研究者らが発表した論文「Putting AI on the Org Chart: Evidence on Delegation and Accountability」は、AIを道具ではなく社員と呼ぶことが、管理職の行動をどう変えるかを検証した研究報告だ。",
-      "date": "2026-12-03T23:00:00+00:00",
-      "source": "ITmedia News",
-      "lang": "ja",
-      "category": "Tech",
-      "priority": 2,
-      "score": 5,
-      "reason": "未評価",
-      "summary_ja": "米ボストン大学とボストン・コンサルティング・グループ（BCG）に所属する研究者らが発表した論文「Putting AI on the Org Chart: Evidence on Delegation and Accountability」は、AIを道具ではなく社員と呼ぶことが、管理職の行動をどう変えるかを検証した研究報告だ。"
-    },
-    {
       "id": "3aae5f4ae195",
       "title": "9 big moments from Jensen Huang’s hearing",
       "url": "https://www.theverge.com/tech/1049951/jensen-huang-congress-testimony-biggest-moments",
@@ -457,6 +409,20 @@
       "caveat_ja": "抜粋は一部のみ。規制や出荷制限の決定は示されておらず原文で確認が必要。",
       "caveat_en": "Excerpt is partial and shows no rule or shipment change; verify at the source.",
       "translation_status": "machine"
+    },
+    {
+      "id": "3e3b545a4ab6",
+      "title": "OpenAI slapped with a human rights complaint over its climate pollution",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
+      "summary": "OpenAI is failing to prevent \"human rights harms\" brought on by the effects of energy-hungry AI data centers on climate change, a new complaint filed with the United Nations Human Rights Council alleges. The complaint makes the case that OpenAI is \"f",
+      "date": "2026-12-03T20:22:46+00:00",
+      "source": "The Verge",
+      "lang": "en",
+      "category": "Tech",
+      "priority": 2,
+      "score": 5,
+      "reason": "未評価",
+      "summary_ja": "OpenAI is failing to prevent \"human rights harms\" brought on by the effects of energy-hungry AI data centers on climate change, a new complaint filed with the United Nations Human Rights Council alleges. The complaint makes the case that OpenAI is \"f"
     },
     {
       "id": "46fbf590378c",
@@ -555,6 +521,20 @@
       "translation_status": "machine"
     },
     {
+      "id": "1fbdff909ede",
+      "title": "Quoting Matthew Prince",
+      "url": "https://simonwillison.net/2026/Dec/3/matthew-prince/",
+      "summary": "Do not ignore this. Do not underestimate it. Yes, we were briefed on something. Yes, it’s a big deal. No, we can’t give you all the details yet. But it is urgent to move encrypted systems to post-quantum (maybe more appropriately called post-AI) stan",
+      "date": "2026-12-03T05:06:41+00:00",
+      "source": "Simon Willison",
+      "lang": "en",
+      "category": "Prompts",
+      "priority": 1,
+      "score": 5,
+      "reason": "未評価",
+      "summary_ja": "Do not ignore this. Do not underestimate it. Yes, we were briefed on something. Yes, it’s a big deal. No, we can’t give you all the details yet. But it is urgent to move encrypted systems to post-quantum (maybe more appropriately called post-AI) stan"
+    },
+    {
       "id": "26298168607d",
       "title": "Roundtables: What’s Working, What’s Changing, What’s Next in 2027",
       "url": "https://www.technologyreview.com/2026/12/02/1150376/roundtables-whats-working-whats-changing-whats-next-in-2027/",
@@ -577,6 +557,20 @@
       "caveat_ja": "具体的な製品変更や価格情報なし。予測は不確実",
       "caveat_en": "No concrete product/pricing changes; predictions are speculative",
       "translation_status": "machine"
+    },
+    {
+      "id": "4d679812e944",
+      "title": "Last Week in AI #349 - Jensen’s Back, AI solves Maths, Market Swings",
+      "url": "https://lastweekin.ai/p/last-week-in-ai-349-jensens-back",
+      "summary": "Nvidia reinstates Jensen Huang as CEO after Trump intervenes in ouster, Claude-assisted Riemann hypothesis proof sparks verification scramble and crypto fears, Anthropic’s record IPO swings as Nvidia",
+      "date": "2026-12-01T09:59:52+00:00",
+      "source": "Last Week in AI",
+      "lang": "en",
+      "category": "Research",
+      "priority": 2,
+      "score": 5,
+      "reason": "未評価",
+      "summary_ja": "Nvidia reinstates Jensen Huang as CEO after Trump intervenes in ouster, Claude-assisted Riemann hypothesis proof sparks verification scramble and crypto fears, Anthropic’s record IPO swings as Nvidia"
     },
     {
       "id": "192e97361d7c",
@@ -627,6 +621,20 @@
       "translation_status": "machine"
     },
     {
+      "id": "091409cdb77c",
+      "title": "Import AI 483: Google's self-healing datacenter; autonomous electrical engineering; AI and the scientific method",
+      "url": "https://importai.substack.com/p/import-ai-483-googles-self-healing",
+      "summary": "What else reaches back in time besides AI?",
+      "date": "2026-11-30T13:31:36+00:00",
+      "source": "Import AI",
+      "lang": "en",
+      "category": "Research",
+      "priority": 1,
+      "score": 5,
+      "reason": "未評価",
+      "summary_ja": "What else reaches back in time besides AI?"
+    },
+    {
       "id": "88eacd1b6c55",
       "title": "Art of play in the age of AI",
       "url": "https://blog.github.com/news-insights/company-news/art-of-play-in-the-age-of-ai/",
@@ -639,30 +647,6 @@
       "score": 5,
       "reason": "未評価",
       "summary_ja": "Now that code ships faster than ever, you have more time to spend on projects just for the fun of it. Here’s what we can learn through that process as developers. The post Art of play in the age of AI appeared first on The GitHub Blog."
-    },
-    {
-      "id": "dad9742e3b9b",
-      "title": "Amazon says hackers' AI agents found and exploited 0-day with little human input",
-      "url": "https://arstechnica.com/security/2026/11/amazon-says-hackers-ai-agents-found-and-exploited-0-day-with-little-human-input/",
-      "summary": "The Cairn AI framework is proving to be a boon for defenders and attackers.",
-      "date": "2026-11-24T12:30:05+00:00",
-      "source": "Ars Technica",
-      "lang": "en",
-      "category": "Tech",
-      "priority": 2,
-      "score": 5,
-      "reason": "Relevant context, but lacks concrete user-facing change or released capability details.",
-      "summary_ja": "Amazonが、AIエージェントが人間ほどの少ない介入で0-dayを発見・悪用したと報告した。Cairn AIフレームワークが防御者にも攻撃者にも有効かもしれない。",
-      "title_ja": "Amazon、ハッカーのAIエージェントがほぼ人間なしで0-dayを発見・悪用したと主張",
-      "title_en": "Amazon says hackers' AI agents found and exploited 0-day with little human input",
-      "summary_en": "Amazon reported that hackers’ AI agents found and exploited a zero-day with little human input, and said the Cairn AI framework may benefit both attackers and defenders.",
-      "useful_for_ja": "セキュリティ担当者やAIエージェント利用時のリスク評価",
-      "useful_for_en": "Security teams assessing AI-agent-driven threats and defensive tooling.",
-      "try_next_ja": "Cairnの詳細、悪用事例、影響範囲を確認する",
-      "try_next_en": "Check source details on Cairn, the exploit, and affected systems.",
-      "caveat_ja": "入手情報に提供・地域・制限・影響範囲の記載がないため、出典で確認が必要",
-      "caveat_en": "The excerpt does not specify availability, plan, region, or limitation; verify with the source.",
-      "translation_status": "machine"
     },
     {
       "id": "9b3690cfe6da",
@@ -689,6 +673,20 @@
       "translation_status": "machine"
     },
     {
+      "id": "03d19f4cdf31",
+      "title": "Import AI 482: Huawei kernel benchmarks; airborne drone detection; and a national lab's AI science benchmark",
+      "url": "https://importai.substack.com/p/import-ai-482-huawei-kernel-benchmarks",
+      "summary": "Could the scientific method be emergent?",
+      "date": "2026-11-23T14:11:17+00:00",
+      "source": "Import AI",
+      "lang": "en",
+      "category": "Research",
+      "priority": 1,
+      "score": 5,
+      "reason": "未評価",
+      "summary_ja": "Could the scientific method be emergent?"
+    },
+    {
       "id": "4c5d38c629cf",
       "title": "Last Week in AI #348 - IPO->Correction, new GPTs and Geminis, Nvidia’s Fate",
       "url": "https://lastweekin.ai/p/last-week-in-ai-348-ipo-correction",
@@ -710,30 +708,6 @@
       "try_next_en": "Check Anthropic's IPO terms and the extent of the correction.",
       "caveat_ja": "要約にないIPO条件や軍事AI合意の詳細は要確認。",
       "caveat_en": "Verify IPO terms and military AI agreement details not in excerpt.",
-      "translation_status": "machine"
-    },
-    {
-      "id": "718dc2db66a1",
-      "title": "Researcher plants 2m canaries into the AI supply chain. A privacy disaster surfaced.",
-      "url": "https://arstechnica.com/security/2026/11/a-leaky-ai-supply-chain-is-exposing-secret-user-data-at-an-alarming-rate/",
-      "summary": "Test using prompts with unique, trackable secrets proves that data doesn't stay private.",
-      "date": "2026-11-20T20:59:08+00:00",
-      "source": "Ars Technica",
-      "lang": "en",
-      "category": "Tech",
-      "priority": 2,
-      "score": 5,
-      "reason": "AIプライバシーリスクに関する関連情報で、 concrete change は示さず（5-6）",
-      "summary_ja": "固有の追跡可能な秘密を含むプロンプトを使用したテストにより、データがプライベートに保たれないことが証明されました",
-      "title_ja": "研究者、AIサプライチェーンに200万匹のカナリアを植える。プライバシー災害が表面化",
-      "title_en": "Researcher plants 2m canaries into the AI supply chain. A privacy disaster surfaced",
-      "summary_en": "Test using prompts with unique, trackable secrets proves that data doesn't stay private.",
-      "useful_for_ja": "AIワークフローとサプライチェーンのデータプライバシーに関心持有的AI実践者と組織",
-      "useful_for_en": "AI practitioners and organizations concerned about data privacy in AI workflows and supply chains",
-      "try_next_ja": "AIサプライチェーンのデータ取り扱い実態を監査し、プライバシー保護対策を実施してください",
-      "try_next_en": "Audit your AI supply chain for data handling practices and implement privacy-preserving measures",
-      "caveat_ja": "研究結果はすべてのAIシステムとプロバイダーに適用されるものではなく、プライバシーリスクは文脈によって異なります",
-      "caveat_en": "The study's findings may not apply to all AI systems and providers; specific privacy risks vary by context",
       "translation_status": "machine"
     }
   ]
