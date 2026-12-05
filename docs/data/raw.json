@@ -1,7 +1,18 @@
 {
-  "fetched_at": "2026-12-04T19:29:26.755849+00:00",
+  "fetched_at": "2026-12-05T03:14:50.336368+00:00",
   "total": 34,
   "items": [
+    {
+      "id": "872a591559d4",
+      "title": "Chamberlain is giving itself a permanent license to your data and may use it to train AI",
+      "url": "https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license",
+      "summary": "Chamberlain Group, the company behind the vast majority of garage door openers in the United States through its LiftMaster, MyQ, and Chamberlain brands, seems to be giving itself the right to reach into your home and do anything it likes with what it",
+      "date": "2026-12-04T23:53:45+00:00",
+      "source": "The Verge",
+      "lang": "en",
+      "category": "Tech",
+      "priority": 2
+    },
     {
       "id": "9b0f60682fb7",
       "title": "November sponsors-only newsletter",
@@ -91,25 +102,25 @@
       "priority": 1
     },
     {
-      "id": "2304f4169379",
-      "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
-      "url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
-      "summary": "Google-backed Emergent and Silicon Valley startup Replit are integrating Google Ads into their AI coding platforms to help users attract customers.",
-      "date": "2026-12-03T22:22:38+00:00",
-      "source": "TechCrunch AI",
+      "id": "cb0c8bb2fd22",
+      "title": "Sierra completes 3 months of work in 2 days with Codex",
+      "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+      "summary": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
+      "date": "2026-12-04T00:00:00+00:00",
+      "source": "OpenAI Blog",
       "lang": "en",
-      "category": "Industry",
+      "category": "Research",
       "priority": 1
     },
     {
-      "id": "46fbf590378c",
-      "title": "The most important indicator in AI hasn’t turned red yet",
-      "url": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
-      "summary": "Closely watched GPU rental prices are holding steady as the compute market assesses the state of Nvidia.",
-      "date": "2026-12-03T19:59:55+00:00",
-      "source": "TechCrunch AI",
+      "id": "f67d03da218d",
+      "title": "AI Gateway - Control spend and model access with AI Gateway policies",
+      "url": "https://developers.cloudflare.com/changelog/post/2026-12-04-policies/",
+      "summary": "You can now control who can use which models and providers on your gateway, and how much each user or team can spend, with AI Gateway policies. Policies use the verified identity of the caller from Cloudflare Access, such as the user's email or ident",
+      "date": "2026-12-04T00:00:00+00:00",
+      "source": "Cloudflare AI Gateway",
       "lang": "en",
-      "category": "Industry",
+      "category": "Tech",
       "priority": 1
     },
     {
@@ -363,17 +374,6 @@
       "source": "Last Week in AI",
       "lang": "en",
       "category": "Research",
-      "priority": 2
-    },
-    {
-      "id": "718dc2db66a1",
-      "title": "Researcher plants 2m canaries into the AI supply chain. A privacy disaster surfaced.",
-      "url": "https://arstechnica.com/security/2026/11/a-leaky-ai-supply-chain-is-exposing-secret-user-data-at-an-alarming-rate/",
-      "summary": "Test using prompts with unique, trackable secrets proves that data doesn't stay private.",
-      "date": "2026-11-20T20:59:08+00:00",
-      "source": "Ars Technica",
-      "lang": "en",
-      "category": "Tech",
       "priority": 2
     }
   ]
