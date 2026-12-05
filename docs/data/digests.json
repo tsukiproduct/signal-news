@@ -1,6 +1,20 @@
 {
   "articles": [
     {
+      "id": "2026-12-05_evening-gemini-api-cloudflare-multi-provider",
+      "date": "2026-12-05",
+      "file_key": "2026-12-05_evening",
+      "title": "Gemini API動的制御とCloudflareマルチプロバイダ対応",
+      "summary": "Gemini APIが会話途中の指示変更対応、Cloudflareが複数プロバイダ振り分け開始",
+      "tags": [
+        "Gemini API",
+        "Cloudflare AI Gateway",
+        "GitHub Copilot",
+        "エンタープライズAI"
+      ],
+      "slug": "gemini-api-cloudflare-multi-provider"
+    },
+    {
       "id": "2026-12-03_evening-aws-claude-onprem-cloudflare-multiprovider-gemini-4-live",
       "date": "2026-12-03",
       "file_key": "2026-12-03_evening",
@@ -408,22 +422,7 @@
         "OpenAI Academic Plan"
       ],
       "slug": "workers-ai-new-models-voice-vision-data-extraction"
-    },
-    {
-      "id": "2026-10-19_evening-ai-news-weekly-bank-research-cloudflare",
-      "date": "2026-10-19",
-      "file_key": "2026-10-19_evening",
-      "title": "AI技術の最新動向：銀行・研究・開発現場の活用事例",
-      "summary": "イタウのAI First戦略やGPT-Rosalindの学行支援、Cloudflareの音声動画AI活用の進化を解説",
-      "tags": [
-        "AI戦略",
-        "クラウドAI",
-        "学術支援",
-        "音声処理",
-        "詐次検知"
-      ],
-      "slug": "ai-news-weekly-bank-research-cloudflare"
     }
   ],
-  "updated_at": "2026-12-03T13:06:17.360379+00:00"
+  "updated_at": "2026-12-05T13:11:17.391673+00:00"
 }

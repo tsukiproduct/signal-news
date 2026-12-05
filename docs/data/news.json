@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-05T03:17:11.131585+00:00",
-  "fetched_at": "2026-12-05T03:14:50.336368+00:00",
-  "total": 30,
+  "updated_at": "2026-12-05T13:10:19.285213+00:00",
+  "fetched_at": "2026-12-05T13:09:04.728494+00:00",
+  "total": 32,
   "curated": true,
   "items": [
     {
@@ -317,30 +317,6 @@
       "translation_status": "machine"
     },
     {
-      "id": "deec46a5550b",
-      "title": "OpenAIの調査で企業ユーザーのAI利用が増加傾向にあることが判明、特に大規模推論モデルが人気",
-      "url": "https://gigazine.net/news/20261204-openai-research-about-demand-for-frontier-intelligence/",
-      "summary": "OpenAIがAIの利用に関する報告書を公開しました。報告によれば、GPT-5.5がリリースされた2026年4月からGPT-6リリース後の2026年11月までの7カ月間で、企業ユーザーによるリクエスト送信が大きく増えており、特に大規模推論モデルへの週間リクエスト数は3.5倍になったとのことです。なお、「大規模推論モデル」とは「GPT-5.5-Thinking」「Astraシリーズ」「Solシリーズ」を指しており、「GPT-5.5-Instant」「Lunaシリーズ」などは含まれません。続きを読む",
-      "date": "2026-12-04T10:30:00+00:00",
-      "source": "Gigazine",
-      "lang": "ja",
-      "category": "Tech",
-      "priority": 2,
-      "score": 6,
-      "reason": "利用動向のデータとして参考になるが、価格や枠の変更ではない",
-      "summary_ja": "OpenAIの報告書によると、2026年4月から11月までの7カ月間で企業ユーザーのリクエストが増加し、大規模推論モデルへの週間リクエスト数は3.5倍になった。",
-      "title_ja": "OpenAIの調査で企業のAI利用が増加、大規模推論モデルが人気",
-      "title_en": "OpenAI report shows rising enterprise AI use, led by large reasoning models",
-      "summary_en": "OpenAI published a usage report showing enterprise request volume rose over a seven-month span from April to November 2026, with weekly requests to large reasoning models up 3.5x.",
-      "useful_for_ja": "企業のAI導入やモデル選定を担当する開発者・管理者",
-      "useful_for_en": "Teams evaluating enterprise AI adoption and model mix",
-      "try_next_ja": "自社の利用ログで推論モデルへのリクエスト比率の変化を確認する",
-      "try_next_en": "Check your own usage logs for a shift toward reasoning models",
-      "caveat_ja": "数値はOpenAIの自己報告であり、対象企業や算出方法は抜粋に記載がない",
-      "caveat_en": "Figures are OpenAI's self-reported; cohort and methodology are not in the excerpt",
-      "translation_status": "machine"
-    },
-    {
       "id": "0c9985ce93b9",
       "title": "Building for two complementary modes of AI work",
       "url": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/",
@@ -365,11 +341,25 @@
       "translation_status": "machine"
     },
     {
+      "id": "28e6f6ca8de1",
+      "title": "Fantastic ML Discoveries and Where to Find Them",
+      "url": "https://bair.berkeley.edu/blog/2026/12/05/fantasticml/",
+      "summary": "Large language models now make superhuman progress in fields where progress can be verified reliably, settling open problems in mathematics and theoretical computer science. In empirical machine learning, they have made no comparable breakthrough. Th",
+      "date": "2026-12-05T09:00:00+00:00",
+      "source": "BAIR Blog",
+      "lang": "en",
+      "category": "Research",
+      "priority": 1,
+      "score": 5,
+      "reason": "未評価",
+      "summary_ja": "Large language models now make superhuman progress in fields where progress can be verified reliably, settling open problems in mathematics and theoretical computer science. In empirical machine learning, they have made no comparable breakthrough. Th"
+    },
+    {
       "id": "872a591559d4",
       "title": "Chamberlain is giving itself a permanent license to your data and may use it to train AI",
       "url": "https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license",
       "summary": "Chamberlain Group, the company behind the vast majority of garage door openers in the United States through its LiftMaster, MyQ, and Chamberlain brands, seems to be giving itself the right to reach into your home and do anything it likes with what it",
-      "date": "2026-12-04T23:53:45+00:00",
+      "date": "2026-12-05T06:21:39+00:00",
       "source": "The Verge",
       "lang": "en",
       "category": "Tech",
@@ -379,18 +369,46 @@
       "summary_ja": "Chamberlain Group, the company behind the vast majority of garage door openers in the United States through its LiftMaster, MyQ, and Chamberlain brands, seems to be giving itself the right to reach into your home and do anything it likes with what it"
     },
     {
-      "id": "40b2ca0b3a8a",
-      "title": "複数人で使うローカルAIの「Open WebUI」で多要素認証やユーザーごとの権限管理を設定＆ウェブ検索機能を有効化してみた",
-      "url": "https://gigazine.net/news/20261204-open-webui-security-authentication/",
-      "summary": "これまでの記事ではGPUを搭載したWindows PCに「Ollama」と「Open WebUI」をインストールし、外部のPCからもローカルAIを利用できるように設定したほか、複数人でローカルAIを利用できるようにユーザーアカウントを追加しました。今回は複数人で利用する際のセキュリティを高めるために多要素認証やユーザーごとの権限管理を設定するほか、Open WebUI上でローカルAIにウェブ検索を行わせるための設定も試してみます。続きを読む...",
-      "date": "2026-12-04T13:30:00+00:00",
-      "source": "Gigazine",
-      "lang": "ja",
-      "category": "Tech",
-      "priority": 2,
+      "id": "9b0f60682fb7",
+      "title": "November sponsors-only newsletter",
+      "url": "https://simonwillison.net/2026/Dec/4/november/",
+      "summary": "I just sent the November edition of my sponsors-only monthly newsletter. If you are a sponsor (or start a sponsorship now) you can access it here. This month: LLM inflection points at AIE Code Summit Engineering impact of LLMs on Lenny's Podcast My m",
+      "date": "2026-12-04T18:48:52+00:00",
+      "source": "Simon Willison",
+      "lang": "en",
+      "category": "Prompts",
+      "priority": 1,
       "score": 5,
       "reason": "未評価",
-      "summary_ja": "これまでの記事ではGPUを搭載したWindows PCに「Ollama」と「Open WebUI」をインストールし、外部のPCからもローカルAIを利用できるように設定したほか、複数人でローカルAIを利用できるようにユーザーアカウントを追加しました。今回は複数人で利用する際のセキュリティを高めるために多要素認証やユーザーごとの権限管理を設定するほか、Open WebUI上でローカルAIにウェブ検索を行わせるための設定も試してみます。続きを読む..."
+      "summary_ja": "I just sent the November edition of my sponsors-only monthly newsletter. If you are a sponsor (or start a sponsorship now) you can access it here. This month: LLM inflection points at AIE Code Summit Engineering impact of LLMs on Lenny's Podcast My m"
+    },
+    {
+      "id": "aab698177d58",
+      "title": "Ash: a leading Physical AI model built for the edge",
+      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+      "summary": "",
+      "date": "2026-12-04T15:30:06+00:00",
+      "source": "Hugging Face Blog",
+      "lang": "en",
+      "category": "Prompts",
+      "priority": 1,
+      "score": 5,
+      "reason": "未評価",
+      "summary_ja": ""
+    },
+    {
+      "id": "5bd2716a4332",
+      "title": "The Download: Air-breathing satellites and AI’s drug industry takeover",
+      "url": "https://www.technologyreview.com/2026/12/04/1150892/the-download-air-breathing-satellites-ai-drug-industry/",
+      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Air-breathing engines are in a race for the lowest Earth orbits An international race is on for dominion over ve",
+      "date": "2026-12-04T13:10:00+00:00",
+      "source": "MIT Tech Review",
+      "lang": "en",
+      "category": "Research",
+      "priority": 1,
+      "score": 5,
+      "reason": "未評価",
+      "summary_ja": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Air-breathing engines are in a race for the lowest Earth orbits An international race is on for dominion over ve"
     },
     {
       "id": "2b8705319b4a",
@@ -531,6 +549,20 @@
       "summary_ja": "Do not ignore this. Do not underestimate it. Yes, we were briefed on something. Yes, it’s a big deal. No, we can’t give you all the details yet. But it is urgent to move encrypted systems to post-quantum (maybe more appropriately called post-AI) stan"
     },
     {
+      "id": "4d679812e944",
+      "title": "Last Week in AI #349 - Jensen’s Back, AI solves Maths, Market Swings",
+      "url": "https://lastweekin.ai/p/last-week-in-ai-349-jensens-back",
+      "summary": "Nvidia reinstates Jensen Huang as CEO after Trump intervenes in ouster, Claude-assisted Riemann hypothesis proof sparks verification scramble and crypto fears, Anthropic’s record IPO swings as Nvidia",
+      "date": "2026-12-01T09:59:52+00:00",
+      "source": "Last Week in AI",
+      "lang": "en",
+      "category": "Research",
+      "priority": 2,
+      "score": 5,
+      "reason": "未評価",
+      "summary_ja": "Nvidia reinstates Jensen Huang as CEO after Trump intervenes in ouster, Claude-assisted Riemann hypothesis proof sparks verification scramble and crypto fears, Anthropic’s record IPO swings as Nvidia"
+    },
+    {
       "id": "192e97361d7c",
       "title": "State of Open Source on Hugging Face: Fall 2026",
       "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
@@ -638,30 +670,6 @@
       "try_next_en": "Clarify concrete AI use cases in consulting.",
       "caveat_ja": "出典に具体的な変更や限界が明記されていない",
       "caveat_en": "Excerpt does not specify exact changes or limitations.",
-      "translation_status": "machine"
-    },
-    {
-      "id": "4c5d38c629cf",
-      "title": "Last Week in AI #348 - IPO->Correction, new GPTs and Geminis, Nvidia’s Fate",
-      "url": "https://lastweekin.ai/p/last-week-in-ai-348-ipo-correction",
-      "summary": "Anthropic's $81B IPO, AI stocks enter a correction, Huang resigns from Nvidia, Trump and Xi agree on military AI",
-      "date": "2026-11-21T08:41:43+00:00",
-      "source": "Last Week in AI",
-      "lang": "en",
-      "category": "Research",
-      "priority": 2,
-      "score": 5,
-      "reason": "AI市場・IPO・経営・軍事AIの文脈で、実ユーザーに直接の変更は示されない。",
-      "summary_ja": "Anthropicが81BドルIPO、AI株が修正、Huang氏がNvidia退任、米中が軍事AIで合意。",
-      "title_ja": "ラストウィーク・インAI #348 - IPO修正、新しいGPTとGemini、Nvidiaの行方",
-      "title_en": "Last Week in AI #348 - IPO->Correction, new GPTs and Geminis, Nvidia's Fate",
-      "summary_en": "Anthropic's $81B IPO, AI stocks enter correction, Huang resigns from Nvidia, Trump and Xi agree on military AI.",
-      "useful_for_ja": "AI投資・業界動向に関心のある開発者",
-      "useful_for_en": "Developers tracking AI investment and industry shifts.",
-      "try_next_ja": "AnthropicのIPO条件とAI株修正の規模を確認する。",
-      "try_next_en": "Check Anthropic's IPO terms and the extent of the correction.",
-      "caveat_ja": "要約にないIPO条件や軍事AI合意の詳細は要確認。",
-      "caveat_en": "Verify IPO terms and military AI agreement details not in excerpt.",
       "translation_status": "machine"
     }
   ]

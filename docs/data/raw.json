@@ -1,13 +1,24 @@
 {
-  "fetched_at": "2026-12-05T03:14:50.336368+00:00",
-  "total": 34,
+  "fetched_at": "2026-12-05T13:09:04.728494+00:00",
+  "total": 32,
   "items": [
+    {
+      "id": "28e6f6ca8de1",
+      "title": "Fantastic ML Discoveries and Where to Find Them",
+      "url": "https://bair.berkeley.edu/blog/2026/12/05/fantasticml/",
+      "summary": "Large language models now make superhuman progress in fields where progress can be verified reliably, settling open problems in mathematics and theoretical computer science. In empirical machine learning, they have made no comparable breakthrough. Th",
+      "date": "2026-12-05T09:00:00+00:00",
+      "source": "BAIR Blog",
+      "lang": "en",
+      "category": "Research",
+      "priority": 1
+    },
     {
       "id": "872a591559d4",
       "title": "Chamberlain is giving itself a permanent license to your data and may use it to train AI",
       "url": "https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license",
       "summary": "Chamberlain Group, the company behind the vast majority of garage door openers in the United States through its LiftMaster, MyQ, and Chamberlain brands, seems to be giving itself the right to reach into your home and do anything it likes with what it",
-      "date": "2026-12-04T23:53:45+00:00",
+      "date": "2026-12-05T06:21:39+00:00",
       "source": "The Verge",
       "lang": "en",
       "category": "Tech",
@@ -47,17 +58,6 @@
       "priority": 1
     },
     {
-      "id": "40b2ca0b3a8a",
-      "title": "複数人で使うローカルAIの「Open WebUI」で多要素認証やユーザーごとの権限管理を設定＆ウェブ検索機能を有効化してみた",
-      "url": "https://gigazine.net/news/20261204-open-webui-security-authentication/",
-      "summary": "これまでの記事ではGPUを搭載したWindows PCに「Ollama」と「Open WebUI」をインストールし、外部のPCからもローカルAIを利用できるように設定したほか、複数人でローカルAIを利用できるようにユーザーアカウントを追加しました。今回は複数人で利用する際のセキュリティを高めるために多要素認証やユーザーごとの権限管理を設定するほか、Open WebUI上でローカルAIにウェブ検索を行わせるための設定も試してみます。続きを読む...",
-      "date": "2026-12-04T13:30:00+00:00",
-      "source": "Gigazine",
-      "lang": "ja",
-      "category": "Tech",
-      "priority": 2
-    },
-    {
       "id": "5bd2716a4332",
       "title": "The Download: Air-breathing satellites and AI’s drug industry takeover",
       "url": "https://www.technologyreview.com/2026/12/04/1150892/the-download-air-breathing-satellites-ai-drug-industry/",
@@ -78,17 +78,6 @@
       "lang": "en",
       "category": "Industry",
       "priority": 1
-    },
-    {
-      "id": "deec46a5550b",
-      "title": "OpenAIの調査で企業ユーザーのAI利用が増加傾向にあることが判明、特に大規模推論モデルが人気",
-      "url": "https://gigazine.net/news/20261204-openai-research-about-demand-for-frontier-intelligence/",
-      "summary": "OpenAIがAIの利用に関する報告書を公開しました。報告によれば、GPT-5.5がリリースされた2026年4月からGPT-6リリース後の2026年11月までの7カ月間で、企業ユーザーによるリクエスト送信が大きく増えており、特に大規模推論モデルへの週間リクエスト数は3.5倍になったとのことです。なお、「大規模推論モデル」とは「GPT-5.5-Thinking」「Astraシリーズ」「Solシリーズ」を指しており、「GPT-5.5-Instant」「Lunaシリーズ」などは含まれません。続きを読む",
-      "date": "2026-12-04T10:30:00+00:00",
-      "source": "Gigazine",
-      "lang": "ja",
-      "category": "Tech",
-      "priority": 2
     },
     {
       "id": "f4c0202f860a",
@@ -364,17 +353,6 @@
       "lang": "en",
       "category": "Tech",
       "priority": 1
-    },
-    {
-      "id": "4c5d38c629cf",
-      "title": "Last Week in AI #348 - IPO->Correction, new GPTs and Geminis, Nvidia’s Fate",
-      "url": "https://lastweekin.ai/p/last-week-in-ai-348-ipo-correction",
-      "summary": "Anthropic's $81B IPO, AI stocks enter a correction, Huang resigns from Nvidia, Trump and Xi agree on military AI",
-      "date": "2026-11-21T08:41:43+00:00",
-      "source": "Last Week in AI",
-      "lang": "en",
-      "category": "Research",
-      "priority": 2
     }
   ]
 }
