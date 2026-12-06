@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-06T13:08:26.446119+00:00",
-  "fetched_at": "2026-12-06T13:07:17.877809+00:00",
-  "total": 33,
+  "updated_at": "2026-12-06T18:58:36.249092+00:00",
+  "fetched_at": "2026-12-06T18:56:32.594582+00:00",
+  "total": 34,
   "curated": true,
   "items": [
     {
@@ -341,6 +341,34 @@
       "translation_status": "machine"
     },
     {
+      "id": "6fdaff1353d8",
+      "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+      "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
+      "summary": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI detection tool as “infallible.”",
+      "date": "2026-12-06T16:32:36+00:00",
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "category": "Industry",
+      "priority": 1,
+      "score": 5,
+      "reason": "未評価",
+      "summary_ja": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI detection tool as “infallible.”"
+    },
+    {
+      "id": "7d474ec9f74d",
+      "title": "YouTube is demonetizing AI music",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
+      "summary": "YouTube is demonetizing AI-generated music across its platforms. The move comes after other streaming platforms including Tidal and Deezer have taken steps to remove most fully AI-generated music from their royalty pools. It's also launching a new li",
+      "date": "2026-12-06T16:21:15+00:00",
+      "source": "The Verge",
+      "lang": "en",
+      "category": "Tech",
+      "priority": 2,
+      "score": 5,
+      "reason": "未評価",
+      "summary_ja": "YouTube is demonetizing AI-generated music across its platforms. The move comes after other streaming platforms including Tidal and Deezer have taken steps to remove most fully AI-generated music from their royalty pools. It's also launching a new li"
+    },
+    {
       "id": "86ac1fc81dd8",
       "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)",
       "url": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
@@ -381,20 +409,6 @@
       "score": 5,
       "reason": "未評価",
       "summary_ja": "YouTube stopped short of removing or fully demonetizing AI-generated music."
-    },
-    {
-      "id": "344eb401412d",
-      "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
-      "url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
-      "summary": "We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known as world models that can control robots and other mechanical devices in ",
-      "date": "2026-12-05T14:09:12+00:00",
-      "source": "The Verge",
-      "lang": "en",
-      "category": "Tech",
-      "priority": 2,
-      "score": 5,
-      "reason": "未評価",
-      "summary_ja": "We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known as world models that can control robots and other mechanical devices in "
     },
     {
       "id": "28e6f6ca8de1",
