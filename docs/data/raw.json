@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2026-12-06T02:54:33.020034+00:00",
-  "total": 35,
+  "fetched_at": "2026-12-06T13:07:17.877809+00:00",
+  "total": 33,
   "items": [
     {
       "id": "86ac1fc81dd8",
@@ -289,17 +289,6 @@
       "priority": 1
     },
     {
-      "id": "091409cdb77c",
-      "title": "Import AI 483: Google's self-healing datacenter; autonomous electrical engineering; AI and the scientific method",
-      "url": "https://importai.substack.com/p/import-ai-483-googles-self-healing",
-      "summary": "What else reaches back in time besides AI?",
-      "date": "2026-11-30T13:31:36+00:00",
-      "source": "Import AI",
-      "lang": "en",
-      "category": "Research",
-      "priority": 1
-    },
-    {
       "id": "a43a114eb03f",
       "title": "AI Gateway - Send up to 10 custom metadata entries per request",
       "url": "https://developers.cloudflare.com/changelog/post/2026-11-30-custom-metadata-limit/",
@@ -374,17 +363,6 @@
       "source": "Google Developers",
       "lang": "en",
       "category": "Tech",
-      "priority": 1
-    },
-    {
-      "id": "03d19f4cdf31",
-      "title": "Import AI 482: Huawei kernel benchmarks; airborne drone detection; and a national lab's AI science benchmark",
-      "url": "https://importai.substack.com/p/import-ai-482-huawei-kernel-benchmarks",
-      "summary": "Could the scientific method be emergent?",
-      "date": "2026-11-23T14:11:17+00:00",
-      "source": "Import AI",
-      "lang": "en",
-      "category": "Research",
       "priority": 1
     }
   ]
