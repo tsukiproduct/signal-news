@@ -1,14 +1,58 @@
 {
-  "fetched_at": "2026-12-07T02:57:25.236486+00:00",
-  "total": 37,
+  "fetched_at": "2026-12-07T14:57:16.497786+00:00",
+  "total": 38,
   "items": [
     {
-      "id": "b304bd67b57f",
-      "title": "AMD Ryzen 9 9950X3D2搭載モデルも！ FRONTIER、ASRockコラボPCにB850採用の新製品",
-      "url": "https://ascii.jp/elem/000/004/458/4458344/?rss",
-      "summary": "FRONTIERは、ASRock B850 Rock WiFi 7を採用したコラボゲーミングPC全3機種を発売。Ryzen 9 9950X3D2やRadeon AI PRO R9700などをラインアップし、ゲーム・映像編集・AI開発を想定する。Wi-Fi 7と2.5GbE LANを備え、フルタワーケースは白・黒から選択可能。",
-      "date": "2026-12-07T02:00:00+00:00",
-      "source": "ASCII.jp",
+      "id": "ed33ec441b90",
+      "title": "The Download: OpenAI’s chief scientist has an AI slowdown plan",
+      "url": "https://www.technologyreview.com/2026/12/07/1151275/the-download-openai-chief-scientist-ai-slowdown/",
+      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. OpenAI’s chief scientist: “We must establish a stopping point” —Will Douglas Heaven Each time I speak to OpenAI’",
+      "date": "2026-12-07T13:10:00+00:00",
+      "source": "MIT Tech Review",
+      "lang": "en",
+      "category": "Research",
+      "priority": 1
+    },
+    {
+      "id": "df339cd043c3",
+      "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
+      "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
+      "summary": "Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before. “The scenario I am most concerned about is that we will enter an arms race on AI,” he told me last Tuesday. “I’m worri",
+      "date": "2026-12-07T11:21:08+00:00",
+      "source": "MIT Tech Review",
+      "lang": "en",
+      "category": "Research",
+      "priority": 1
+    },
+    {
+      "id": "807912554a19",
+      "title": "生成AIで効率化の実感は7割超、ただ売上・利益増は1割未満……“稼ぐ1割”に近づくには？",
+      "url": "https://www.itmedia.co.jp/news/article/2612/07/2000003797/",
+      "summary": "メンバーズは12月3日、生成AIの活用状況に関する企業向け調査の結果を発表した。工数削減の実感が7割を超える一方で売上増は4.9％にとどまり、成果と結び付く取り組みとして経営の定期確認など3つを挙げた。",
+      "date": "2026-12-07T09:46:33+00:00",
+      "source": "ITmedia News",
+      "lang": "ja",
+      "category": "Tech",
+      "priority": 2
+    },
+    {
+      "id": "3f81e16f7b3d",
+      "title": "LLM UI Smells & How to Avoid Them",
+      "url": "https://simonwillison.net/2026/Dec/7/llm-ui-smells/",
+      "summary": "LLM UI Smells & How to Avoid Them Everyone is familiar with the tells of LLM-generated text - \"worth naming\", \"No X, no Y\", \"that's why X mattered\", etc. The more you lean into tools like Claude to help with UI design the more you start to notice the",
+      "date": "2026-12-07T05:33:18+00:00",
+      "source": "Simon Willison",
+      "lang": "en",
+      "category": "Prompts",
+      "priority": 1
+    },
+    {
+      "id": "74ee4fae2813",
+      "title": "AIで時短しても成果が増えない？──韓国1.6万人調査が示したAI効率化の“不都合な真実”",
+      "url": "https://www.itmedia.co.jp/news/article/2612/07/2000003717/",
+      "summary": "韓国銀行に所属する研究者らが2月に発表した論文「Generative AI and the Reallocation of Time: Productivity, Leisure, and Fulfilling Work」は、生成AIによる業務時間の短縮が、なぜ実際の生産性向上に結びつかないのかを韓国の労働者調査から分析した研究報告だ。",
+      "date": "2026-12-07T03:00:00+00:00",
+      "source": "ITmedia News",
       "lang": "ja",
       "category": "Tech",
       "priority": 2
@@ -25,17 +69,6 @@
       "priority": 1
     },
     {
-      "id": "5021cb99f8d7",
-      "title": "Apple could build an App Store for AI agents",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
-      "summary": "We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party services. There had been speculation that those third-party extensions could get their own section of the App Store. But the latest f",
-      "date": "2026-12-06T19:11:59+00:00",
-      "source": "The Verge",
-      "lang": "en",
-      "category": "Tech",
-      "priority": 2
-    },
-    {
       "id": "6fdaff1353d8",
       "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
       "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
@@ -45,17 +78,6 @@
       "lang": "en",
       "category": "Industry",
       "priority": 1
-    },
-    {
-      "id": "7d474ec9f74d",
-      "title": "YouTube is demonetizing AI music",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
-      "summary": "YouTube is demonetizing AI-generated music across its platforms. The move comes after other streaming platforms including Tidal and Deezer have taken steps to remove most fully AI-generated music from their royalty pools. It's also launching a new li",
-      "date": "2026-12-06T16:21:15+00:00",
-      "source": "The Verge",
-      "lang": "en",
-      "category": "Tech",
-      "priority": 2
     },
     {
       "id": "86ac1fc81dd8",
@@ -80,17 +102,6 @@
       "priority": 1
     },
     {
-      "id": "3a1adfac57c7",
-      "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
-      "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
-      "summary": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
-      "date": "2026-12-05T18:51:03+00:00",
-      "source": "TechCrunch AI",
-      "lang": "en",
-      "category": "Industry",
-      "priority": 1
-    },
-    {
       "id": "28e6f6ca8de1",
       "title": "Fantastic ML Discoveries and Where to Find Them",
       "url": "https://bair.berkeley.edu/blog/2026/12/05/fantasticml/",
@@ -102,15 +113,15 @@
       "priority": 1
     },
     {
-      "id": "9b0f60682fb7",
-      "title": "November sponsors-only newsletter",
-      "url": "https://simonwillison.net/2026/Dec/4/november/",
-      "summary": "I just sent the November edition of my sponsors-only monthly newsletter. If you are a sponsor (or start a sponsorship now) you can access it here. This month: LLM inflection points at AIE Code Summit Engineering impact of LLMs on Lenny's Podcast My m",
-      "date": "2026-12-04T18:48:52+00:00",
-      "source": "Simon Willison",
+      "id": "7a6d0ce14ee3",
+      "title": "Welcome to the age of AI paranoia",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1049105/shrek-5-dragon-ai-paranoia",
+      "summary": "Hollywood has increasingly embraced AI, but many people have made it clear that they won't support entertainment that in any way uses machine-generated assets, which is probably why many studios aren't open about when they use the technology. But tha",
+      "date": "2026-12-04T21:47:34+00:00",
+      "source": "The Verge",
       "lang": "en",
-      "category": "Prompts",
-      "priority": 1
+      "category": "Tech",
+      "priority": 2
     },
     {
       "id": "36c9e1ec4903",
