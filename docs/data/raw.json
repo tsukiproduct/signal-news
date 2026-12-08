@@ -1,7 +1,117 @@
 {
-  "fetched_at": "2026-12-07T14:57:16.497786+00:00",
-  "total": 38,
+  "fetched_at": "2026-12-08T00:05:48.065757+00:00",
+  "total": 43,
   "items": [
+    {
+      "id": "d1c0f1acf11f",
+      "title": "サステナビリティ・建設・エネルギー領域の採用代行サービス",
+      "url": "https://ascii.jp/elem/000/004/458/4458619/?rss",
+      "summary": "アスエネ株式会社は12月1日、サステナビリティ採用AIプラットフォーム「ASUENE CAREER」において、企業の採用業務を代行するサービス「AI RPO」の提供を発表した。",
+      "date": "2026-12-07T23:30:00+00:00",
+      "source": "ASCII.jp",
+      "lang": "ja",
+      "category": "Tech",
+      "priority": 2
+    },
+    {
+      "id": "370113a70837",
+      "title": "Instinct and DoorDash team up for agent-led deliveries",
+      "url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
+      "summary": "Want AI to order a burrito for you? A new partnership between Instinct and DoorDash threatens to bring a new level of automation to food delivery.",
+      "date": "2026-12-07T23:21:34+00:00",
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "category": "Industry",
+      "priority": 1
+    },
+    {
+      "id": "c7acab19b31e",
+      "title": "A web app for running live transcription through Cohere Transcribe 2",
+      "url": "https://simonwillison.net/2026/Dec/7/transcribe-2/",
+      "summary": "Cohere released their new Transcribe 2 family of speech-to-text models this morning - two models, one full-sized and one \"nano\" variant, both under the Apache 2.0 license. I had Claude Opus 5.5 help build a web app for exercising the models which upg",
+      "date": "2026-12-07T21:46:56+00:00",
+      "source": "Simon Willison",
+      "lang": "en",
+      "category": "Prompts",
+      "priority": 1
+    },
+    {
+      "id": "c6fab0bbe29f",
+      "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
+      "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+      "summary": "DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024.",
+      "date": "2026-12-07T21:23:35+00:00",
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "category": "Industry",
+      "priority": 1
+    },
+    {
+      "id": "7c45146b4928",
+      "title": "AIが作るUIの「AI臭さ」を回避する方法",
+      "url": "https://gigazine.net/news/20261208-llm-ui-smells/",
+      "summary": "大規模言語モデル(LLM)に代表されるAIが生成するユーザーインターフェース(UI)にはしばしば「不必要で過剰な装飾」や「文脈にそぐわない構造」といった不自然な要素が見られることがあり、AIの介在を嗅ぎつけられてしまうことから「臭い」にたとえられることがあります。ビーレフェルト大学の研究グループBIREPはAI生成UIの「臭い」について分析を行い、人間工学に基づく洗練されたインターフェースを構築するための実践的なガイドラインをGistにて公開しています。続きを読む...",
+      "date": "2026-12-07T21:00:00+00:00",
+      "source": "Gigazine",
+      "lang": "ja",
+      "category": "Tech",
+      "priority": 2
+    },
+    {
+      "id": "677b73aa45b5",
+      "title": "Suno wants to redefine what counts as AI-generated music with new label",
+      "url": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
+      "summary": "The new label doesn't indicate that there was no or minimal use of AI in the creation process.",
+      "date": "2026-12-07T20:00:00+00:00",
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "category": "Industry",
+      "priority": 1
+    },
+    {
+      "id": "2c0989a30aa9",
+      "title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
+      "url": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
+      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Cryptography—which hides sensitive data like bank information and state secrets behind exceedingly difficult mat",
+      "date": "2026-12-07T18:28:21+00:00",
+      "source": "MIT Tech Review",
+      "lang": "en",
+      "category": "Research",
+      "priority": 1
+    },
+    {
+      "id": "973675289a8d",
+      "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
+      "summary": "Google is launching a new 5-Day AI Evaluation Intensive course with Kaggle, and registration is now open.",
+      "date": "2026-12-07T18:00:00+00:00",
+      "source": "Google Developers",
+      "lang": "en",
+      "category": "Tech",
+      "priority": 1
+    },
+    {
+      "id": "1d4d62b0f2a1",
+      "title": "適性検査AIおすすめ7選！導入メリットと選び方・生成AI不正への対策も解説",
+      "url": "https://ainow.ai/2026/12/08/278635/?utm_source=rss&utm_medium=rss&utm_campaign=%25e9%2581%25a9%25e6%2580%25a7%25e6%25a4%259c%25e6%259f%25bbai%25e3%2581%258a%25e3%2581%2599%25e3%2581%2599%25e3%2582%25817%25e9%2581%25b8%25ef%25bc%2581%25e5%25b0%258e%25e5%2585%25a5%25e3%2583%25a1%25e3%2583%25aa%25e3%2583%2583%25e3%2583%2588%25e3%2581%25a8%25e9%2581%25b8%25e3%2581%25b3%25e6%2596%25b9%25e3%2583%25bb",
+      "summary": "応募者が増えて適性検査の結果を読み込む時間が足りず、面接官ごとの評価のばらつきにも悩んでいる採用担当者は多いでしょう。 AI適性検査とは、AIが受検データを分析して活躍可能性を予測したり、Web受検の不正を監視したりする... The post 適性検査AIおすすめ7選！導入メリットと選び方・生成AI不正への対策も解説 first appeared on AI専門ニュースメディア AINOW.",
+      "date": "2026-12-07T17:48:21+00:00",
+      "source": "AINOW",
+      "lang": "ja",
+      "category": "AI",
+      "priority": 1
+    },
+    {
+      "id": "f5cfad3b81c3",
+      "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
+      "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+      "summary": "Copilot Fusion chooses the models, workflow, and reasoning effort for every turn of an agentic coding task. Here's how we built it, and how it ranked first on the Artificial Analysis Coding Agent Index. The post Copilot Fusion: #1 among coding agents",
+      "date": "2026-12-07T16:54:29+00:00",
+      "source": "GitHub AI & ML",
+      "lang": "en",
+      "category": "Prompts",
+      "priority": 1
+    },
     {
       "id": "ed33ec441b90",
       "title": "The Download: OpenAI’s chief scientist has an AI slowdown plan",
@@ -69,17 +179,6 @@
       "priority": 1
     },
     {
-      "id": "6fdaff1353d8",
-      "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
-      "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
-      "summary": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI detection tool as “infallible.”",
-      "date": "2026-12-06T16:32:36+00:00",
-      "source": "TechCrunch AI",
-      "lang": "en",
-      "category": "Industry",
-      "priority": 1
-    },
-    {
       "id": "86ac1fc81dd8",
       "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 5)",
       "url": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
@@ -111,17 +210,6 @@
       "lang": "en",
       "category": "Research",
       "priority": 1
-    },
-    {
-      "id": "7a6d0ce14ee3",
-      "title": "Welcome to the age of AI paranoia",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1049105/shrek-5-dragon-ai-paranoia",
-      "summary": "Hollywood has increasingly embraced AI, but many people have made it clear that they won't support entertainment that in any way uses machine-generated assets, which is probably why many studios aren't open about when they use the technology. But tha",
-      "date": "2026-12-04T21:47:34+00:00",
-      "source": "The Verge",
-      "lang": "en",
-      "category": "Tech",
-      "priority": 2
     },
     {
       "id": "36c9e1ec4903",
@@ -300,17 +388,6 @@
       "priority": 2
     },
     {
-      "id": "192e97361d7c",
-      "title": "State of Open Source on Hugging Face: Fall 2026",
-      "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
-      "summary": "",
-      "date": "2026-11-30T22:15:02+00:00",
-      "source": "Hugging Face Blog",
-      "lang": "en",
-      "category": "Prompts",
-      "priority": 1
-    },
-    {
       "id": "73ffbd7264b7",
       "title": "Amazon takes another shot at productivity software, this time with AI agents",
       "url": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/",
@@ -397,28 +474,6 @@
       "lang": "en",
       "category": "Tech",
       "priority": 2
-    },
-    {
-      "id": "9b3690cfe6da",
-      "title": "Management consulting is not a thin wrapper on intelligence",
-      "url": "https://www.normaltech.ai/p/management-consulting-is-not-a-thin",
-      "summary": "Consulting as a test case for AI's impact on knowledge work",
-      "date": "2026-11-23T20:12:32+00:00",
-      "source": "AI Snake Oil",
-      "lang": "en",
-      "category": "Safety",
-      "priority": 2
-    },
-    {
-      "id": "de98873a4329",
-      "title": "Introducing file slicing controls in the Gemini API",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/file-slicing-controls/",
-      "summary": "New file slicing controls and native Office file support in the Gemini API let agents inspect targeted slices across Google AI Studio and Vertex AI while paying only for…",
-      "date": "2026-11-23T16:12:00+00:00",
-      "source": "Google Developers",
-      "lang": "en",
-      "category": "Tech",
-      "priority": 1
     }
   ]
 }
