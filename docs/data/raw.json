@@ -1,36 +1,102 @@
 {
-  "fetched_at": "2026-12-08T07:21:42.378007+00:00",
-  "total": 44,
+  "fetched_at": "2026-12-08T15:20:00.137952+00:00",
+  "total": 46,
   "items": [
     {
-      "id": "76f71a844da9",
-      "title": "歌詞は人間、作曲はAI。それでもYouTubeでは「すべて生成AI」になるのか",
-      "url": "https://ascii.jp/elem/000/004/458/4458945/?rss",
-      "summary": "YouTubeは、完全にAIで生成された楽曲を音楽サブスクリプションの収益分配の対象から除外する施策を開始した。人間が作詞した楽曲などの扱いが不明瞭ななか、人間の創作行為をどう評価すべきかを考える。",
-      "date": "2026-12-08T06:00:00+00:00",
-      "source": "ASCII.jp",
-      "lang": "ja",
+      "id": "1a5852fc7365",
+      "title": "Roblox’s AI game-making tool is rolling out in the US",
+      "url": "https://www.theverge.com/games/1051753/roblox-build-ai-game-making-tool-us",
+      "summary": "Roblox's Build feature, which lets users create games on their mobile phones with AI prompts, is rolling out in the US starting today. Players age 9 or older who have had their age verified will be eligible to use the tool, according to spokesperson ",
+      "date": "2026-12-08T14:32:39+00:00",
+      "source": "The Verge",
+      "lang": "en",
       "category": "Tech",
       "priority": 2
     },
     {
-      "id": "2aab9c65712e",
-      "title": "AIコーディングエージェントを並列で動かしたら、自分の役割がPMになってきた",
-      "url": "https://ascii.jp/elem/000/004/458/4458349/?rss",
-      "summary": "Webアプリケーション開発でAIコーディングエージェントを並列で動かしています。 今では、Claude CodeやCodexのセッションを5〜10個同時に稼働させることが増えてきました。AIへの指示で迷ったときに拠り所にしたのは、「自分がエンジニアとしてPMに何を求めていたか」でした。 この記事では、その考え方と、それを形にした環境を紹介します。",
-      "date": "2026-12-08T06:00:00+00:00",
-      "source": "ASCII.jp",
-      "lang": "ja",
+      "id": "9c383e7e8a7d",
+      "title": "The Verge’s 2026 in review",
+      "url": "https://www.theverge.com/tech/1051634/2026-in-review-ai-elon-musk-gta-6-foldables",
+      "summary": "2026 was a year worth remembering, for better or worse. Over the next month, The Verge will once again be publishing our reporters’ reflections on the last 12 months of tech, political, and cultural trends. If you’ve struggled to keep straight the AI",
+      "date": "2026-12-08T14:10:00+00:00",
+      "source": "The Verge",
+      "lang": "en",
       "category": "Tech",
       "priority": 2
     },
     {
-      "id": "b5b4e46202d3",
-      "title": "「GitHub Copilot」導入企業、ITエンジニア新規採用が29％減 若手は約4割減 MITとMicrosoftが5414社を分析",
-      "url": "https://www.itmedia.co.jp/news/article/2612/08/2000003685/",
-      "summary": "米マサチューセッツ工科大学（MIT）とMicrosoft Researchに所属する研究者らが発表した論文「AI-Assisted Programming and Labor Demand」は、AIコーディング支援ツールの企業導入が、技術職の採用や雇用構造に与える因果効果を分析した研究報告だ。",
-      "date": "2026-12-08T03:00:00+00:00",
+      "id": "2ff78601cf2f",
+      "title": "Grubhub co-founder’s AI-native food ordering startup Bites raises $6 million",
+      "url": "https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million/",
+      "summary": "Bites is focused on disrupting the online food ordering and delivery market by connecting consumers directly with restaurants through its app and AI assistants like ChatGPT, rather than relying on third-party marketplaces like DoorDash and Uber Eats.",
+      "date": "2026-12-08T14:00:00+00:00",
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "category": "Industry",
+      "priority": 1
+    },
+    {
+      "id": "c0c873bd3c9d",
+      "title": "The Download: The retro tech revival and AI’s communication problem",
+      "url": "https://www.technologyreview.com/2026/12/08/1151583/the-download-the-download-retro-tech-ai-cryptography-communication/",
+      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Why nostalgia and retro tech went mainstream this year Engaging with throwback tech used to be a niche pursuit t",
+      "date": "2026-12-08T13:10:00+00:00",
+      "source": "MIT Tech Review",
+      "lang": "en",
+      "category": "Research",
+      "priority": 1
+    },
+    {
+      "id": "4200d939acec",
+      "title": "New York Times sues SpaceX over Grok copyright infringement",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright",
+      "summary": "The New York Times is suing Elon Musk's SpaceX for copyright infringement, claiming the company unlawfully used its news articles to train and run its AI chatbot Grok. The lawsuit, filed in a San Francisco federal court on Monday, says SpaceX promote",
+      "date": "2026-12-08T13:09:28+00:00",
+      "source": "The Verge",
+      "lang": "en",
+      "category": "Tech",
+      "priority": 2
+    },
+    {
+      "id": "bb186ceca28b",
+      "title": "Suno、YouTubeのAI楽曲収益化除外に「趣旨に同意」 人間の関与度を示す「Liner Notes」導入へ",
+      "url": "https://www.itmedia.co.jp/news/article/2612/08/2000003843/",
+      "summary": "音楽生成AIを手掛けるSunoは、YouTubeが完全AI生成楽曲を収益化対象から除外する方針を示したことを受け、AIと人間の創造性に関する4原則を発表した。YouTubeの決定の趣旨に同意しつつ、収益化は人間の労力と意図で判断すべきと主張。今後数週間で、人間の関与度を示す「Liner Notes」機能やバッジを導入する。",
+      "date": "2026-12-08T12:30:06+00:00",
       "source": "ITmedia News",
+      "lang": "ja",
+      "category": "Tech",
+      "priority": 2
+    },
+    {
+      "id": "658230268b4f",
+      "title": "Inco AI wants to speed up AI inference using, you guessed it, AI agents",
+      "url": "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/",
+      "summary": "Inco, a six-month-old startup that just raised $45 million, uses AI agents to make other AI run faster and cheaper, but because the chips it needs are expensive and its research is free for anyone to use, it's betting that its hard-earned engineering",
+      "date": "2026-12-08T11:00:00+00:00",
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "category": "Industry",
+      "priority": 1
+    },
+    {
+      "id": "40362800af0e",
+      "title": "動画生成AIは高額なモデルほど高性能なのか？28種類のモデルの料金と実際の生成結果をOpenRouterが比較",
+      "url": "https://gigazine.net/news/20261208-openrouter-movie-generative-ai/",
+      "summary": "AIによる数秒間の動画生成にかかる費用はモデルによってわずか8円程度で済むこともあれば、250円以上かかることもあります。この価格差が生成される動画の品質にどれほど反映されるのかについて、複数のAIモデルを統一されたAPIで利用できるサービス「OpenRouter」が、動画生成AIモデル28種類のAPI利用料金を比較した結果を公開しました。続きを読む...",
+      "date": "2026-12-08T11:00:00+00:00",
+      "source": "Gigazine",
+      "lang": "ja",
+      "category": "Tech",
+      "priority": 2
+    },
+    {
+      "id": "091395193bdb",
+      "title": "Claude Codeがユーザーのトークンを勝手に消費してAnthropicへのバグ報告を作成しているとの指摘",
+      "url": "https://gigazine.net/news/20261208-claude-code-bug-report/",
+      "summary": "AnthropicのAIコーディングツール「Claude Code」が、ユーザーから指示されていないにもかかわらずユーザー自身のトークンを消費してAnthropicに提出するバグ報告の下書きを作成しているとの指摘が上がっています。バグ報告の下書きを自動で作成する機能はデフォルトで有効になっており、ユーザーの間で物議を醸しています。続きを読む...",
+      "date": "2026-12-08T08:55:00+00:00",
+      "source": "Gigazine",
       "lang": "ja",
       "category": "Tech",
       "priority": 2
@@ -179,17 +245,6 @@
       "priority": 1
     },
     {
-      "id": "f8e458ce7bab",
-      "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
-      "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
-      "summary": "Anything is recommending that its app-building customers migrate to rival Replit.",
-      "date": "2026-12-06T21:42:49+00:00",
-      "source": "TechCrunch AI",
-      "lang": "en",
-      "category": "Industry",
-      "priority": 1
-    },
-    {
       "id": "86ac1fc81dd8",
       "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 5)",
       "url": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
@@ -308,28 +363,6 @@
       "source": "AINOW",
       "lang": "ja",
       "category": "AI",
-      "priority": 1
-    },
-    {
-      "id": "6808058c3644",
-      "title": "Rethinking governance for AI at scale",
-      "url": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/",
-      "summary": "The golden rule of good design is: The most sophisticated solutions are almost invisible. A well-designed transit system gets riders where they need to go without asking them to decipher cryptic signage. A thoughtfully designed machine displays opera",
-      "date": "2026-12-03T14:00:00+00:00",
-      "source": "MIT Tech Review",
-      "lang": "en",
-      "category": "Research",
-      "priority": 1
-    },
-    {
-      "id": "0c9985ce93b9",
-      "title": "Building for two complementary modes of AI work",
-      "url": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/",
-      "summary": "To decide how much authority to grant an AI system, first ask whether having a human in the loop would actually improve the outcome. With Gartner predicting that AI will resolve 80% of common customer service issues by 2029, more companies are weighi",
-      "date": "2026-12-03T14:00:00+00:00",
-      "source": "MIT Tech Review",
-      "lang": "en",
-      "category": "Research",
       "priority": 1
     },
     {
@@ -474,17 +507,6 @@
       "lang": "en",
       "category": "Prompts",
       "priority": 1
-    },
-    {
-      "id": "dad9742e3b9b",
-      "title": "Amazon says hackers' AI agents found and exploited 0-day with little human input",
-      "url": "https://arstechnica.com/security/2026/11/amazon-says-hackers-ai-agents-found-and-exploited-0-day-with-little-human-input/",
-      "summary": "The Cairn AI framework is proving to be a boon for defenders and attackers.",
-      "date": "2026-11-24T12:30:05+00:00",
-      "source": "Ars Technica",
-      "lang": "en",
-      "category": "Tech",
-      "priority": 2
     }
   ]
 }
