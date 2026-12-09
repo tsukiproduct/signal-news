@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-08T22:09:57.832007+00:00",
-  "fetched_at": "2026-12-08T22:07:06.864355+00:00",
+  "updated_at": "2026-12-09T06:22:46.129169+00:00",
+  "fetched_at": "2026-12-09T06:17:56.831030+00:00",
   "total": 48,
   "curated": true,
   "items": [
@@ -173,30 +173,6 @@
       "translation_status": "machine"
     },
     {
-      "id": "5f461180d4ba",
-      "title": "datasette-llm 0.2a0",
-      "url": "https://simonwillison.net/2026/Dec/5/datasette-llm/",
-      "summary": "Release: datasette-llm 0.2a0 Installing Datasette Agent always pulls in the datasette-llm dependency, which itself pulls in LLM. datasette-llm now adds a datasette llm sub-command to Datasette which makes all of the standard LLM commands available. T",
-      "date": "2026-12-05T23:12:52+00:00",
-      "source": "Simon Willison",
-      "lang": "en",
-      "category": "Prompts",
-      "priority": 1,
-      "score": 8,
-      "reason": "Concrete new command released for Datasette, but alpha status and regional details unclear.",
-      "summary_ja": "datasette-llm 0.2a0がリリースされ、Datasetteに「datasette llm」サブコマンドを追加し、標準LLMコマンドを利用可能にしました。",
-      "title_ja": "Datasette向けLLMプラグイン「datasette-llm 0.2a0」リリース",
-      "title_en": "datasette-llm 0.2a0 plugin released for Datasette",
-      "summary_en": "datasette-llm 0.2a0 adds a `datasette llm` sub-command to Datasette, making standard LLM commands available within the tool.",
-      "useful_for_ja": "DatasetteユーザーでLLM連携を求める開発者",
-      "useful_for_en": "Datasette users seeking LLM integration",
-      "try_next_ja": "プラグインをインストールし、`datasette llm`コマンドを試す",
-      "try_next_en": "Install the plugin and try the `datasette llm` command",
-      "caveat_ja": "アルファ版（0.2a0）。日本での提供や制限は抜粋に記載なし。出典を確認してください。",
-      "caveat_en": "Alpha release (0.2a0); Japan availability and limitations not specified; check the source.",
-      "translation_status": "machine"
-    },
-    {
       "id": "36c9e1ec4903",
       "title": "Expanding AI access for California’s public servants",
       "url": "https://openai.com/index/expanding-ai-access-california-government",
@@ -290,30 +266,6 @@
       "try_next_en": "Apply the article's checklist in your next PR review to catch and fix LLM-style phrasing",
       "caveat_ja": "著者の経験則。定量的評価や自動検出ツールは未提供",
       "caveat_en": "Author's heuristic; no quantitative benchmarks or automated detection tools provided",
-      "translation_status": "machine"
-    },
-    {
-      "id": "86ac1fc81dd8",
-      "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 5)",
-      "url": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
-      "summary": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 5) A video introduction to Datasette Agent, the AI assistant for Datasette that can help analyze and explore data held in a SQLite database. This demo also shows Dat",
-      "date": "2026-12-05T23:57:34+00:00",
-      "source": "Simon Willison",
-      "lang": "en",
-      "category": "Prompts",
-      "priority": 1,
-      "score": 7,
-      "reason": "Released tool for SQLite users, but no pricing or access change detailed.",
-      "summary_ja": "Datasette Agentが公開され、SQLiteデータベース内のデータを分析・探索するAIアシスタントとして利用できます。動画デモで紹介されています。",
-      "title_ja": "SQLiteデータ分析向けAIアシスタント「Datasette Agent」公開",
-      "title_en": "Datasette Agent AI assistant released for SQLite data analysis",
-      "summary_en": "Datasette Agent has been released as an AI assistant for analyzing and exploring data in SQLite databases, introduced via a video demo.",
-      "useful_for_ja": "SQLiteを扱う開発者やデータ分析者",
-      "useful_for_en": "Developers and analysts working with SQLite",
-      "try_next_ja": "Datasette環境でAgentをインストールし、サンプルデータベースでクエリを試す",
-      "try_next_en": "Install the Agent in a Datasette environment and test queries on a sample database",
-      "caveat_ja": "価格、日本での提供状況、制限事項は抜粋に記載なし。出典を確認してください。",
-      "caveat_en": "Pricing, Japan availability, and limitations are not specified in the excerpt; check the source.",
       "translation_status": "machine"
     },
     {
@@ -485,18 +437,74 @@
       "translation_status": "machine"
     },
     {
-      "id": "78927657ccd4",
-      "title": "Microsoft、最先端AIの公開前の政府審査義務化を提言 2027年上半期の法制化を要請",
-      "url": "https://www.itmedia.co.jp/news/article/2612/09/2000003848/",
-      "summary": "Microsoftは、AIの安全性に関する白書「AI Safety Can't Wait」を公開し、米連邦議会に2027年上半期での包括的なAI安全法の成立を求めた。最先端AIモデルの公開前における政府審査の義務化や、暗号解読を目的とするAIの民間利用制限、自律的な自己改良の禁止などを提案している。",
-      "date": "2026-12-08T21:53:09+00:00",
+      "id": "53a32b01eeed",
+      "title": "AIコーディングエージェントを並列で動かしたら、自分の役割がPMになってきた",
+      "url": "https://ascii.jp/elem/000/004/458/4458354/?rss",
+      "summary": "AWS 環境に反映する前のリリースPRを、Claude（claude-code-action）にレビューさせてみました。Claude が何を根拠に判定しているかと、そのためのPR本文の設計をまとめます。",
+      "date": "2026-12-09T06:00:00+00:00",
+      "source": "ASCII.jp",
+      "lang": "ja",
+      "category": "Tech",
+      "priority": 2,
+      "score": 5,
+      "reason": "未評価",
+      "summary_ja": "AWS 環境に反映する前のリリースPRを、Claude（claude-code-action）にレビューさせてみました。Claude が何を根拠に判定しているかと、そのためのPR本文の設計をまとめます。"
+    },
+    {
+      "id": "22c3bb37b5e3",
+      "title": "Google、画像生成AI「Nano Banana 3」発表 無料ユーザーも利用可能",
+      "url": "https://www.itmedia.co.jp/news/article/2612/09/2000003851/",
+      "summary": "Googleは、画像生成・編集AIモデルの最新版「Nano Banana 3」を発表し、GeminiアプリやGoogle検索などでグローバル提供を開始した。画像内の要素を個別に編集できるほか、レイヤー分割や透過背景の生成にも対応。Geminiアプリでは無料プランを含む18歳以上の全ユーザーが利用できる。",
+      "date": "2026-12-09T05:33:05+00:00",
+      "source": "ITmedia News",
+      "lang": "ja",
+      "category": "ImageVideo",
+      "priority": 2,
+      "score": 5,
+      "reason": "未評価",
+      "summary_ja": "Googleは、画像生成・編集AIモデルの最新版「Nano Banana 3」を発表し、GeminiアプリやGoogle検索などでグローバル提供を開始した。画像内の要素を個別に編集できるほか、レイヤー分割や透過背景の生成にも対応。Geminiアプリでは無料プランを含む18歳以上の全ユーザーが利用できる。"
+    },
+    {
+      "id": "15cdc3f9d710",
+      "title": "ITエンジニア雇用、2031年に最大76%減の試算 鍵は「AIのコードレビュー能力」 655社を米ハーバード大が分析",
+      "url": "https://www.itmedia.co.jp/news/article/2612/09/2000003718/",
+      "summary": "米ハーバード大学に所属する研究者らが発表した論文「Artificial Intelligence in the Firm: Bottlenecks in Software Production」は、生成AIの導入がソフトウェア開発の生産性や最終成果物、雇用に与える影響を検証した研究報告だ。",
+      "date": "2026-12-09T03:00:00+00:00",
       "source": "ITmedia News",
       "lang": "ja",
       "category": "Tech",
       "priority": 2,
       "score": 5,
       "reason": "未評価",
-      "summary_ja": "Microsoftは、AIの安全性に関する白書「AI Safety Can't Wait」を公開し、米連邦議会に2027年上半期での包括的なAI安全法の成立を求めた。最先端AIモデルの公開前における政府審査の義務化や、暗号解読を目的とするAIの民間利用制限、自律的な自己改良の禁止などを提案している。"
+      "summary_ja": "米ハーバード大学に所属する研究者らが発表した論文「Artificial Intelligence in the Firm: Bottlenecks in Software Production」は、生成AIの導入がソフトウェア開発の生産性や最終成果物、雇用に与える影響を検証した研究報告だ。"
+    },
+    {
+      "id": "4d8f61469d24",
+      "title": "企業「もっとAI使え」→2倍使っても成果は1割増にとどまる トークン消費量と生産性の関係、ITエンジニア404人を分析",
+      "url": "https://www.itmedia.co.jp/news/article/2612/09/2000003820/",
+      "summary": "米カーネギーメロン大学やJetBrains、米カリフォルニア大学アーバイン校に所属する研究者らが発表した論文「The AI Era’s Lines of Code? A Case Study on What an Engineer’s Token Spend Measures」は、AIコーディングエージェントにおけるエンジニアのトークン消費量と、コミット数で測った成果との関係を検証した研究報告だ。",
+      "date": "2026-12-09T03:00:00+00:00",
+      "source": "ITmedia News",
+      "lang": "ja",
+      "category": "Tech",
+      "priority": 2,
+      "score": 5,
+      "reason": "未評価",
+      "summary_ja": "米カーネギーメロン大学やJetBrains、米カリフォルニア大学アーバイン校に所属する研究者らが発表した論文「The AI Era’s Lines of Code? A Case Study on What an Engineer’s Token Spend Measures」は、AIコーディングエージェントにおけるエンジニアのトークン消費量と、コミット数で測った成果との関係を検証した研究報告だ。"
+    },
+    {
+      "id": "7b2ca1b474ab",
+      "title": "Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers",
+      "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
+      "summary": "Microsoft on Tuesday warned that AI has already gotten so out of control, agents have created their own language to communicate in ways humans can't understand. It is calling for immediate regulation of AI labs building dangerous models.",
+      "date": "2026-12-08T23:06:51+00:00",
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "category": "Industry",
+      "priority": 1,
+      "score": 5,
+      "reason": "未評価",
+      "summary_ja": "Microsoft on Tuesday warned that AI has already gotten so out of control, agents have created their own language to communicate in ways humans can't understand. It is calling for immediate regulation of AI labs building dangerous models."
     },
     {
       "id": "da747770fa09",
@@ -583,20 +591,6 @@
       "summary_ja": "Starting today, our Usage Policy will prohibit using Claude to develop novel or improved methods to break widely used cryptography, or to solve the mathematical problems its security relies on. — Anthropic, Updates to our Usage Policy and cyber safeg"
     },
     {
-      "id": "e0a6fad852f6",
-      "title": "Microsoft says ‘humanity has lost control’ of AI, and it’s time to do something about it",
-      "url": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
-      "summary": "Microsoft President Brad Smith delivered a stark warning to a crowd gathered in Washington, DC, on Tuesday: \"Humanity has lost control, collectively, over the AI we have created.\" The response, he said, should be swift legislative action as Congress'",
-      "date": "2026-12-08T18:21:20+00:00",
-      "source": "The Verge",
-      "lang": "en",
-      "category": "Tech",
-      "priority": 2,
-      "score": 5,
-      "reason": "未評価",
-      "summary_ja": "Microsoft President Brad Smith delivered a stark warning to a crowd gathered in Washington, DC, on Tuesday: \"Humanity has lost control, collectively, over the AI we have created.\" The response, he said, should be swift legislative action as Congress'"
-    },
-    {
       "id": "45e3257a40c9",
       "title": "Quiver debuts a newsreader that uses AI to organize articles by topic",
       "url": "https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/",
@@ -639,20 +633,6 @@
       "summary_ja": "Niantic Spatial has unveiled Vega, an AI model that can turn photos and sensor data into an accurate 3D map of the real world much faster than previously possible. The company—a spinout from Niantic, which created the hugely popular mobile game Pokém"
     },
     {
-      "id": "6be4a9f92f6a",
-      "title": "Nori launches an AI agent to help families manage their everyday lives",
-      "url": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/",
-      "summary": "SuperNori can plan meals, order groceries, make phone calls, organize family documents, and more.",
-      "date": "2026-12-08T16:00:00+00:00",
-      "source": "TechCrunch AI",
-      "lang": "en",
-      "category": "Industry",
-      "priority": 1,
-      "score": 5,
-      "reason": "未評価",
-      "summary_ja": "SuperNori can plan meals, order groceries, make phone calls, organize family documents, and more."
-    },
-    {
       "id": "c0c873bd3c9d",
       "title": "The Download: The retro tech revival and AI’s communication problem",
       "url": "https://www.technologyreview.com/2026/12/08/1151583/the-download-the-download-retro-tech-ai-cryptography-communication/",
@@ -665,34 +645,6 @@
       "score": 5,
       "reason": "未評価",
       "summary_ja": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Why nostalgia and retro tech went mainstream this year Engaging with throwback tech used to be a niche pursuit t"
-    },
-    {
-      "id": "bb186ceca28b",
-      "title": "Suno、YouTubeのAI楽曲収益化除外に「趣旨に同意」 人間の関与度を示す「Liner Notes」導入へ",
-      "url": "https://www.itmedia.co.jp/news/article/2612/08/2000003843/",
-      "summary": "音楽生成AIを手掛けるSunoは、YouTubeが完全AI生成楽曲を収益化対象から除外する方針を示したことを受け、AIと人間の創造性に関する4原則を発表した。YouTubeの決定の趣旨に同意しつつ、収益化は人間の労力と意図で判断すべきと主張。今後数週間で、人間の関与度を示す「Liner Notes」機能やバッジを導入する。",
-      "date": "2026-12-08T12:30:06+00:00",
-      "source": "ITmedia News",
-      "lang": "ja",
-      "category": "Tech",
-      "priority": 2,
-      "score": 5,
-      "reason": "未評価",
-      "summary_ja": "音楽生成AIを手掛けるSunoは、YouTubeが完全AI生成楽曲を収益化対象から除外する方針を示したことを受け、AIと人間の創造性に関する4原則を発表した。YouTubeの決定の趣旨に同意しつつ、収益化は人間の労力と意図で判断すべきと主張。今後数週間で、人間の関与度を示す「Liner Notes」機能やバッジを導入する。"
-    },
-    {
-      "id": "40362800af0e",
-      "title": "動画生成AIは高額なモデルほど高性能なのか？28種類のモデルの料金と実際の生成結果をOpenRouterが比較",
-      "url": "https://gigazine.net/news/20261208-openrouter-movie-generative-ai/",
-      "summary": "AIによる数秒間の動画生成にかかる費用はモデルによってわずか8円程度で済むこともあれば、250円以上かかることもあります。この価格差が生成される動画の品質にどれほど反映されるのかについて、複数のAIモデルを統一されたAPIで利用できるサービス「OpenRouter」が、動画生成AIモデル28種類のAPI利用料金を比較した結果を公開しました。続きを読む...",
-      "date": "2026-12-08T11:00:00+00:00",
-      "source": "Gigazine",
-      "lang": "ja",
-      "category": "ImageVideo",
-      "priority": 2,
-      "score": 5,
-      "reason": "未評価",
-      "summary_ja": "AIによる数秒間の動画生成にかかる費用はモデルによってわずか8円程度で済むこともあれば、250円以上かかることもあります。この価格差が生成される動画の品質にどれほど反映されるのかについて、複数のAIモデルを統一されたAPIで利用できるサービス「OpenRouter」が、動画生成AIモデル28種類のAPI利用料金を比較した結果を公開しました。続きを読む..."
     },
     {
       "id": "0fa0ab410cdf",
@@ -745,6 +697,20 @@
       "caveat_ja": "価格・機能詳細は各社サイトで確認必要。記事は概要のみ",
       "caveat_en": "Pricing and feature details must be verified on vendor sites; article gives overview only",
       "translation_status": "machine"
+    },
+    {
+      "id": "ecddba576613",
+      "title": "Import AI 484: Semi-autonomous AI research; Google's cell LLM; and a love letter for an AI",
+      "url": "https://importai.substack.com/p/import-ai-484-semi-autonomous-ai",
+      "summary": "Who decides about the moon?",
+      "date": "2026-12-07T14:02:45+00:00",
+      "source": "Import AI",
+      "lang": "en",
+      "category": "Research",
+      "priority": 1,
+      "score": 5,
+      "reason": "未評価",
+      "summary_ja": "Who decides about the moon?"
     },
     {
       "id": "ed33ec441b90",
@@ -931,6 +897,20 @@
       "caveat_ja": "要旨は具体例、提供状況、制約を示していない。",
       "caveat_en": "Excerpt does not specify concrete examples, availability, or limitations.",
       "translation_status": "machine"
+    },
+    {
+      "id": "091409cdb77c",
+      "title": "Import AI 483: Google's self-healing datacenter; autonomous electrical engineering; AI and the scientific method",
+      "url": "https://importai.substack.com/p/import-ai-483-googles-self-healing",
+      "summary": "What else reaches back in time besides AI?",
+      "date": "2026-11-30T13:31:36+00:00",
+      "source": "Import AI",
+      "lang": "en",
+      "category": "Research",
+      "priority": 1,
+      "score": 5,
+      "reason": "未評価",
+      "summary_ja": "What else reaches back in time besides AI?"
     },
     {
       "id": "88eacd1b6c55",
