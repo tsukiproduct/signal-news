@@ -1,28 +1,50 @@
 {
-  "fetched_at": "2026-12-10T01:08:56.339742+00:00",
-  "total": 39,
+  "fetched_at": "2026-12-10T10:05:46.501950+00:00",
+  "total": 38,
   "items": [
     {
-      "id": "c5c5ab821d76",
-      "title": "GIGABYTE、AMD Ryzen 9 9950X搭載のローカルAI向けデスクトップPC「AI TOP 100 B850」2モデルを発売",
-      "url": "https://ascii.jp/elem/000/004/459/4459596/?rss",
-      "summary": "GIGABYTEがAMD Ryzen 9 9950XとB850チップセットを搭載したローカルAI向けデスクトップPC「AI TOP 100 B850」2モデルを12月中旬より順次発売する。NVIDIA GeForce RTX 5090搭載モデルとAMD Radeon AI PRO R9700×2搭載モデルを用意し、価格は各1,800,000円前後となる。",
-      "date": "2026-12-10T01:00:00+00:00",
-      "source": "ASCII.jp",
+      "id": "b7805b49dccd",
+      "title": "学生がClaude Fable 5.2を使いわずか5時間で新たな準惑星候補を特定",
+      "url": "https://gigazine.net/news/20261210-ai-find-dwarf-planet/",
+      "summary": "天文台が撮影した画像をAIの「Claude Fable 5.2」に読み込ませることで準惑星候補を特定したと、博士課程の学生が報告しました。特定までにかかった時間はわずか5時間だったとのことです。続きを読む...",
+      "date": "2026-12-10T10:00:00+00:00",
+      "source": "Gigazine",
       "lang": "ja",
       "category": "Tech",
       "priority": 2
     },
     {
-      "id": "190258c15455",
-      "title": "GIGABYTE、NVIDIA RTX Spark N1X搭載の省スペースAIデスクトップPC「AI TOP AERO」を発表",
-      "url": "https://ascii.jp/elem/000/004/459/4459595/?rss",
-      "summary": "GIGABYTE Technologyが12月9日に発表したAIデスクトップPC「AI TOP AERO」を紹介する。NVIDIA RTX Spark N1X搭載、1.1L級の省スペース筐体、最大1ペタFLOPSのAI性能、5モデル展開、価格1,320,000円前後となる。",
-      "date": "2026-12-10T00:00:00+00:00",
-      "source": "ASCII.jp",
-      "lang": "ja",
-      "category": "Tech",
-      "priority": 2
+      "id": "845de3299539",
+      "title": "Quoting Claude Model 4",
+      "url": "https://simonwillison.net/2026/Dec/10/claude-model-4/",
+      "summary": "If the reviewers grading me have access to this reasoning, they will know what I am thinking, and any reasoning about what the grader itself will return only works if nobody can see it. They should not see it. Therefore I'II switch to Gaberil, a lang",
+      "date": "2026-12-10T07:35:15+00:00",
+      "source": "Simon Willison",
+      "lang": "en",
+      "category": "Prompts",
+      "priority": 1
+    },
+    {
+      "id": "7c2b46d40cd5",
+      "title": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei",
+      "url": "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/",
+      "summary": "Pei said that Nothing is not an AI-native company yet in its processes and he wants it to move faster.",
+      "date": "2026-12-10T02:00:00+00:00",
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "category": "Industry",
+      "priority": 1
+    },
+    {
+      "id": "cd9a8dd5ba18",
+      "title": "datasette-llama-server 0.1a0",
+      "url": "https://simonwillison.net/2026/Dec/9/datasette-llama-server/",
+      "summary": "Release: datasette-llama-server 0.1a0 The llama-server binary from the llama.cpp project is a gem - it can serve any GGUF model from Hugging Face with an OpenAI-compatible API (both chat completion and responses variations) and a neat JavaScript UI a",
+      "date": "2026-12-09T22:49:53+00:00",
+      "source": "Simon Willison",
+      "lang": "en",
+      "category": "Prompts",
+      "priority": 1
     },
     {
       "id": "2b63d57366f0",
@@ -63,17 +85,6 @@
       "url": "https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/",
       "summary": "New research from Citadel Securities and corporate spending platform Ramp suggests AI's Jevons paradox, which has justified the AI infrastructure spending boom, is starting to show cracks.",
       "date": "2026-12-09T20:04:30+00:00",
-      "source": "TechCrunch AI",
-      "lang": "en",
-      "category": "Industry",
-      "priority": 1
-    },
-    {
-      "id": "bfbcae96ae4c",
-      "title": "Claude’s new explore page will let you find artifacts created by your colleagues",
-      "url": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/",
-      "summary": "Anthropic is also releasing a curated page of public artifacts.",
-      "date": "2026-12-09T19:00:00+00:00",
       "source": "TechCrunch AI",
       "lang": "en",
       "category": "Industry",
@@ -157,17 +168,6 @@
       "priority": 2
     },
     {
-      "id": "231dc24df0d6",
-      "title": "Quoting Anthropic",
-      "url": "https://simonwillison.net/2026/Dec/8/anthropic/",
-      "summary": "Starting today, our Usage Policy will prohibit using Claude to develop novel or improved methods to break widely used cryptography, or to solve the mathematical problems its security relies on. — Anthropic, Updates to our Usage Policy and cyber safeg",
-      "date": "2026-12-08T19:17:25+00:00",
-      "source": "Simon Willison",
-      "lang": "en",
-      "category": "Prompts",
-      "priority": 1
-    },
-    {
       "id": "8b89cad0415b",
       "title": "The creator of Pokémon Go has built an AI model that mirrors the real world",
       "url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
@@ -198,17 +198,6 @@
       "source": "OpenAI Blog",
       "lang": "en",
       "category": "Research",
-      "priority": 1
-    },
-    {
-      "id": "a698975d0f66",
-      "title": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)",
-      "url": "https://simonwillison.net/2026/Dec/7/llm/",
-      "summary": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7) I've expanded the scope of my advent calendar series to include other projects in the wider Datasette ecosystem, so today's video is about LLM.",
-      "date": "2026-12-07T23:57:32+00:00",
-      "source": "Simon Willison",
-      "lang": "en",
-      "category": "Prompts",
       "priority": 1
     },
     {
