@@ -1,7 +1,95 @@
 {
-  "fetched_at": "2026-12-10T10:05:46.501950+00:00",
-  "total": 38,
+  "fetched_at": "2026-12-10T19:25:43.759447+00:00",
+  "total": 40,
   "items": [
+    {
+      "id": "46ba075175e6",
+      "title": "Gemini in Chrome can now automatically apply saved AI skills",
+      "url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
+      "summary": "You can now have Chrome automatically apply skills, chat with Gemini to create a skill, and add reference files alongside your instructions.",
+      "date": "2026-12-10T18:49:39+00:00",
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "category": "Industry",
+      "priority": 1
+    },
+    {
+      "id": "9bbc1ad5fe74",
+      "title": "Cryptography for normies",
+      "url": "https://www.theverge.com/tech/1053594/explainer-cryptography-terms-elliptic-curve-post-quantum-ai",
+      "summary": "Last week, the federal government said that AI companies had found weaknesses in some of the cryptography that protects the internet. Details have been spotty. With a seemingly never-ending slew of government announcements, press releases, news stori",
+      "date": "2026-12-10T17:39:02+00:00",
+      "source": "The Verge",
+      "lang": "en",
+      "category": "Tech",
+      "priority": 2
+    },
+    {
+      "id": "649fd9affa25",
+      "title": "Accurate, robust transcription for real-world audio",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+      "summary": "Gemini Transcribe 1 and Live 1 bring higher-accuracy voice-agent streaming, 8-hour batch transcription, and 1,000-term biasing.",
+      "date": "2026-12-10T17:00:00+00:00",
+      "source": "Google Developers",
+      "lang": "en",
+      "category": "Tech",
+      "priority": 1
+    },
+    {
+      "id": "186609de096c",
+      "title": "Instinct brings its AI agent to Google Messages with RCS support",
+      "url": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/",
+      "summary": "The AI assistant is expanding its reach through a Google partnership that lets users interact with it via RCS, with no new app to download.",
+      "date": "2026-12-10T16:39:55+00:00",
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "category": "Industry",
+      "priority": 1
+    },
+    {
+      "id": "5a3d13f5cc53",
+      "title": "Sunflower’s AI email app is designed to make your inbox a calmer place",
+      "url": "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/",
+      "summary": "With $4.2 million in seed funding, Sunflower uses AI to personalize your inbox, reduce clutter, and help you respond to emails in your own voice.",
+      "date": "2026-12-10T15:20:13+00:00",
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "category": "Industry",
+      "priority": 1
+    },
+    {
+      "id": "849ecc633230",
+      "title": "Honoring human rights defenders",
+      "url": "https://openai.com/index/honoring-human-rights-defenders",
+      "summary": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.",
+      "date": "2026-12-10T14:00:00+00:00",
+      "source": "OpenAI Blog",
+      "lang": "en",
+      "category": "Research",
+      "priority": 1
+    },
+    {
+      "id": "98d7fe7a6fe1",
+      "title": "The Download: An AI doomsday forecast and the end of gas stations",
+      "url": "https://www.technologyreview.com/2026/12/10/1152196/the-download-ai-2027-doomsday-forecast-gas-stations-evs/",
+      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. A landmark report forecast AI doom by 2030. We checked if it’s on track In April 2025, the AI Futures Project re",
+      "date": "2026-12-10T13:10:00+00:00",
+      "source": "MIT Tech Review",
+      "lang": "en",
+      "category": "Research",
+      "priority": 1
+    },
+    {
+      "id": "ad2b6a1baae9",
+      "title": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss",
+      "url": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
+      "summary": "Conduct's valuation has jumped 4.5-fold in less than six months as investors double down on AI-driven software modernization for enterprises.",
+      "date": "2026-12-10T13:00:00+00:00",
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "category": "Industry",
+      "priority": 1
+    },
     {
       "id": "b7805b49dccd",
       "title": "学生がClaude Fable 5.2を使いわずか5時間で新たな準惑星候補を特定",
@@ -36,6 +124,17 @@
       "priority": 1
     },
     {
+      "id": "f4636e0c1161",
+      "title": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
+      "url": "https://huggingface.co/blog/evaleval-eu-ai-office",
+      "summary": "",
+      "date": "2026-12-10T00:00:00+00:00",
+      "source": "Hugging Face Blog",
+      "lang": "en",
+      "category": "Prompts",
+      "priority": 1
+    },
+    {
       "id": "cd9a8dd5ba18",
       "title": "datasette-llama-server 0.1a0",
       "url": "https://simonwillison.net/2026/Dec/9/datasette-llama-server/",
@@ -55,39 +154,6 @@
       "source": "Google Developers",
       "lang": "en",
       "category": "Tech",
-      "priority": 1
-    },
-    {
-      "id": "417ee2cd32e6",
-      "title": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
-      "url": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
-      "summary": "Valkai, a startup run by 29-year-old Vignesh Rajendran, announced a Series B round of funding on Wednesday that values the nearly two-year-old company at $1.5 billion.",
-      "date": "2026-12-09T22:19:32+00:00",
-      "source": "TechCrunch AI",
-      "lang": "en",
-      "category": "Industry",
-      "priority": 1
-    },
-    {
-      "id": "fb9402ac21b8",
-      "title": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
-      "url": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
-      "summary": "A neolab says it will go deep inside neural networks to understand how generative AI understands the physical world.",
-      "date": "2026-12-09T21:17:22+00:00",
-      "source": "TechCrunch AI",
-      "lang": "en",
-      "category": "Industry",
-      "priority": 1
-    },
-    {
-      "id": "e812542416b3",
-      "title": "AI’s Jevons paradox may be losing steam",
-      "url": "https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/",
-      "summary": "New research from Citadel Securities and corporate spending platform Ramp suggests AI's Jevons paradox, which has justified the AI infrastructure spending boom, is starting to show cracks.",
-      "date": "2026-12-09T20:04:30+00:00",
-      "source": "TechCrunch AI",
-      "lang": "en",
-      "category": "Industry",
       "priority": 1
     },
     {
@@ -201,17 +267,6 @@
       "priority": 1
     },
     {
-      "id": "2c0989a30aa9",
-      "title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
-      "url": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
-      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Cryptography—which hides sensitive data like bank information and state secrets behind exceedingly difficult mat",
-      "date": "2026-12-07T18:28:21+00:00",
-      "source": "MIT Tech Review",
-      "lang": "en",
-      "category": "Research",
-      "priority": 1
-    },
-    {
       "id": "973675289a8d",
       "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
       "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
@@ -253,28 +308,6 @@
       "source": "BAIR Blog",
       "lang": "en",
       "category": "Research",
-      "priority": 1
-    },
-    {
-      "id": "36c9e1ec4903",
-      "title": "Expanding AI access for California’s public servants",
-      "url": "https://openai.com/index/expanding-ai-access-california-government",
-      "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
-      "date": "2026-12-04T16:00:00+00:00",
-      "source": "OpenAI Blog",
-      "lang": "en",
-      "category": "Research",
-      "priority": 1
-    },
-    {
-      "id": "aab698177d58",
-      "title": "Ash: a leading Physical AI model built for the edge",
-      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
-      "summary": "",
-      "date": "2026-12-04T15:30:06+00:00",
-      "source": "Hugging Face Blog",
-      "lang": "en",
-      "category": "Prompts",
       "priority": 1
     },
     {
@@ -407,17 +440,6 @@
       "source": "Cloudflare AI Gateway",
       "lang": "en",
       "category": "Tech",
-      "priority": 1
-    },
-    {
-      "id": "efcda9ddf1e4",
-      "title": "AI原稿作成のやり方を解説！種類別プロンプト例とおすすめツール6選",
-      "url": "https://ainow.ai/2026/11/27/278565/?utm_source=rss&utm_medium=rss&utm_campaign=ai%25e5%258e%259f%25e7%25a8%25bf%25e4%25bd%259c%25e6%2588%2590%25e3%2581%25ae%25e3%2582%2584%25e3%2582%258a%25e6%2596%25b9%25e3%2582%2592%25e8%25a7%25a3%25e8%25aa%25ac%25ef%25bc%2581%25e7%25a8%25ae%25e9%25a1%259e%25e5%2588%25a5%25e3%2583%2597%25e3%2583%25ad%25e3%2583%25b3%25e3%2583%2597%25e3%2583%2588%25e4%25be%258b%25e3%2581%25a8",
-      "summary": "発表資料やプレスリリースの締め切りが重なり、原稿をゼロから書く時間が足りないと感じている方は多いでしょう。ChatGPTに頼んでみたものの、硬い文章しか出てこず書き直した経験がある方もいるのではないでしょうか。 AIで原... The post AI原稿作成のやり方を解説！種類別プロンプト例とおすすめツール6選 first appeared on AI専門ニュースメディア AINOW.",
-      "date": "2026-11-26T16:02:20+00:00",
-      "source": "AINOW",
-      "lang": "ja",
-      "category": "AI",
       "priority": 1
     }
   ]
