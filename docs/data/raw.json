@@ -1,7 +1,62 @@
 {
-  "fetched_at": "2026-12-11T11:17:05.464456+00:00",
+  "fetched_at": "2026-12-11T20:38:31.981084+00:00",
   "total": 45,
   "items": [
+    {
+      "id": "cb6f5cba8658",
+      "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+      "summary": "OpenAI is rolling out GPT-6.3 Astra, its new, more efficient flagship AI model that the company says can perceive audio and video natively for the first time. Now, instead of using tools that broke motion and sound into still images and text transcri",
+      "date": "2026-12-11T19:11:01+00:00",
+      "source": "The Verge",
+      "lang": "en",
+      "category": "Tech",
+      "priority": 2
+    },
+    {
+      "id": "041adb55434a",
+      "title": "Introducing GPT‑6.3 Astra",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+      "date": "2026-12-11T19:00:00+00:00",
+      "source": "OpenAI Blog",
+      "lang": "en",
+      "category": "Research",
+      "priority": 1
+    },
+    {
+      "id": "f71848a58f45",
+      "title": "Workers AI - Introducing Clef 2: our most accurate decision model, now on Workers AI",
+      "url": "https://developers.cloudflare.com/changelog/post/2026-12-11-clef-2-workers-ai/",
+      "summary": "In October, we launched Clef and Clef-flash ↗︎, Cloudflare's open-weight decision models. Today, we are releasing @cf/cloudflare/clef-2, the second generation of Clef, on Workers AI. Clef 2 is our most accurate decision model yet. Like Clef, it is mu",
+      "date": "2026-12-11T17:00:00+00:00",
+      "source": "Cloudflare Workers AI",
+      "lang": "en",
+      "category": "Tech",
+      "priority": 1
+    },
+    {
+      "id": "aa77599443c7",
+      "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
+      "url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
+      "summary": "U.S. officials are exploring “soft nationalization” of AI, but foreign citizenship, drug use, and unconventional lifestyles could complicate security clearances for some of Silicon Valley’s most sought-after frontier AI researchers.",
+      "date": "2026-12-11T16:05:06+00:00",
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "category": "Industry",
+      "priority": 1
+    },
+    {
+      "id": "2f6290b25363",
+      "title": "The Download: AI’s IVF gamble and Nvidia’s anti-smuggling plan",
+      "url": "https://www.technologyreview.com/2026/12/11/1152456/the-download-ai-ivf-biocreep-nvidia-chip-smuggling/",
+      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. AI is infiltrating IVF. We don’t know if it’s actually helping. Artificial intelligence is rapidly infiltrating ",
+      "date": "2026-12-11T13:10:00+00:00",
+      "source": "MIT Tech Review",
+      "lang": "en",
+      "category": "Research",
+      "priority": 1
+    },
     {
       "id": "752b5aac0e8b",
       "title": "AI is infiltrating IVF. We don’t know if it’s actually helping.",
@@ -21,17 +76,6 @@
       "date": "2026-12-11T09:09:27+00:00",
       "source": "ITmedia News",
       "lang": "ja",
-      "category": "Tech",
-      "priority": 2
-    },
-    {
-      "id": "62af4a72186f",
-      "title": "After outcry, Chamberlain decides it doesn’t own your data",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property",
-      "summary": "On Friday, we told you how garage door opener giant Chamberlain had seemingly given itself a forever license to do anything it wants with your data, including training AI, in new MyQ Terms of Service effective January 6th for Chamberlain and Liftmast",
-      "date": "2026-12-11T09:07:13+00:00",
-      "source": "The Verge",
-      "lang": "en",
       "category": "Tech",
       "priority": 2
     },
@@ -69,6 +113,17 @@
       "priority": 2
     },
     {
+      "id": "0dc765870755",
+      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+      "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+      "summary": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
+      "date": "2026-12-11T00:00:00+00:00",
+      "source": "OpenAI Blog",
+      "lang": "en",
+      "category": "Research",
+      "priority": 1
+    },
+    {
       "id": "831fea8e766d",
       "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
       "url": "https://huggingface.co/blog/hf-s3ream",
@@ -78,17 +133,6 @@
       "lang": "en",
       "category": "Prompts",
       "priority": 1
-    },
-    {
-      "id": "15acf790334b",
-      "title": "The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude",
-      "url": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
-      "summary": "Apple now lets HomeView users talk with third-party AI chatbots like ChatGPT, Gemini, and Claude thanks to HomeView Software Version 27.3, which launched today as the first major software update for the recently-released smart display, as reported by",
-      "date": "2026-12-10T21:59:56+00:00",
-      "source": "The Verge",
-      "lang": "en",
-      "category": "Tech",
-      "priority": 2
     },
     {
       "id": "45455fdaf1b0",
@@ -121,28 +165,6 @@
       "source": "Google Developers",
       "lang": "en",
       "category": "Tech",
-      "priority": 1
-    },
-    {
-      "id": "186609de096c",
-      "title": "Instinct brings its AI agent to Google Messages with RCS support",
-      "url": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/",
-      "summary": "The AI assistant is expanding its reach through a Google partnership that lets users interact with it via RCS, with no new app to download.",
-      "date": "2026-12-10T16:39:55+00:00",
-      "source": "TechCrunch AI",
-      "lang": "en",
-      "category": "Industry",
-      "priority": 1
-    },
-    {
-      "id": "5a3d13f5cc53",
-      "title": "Sunflower’s AI email app is designed to make your inbox a calmer place",
-      "url": "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/",
-      "summary": "With $4.2 million in seed funding, Sunflower uses AI to personalize your inbox, reduce clutter, and help you respond to emails in your own voice.",
-      "date": "2026-12-10T15:20:13+00:00",
-      "source": "TechCrunch AI",
-      "lang": "en",
-      "category": "Industry",
       "priority": 1
     },
     {
@@ -262,28 +284,6 @@
       "summary": "In April 2025, a nonprofit research group called the AI Futures Project released an influential report called “AI 2027,” which attempted to predict, in extreme detail, exactly how AI might develop over the following months and years. Its lead author ",
       "date": "2026-12-09T14:54:05+00:00",
       "source": "MIT Tech Review",
-      "lang": "en",
-      "category": "Research",
-      "priority": 1
-    },
-    {
-      "id": "d59558e8fe60",
-      "title": "The Download: AI maps the world, and reverse game theory",
-      "url": "https://www.technologyreview.com/2026/12/09/1151930/the-download-pokemon-go-ai-map-reverse-game-theory/",
-      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. The creator of Pokémon Go has built an AI model that mirrors the real world Niantic Spatial has unveiled Vega, a",
-      "date": "2026-12-09T13:10:00+00:00",
-      "source": "MIT Tech Review",
-      "lang": "en",
-      "category": "Research",
-      "priority": 1
-    },
-    {
-      "id": "9194c86a087a",
-      "title": "How much water and electricity does AI use?",
-      "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
-      "summary": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.",
-      "date": "2026-12-09T09:00:00+00:00",
-      "source": "OpenAI Blog",
       "lang": "en",
       "category": "Research",
       "priority": 1
