@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-11T04:03:10.750759+00:00",
-  "fetched_at": "2026-12-11T03:57:16.245909+00:00",
-  "total": 40,
+  "updated_at": "2026-12-11T11:19:49.169655+00:00",
+  "fetched_at": "2026-12-11T11:17:05.464456+00:00",
+  "total": 45,
   "curated": true,
   "items": [
     {
@@ -389,18 +389,74 @@
       "translation_status": "machine"
     },
     {
-      "id": "5d4a5e9a59cf",
-      "title": "Googleが文字起こしAI「Gemini Transcribe 1」と「Gemini Transcribe Live 1」をリリース、日本語対応でノイズに強い",
-      "url": "https://gigazine.net/news/20261211-google-gemini-transcribe/",
-      "summary": "Googleが文字起こしAI「Gemini Transcribe 1」と「Gemini Transcribe Live 1」を現地時間の2026年12月10日にリリースしました。Gemini Audioシリーズの一部として新たな命名規則を適用した初のモデルで、「オーディオモデルの新たな時代を切り開く」とアピールされています。続きを読む...",
-      "date": "2026-12-11T03:54:00+00:00",
-      "source": "Gigazine",
+      "id": "752b5aac0e8b",
+      "title": "AI is infiltrating IVF. We don’t know if it’s actually helping.",
+      "url": "https://www.technologyreview.com/2026/12/11/1152260/ai-is-infiltrating-ivf-we-dont-know-if-its-actually-helping/",
+      "summary": "Artificial intelligence is rapidly infiltrating medicine. AI tools are being used to transcribe doctor appointments, triage patients, and analyze scans. And they might even be able to help people have babies. That’s the hope of plenty of doctors and ",
+      "date": "2026-12-11T10:00:00+00:00",
+      "source": "MIT Tech Review",
+      "lang": "en",
+      "category": "Research",
+      "priority": 1,
+      "score": 5,
+      "reason": "未評価",
+      "summary_ja": "Artificial intelligence is rapidly infiltrating medicine. AI tools are being used to transcribe doctor appointments, triage patients, and analyze scans. And they might even be able to help people have babies. That’s the hope of plenty of doctors and "
+    },
+    {
+      "id": "34320371599c",
+      "title": "国費で育ったAIスタートアップ、海外に買われたら成果はどこへ 支援元のNEDOに聞いた",
+      "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003970/",
+      "summary": "米ElevenLabsによるKotoba Technologiesの買収を受け、国の生成AI開発支援事業「GENIAC」の採択事業者が海外企業に買収された場合、研究成果をどう扱うのかをNEDOに聞いた。",
+      "date": "2026-12-11T09:09:27+00:00",
+      "source": "ITmedia News",
       "lang": "ja",
       "category": "Tech",
       "priority": 2,
       "score": 5,
       "reason": "未評価",
-      "summary_ja": "Googleが文字起こしAI「Gemini Transcribe 1」と「Gemini Transcribe Live 1」を現地時間の2026年12月10日にリリースしました。Gemini Audioシリーズの一部として新たな命名規則を適用した初のモデルで、「オーディオモデルの新たな時代を切り開く」とアピールされています。続きを読む..."
+      "summary_ja": "米ElevenLabsによるKotoba Technologiesの買収を受け、国の生成AI開発支援事業「GENIAC」の採択事業者が海外企業に買収された場合、研究成果をどう扱うのかをNEDOに聞いた。"
+    },
+    {
+      "id": "62af4a72186f",
+      "title": "After outcry, Chamberlain decides it doesn’t own your data",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property",
+      "summary": "On Friday, we told you how garage door opener giant Chamberlain had seemingly given itself a forever license to do anything it wants with your data, including training AI, in new MyQ Terms of Service effective January 6th for Chamberlain and Liftmast",
+      "date": "2026-12-11T09:07:13+00:00",
+      "source": "The Verge",
+      "lang": "en",
+      "category": "Tech",
+      "priority": 2,
+      "score": 5,
+      "reason": "未評価",
+      "summary_ja": "On Friday, we told you how garage door opener giant Chamberlain had seemingly given itself a forever license to do anything it wants with your data, including training AI, in new MyQ Terms of Service effective January 6th for Chamberlain and Liftmast"
+    },
+    {
+      "id": "e3da2b1cc78f",
+      "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
+      "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
+      "summary": "Instinct isn't the only AI agent being pushed off WhatsApp; startups such as Twin are, too.",
+      "date": "2026-12-11T07:41:20+00:00",
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "category": "Industry",
+      "priority": 1,
+      "score": 5,
+      "reason": "未評価",
+      "summary_ja": "Instinct isn't the only AI agent being pushed off WhatsApp; startups such as Twin are, too."
+    },
+    {
+      "id": "df6b7f03999a",
+      "title": "Google、音声文字起こし特化の「Gemini Transcribe 1」発表 YouTubeの字幕も高精度に",
+      "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003953/",
+      "summary": "Googleは、文字起こし特化型AIモデル「Gemini Transcribe 1」とリアルタイム用の「Gemini Transcribe Live 1」を発表した。精度向上とAPI料金の引き下げを実現し、開発者や企業向けに提供する。一般向けには同日からGeminiアプリとYouTubeの自動字幕に導入し、Chromeなどにも展開する。",
+      "date": "2026-12-11T03:32:56+00:00",
+      "source": "ITmedia News",
+      "lang": "ja",
+      "category": "Tech",
+      "priority": 2,
+      "score": 5,
+      "reason": "未評価",
+      "summary_ja": "Googleは、文字起こし特化型AIモデル「Gemini Transcribe 1」とリアルタイム用の「Gemini Transcribe Live 1」を発表した。精度向上とAPI料金の引き下げを実現し、開発者や企業向けに提供する。一般向けには同日からGeminiアプリとYouTubeの自動字幕に導入し、Chromeなどにも展開する。"
     },
     {
       "id": "752b61f5f3ad",
@@ -417,6 +473,20 @@
       "summary_ja": "米シカゴ大学とデンマークのコペンハーゲン大学に所属する研究者らが2025年5月に発表した論文「Still Waters, Rapid Currents: Early Labor Market Transformation Under Generative AI」は、生成AIの普及が労働者の賃金や労働時間、業務内容に与える影響を検証した研究報告だ。"
     },
     {
+      "id": "831fea8e766d",
+      "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+      "url": "https://huggingface.co/blog/hf-s3ream",
+      "summary": "",
+      "date": "2026-12-11T00:00:00+00:00",
+      "source": "Hugging Face Blog",
+      "lang": "en",
+      "category": "Prompts",
+      "priority": 1,
+      "score": 5,
+      "reason": "未評価",
+      "summary_ja": ""
+    },
+    {
       "id": "15acf790334b",
       "title": "The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude",
       "url": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
@@ -429,30 +499,6 @@
       "score": 5,
       "reason": "未評価",
       "summary_ja": "Apple now lets HomeView users talk with third-party AI chatbots like ChatGPT, Gemini, and Claude thanks to HomeView Software Version 27.3, which launched today as the first major software update for the recently-released smart display, as reported by"
-    },
-    {
-      "id": "a6a7cf0b69cc",
-      "title": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
-      "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
-      "summary": "Nvidia CEO Jensen Huang says the company will adopt a new compliance policy in response to concerns about chip smuggling. In remarks prepared for a closed-door hearing before the US House Intelligence Committee, Huang says Nvidia will \"retain ownersh",
-      "date": "2026-12-10T21:28:16+00:00",
-      "source": "The Verge",
-      "lang": "en",
-      "category": "Tech",
-      "priority": 2,
-      "score": 5,
-      "reason": "Nvidia compliance context only; no user-facing pricing, quota, or Japan access change specified.",
-      "summary_ja": "NvidiaのフアンCEOは、チップ密輸対策としてAIクラウドシステムの所有権を保持する新コンプライアンス方針採用を、米下院情報委員会の非公開ヒアリング向け声明で述べた。適用範囲は不明。",
-      "title_ja": "ジェンセン・フアン氏、チップ密輸対策のためNvidiaはAIクラウドシステムの所有権を保持すると発言",
-      "title_en": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
-      "summary_en": "Nvidia CEO Jensen Huang said Nvidia will adopt a new compliance policy to retain ownership of AI cloud systems, addressing chip smuggling concerns, in prepared remarks for a closed-door US House Intelligence Committee hearing. The excerpt does not specify scope, timing, or customer impact.",
-      "useful_for_ja": "AIクラウドやGPU調達を計画する開発者・小規模チーム",
-      "useful_for_en": "Developers and small teams planning AI cloud or GPU access",
-      "try_next_ja": "出典で対象システム・実施時期・顧客への影響を確認する",
-      "try_next_en": "Check the source for covered systems, timing, and customer impact",
-      "caveat_ja": "抜粋では対象地域・プラン・実施時期・顧客条件変更の有無が明記されていない。",
-      "caveat_en": "The excerpt does not specify region, plan, timing, or customer term changes.",
-      "translation_status": "machine"
     },
     {
       "id": "45455fdaf1b0",
@@ -537,6 +583,34 @@
       "score": 5,
       "reason": "未評価",
       "summary_ja": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns."
+    },
+    {
+      "id": "98d7fe7a6fe1",
+      "title": "The Download: An AI doomsday forecast and the end of gas stations",
+      "url": "https://www.technologyreview.com/2026/12/10/1152196/the-download-ai-2027-doomsday-forecast-gas-stations-evs/",
+      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. A landmark report forecast AI doom by 2030. We checked if it’s on track In April 2025, the AI Futures Project re",
+      "date": "2026-12-10T13:10:00+00:00",
+      "source": "MIT Tech Review",
+      "lang": "en",
+      "category": "Research",
+      "priority": 1,
+      "score": 5,
+      "reason": "未評価",
+      "summary_ja": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. A landmark report forecast AI doom by 2030. We checked if it’s on track In April 2025, the AI Futures Project re"
+    },
+    {
+      "id": "0f5a079cb678",
+      "title": "Roundtables: What’s Working, What’s Changing, What’s Next in 2027",
+      "url": "https://www.technologyreview.com/2026/12/10/1150376/roundtables-whats-working-whats-changing-whats-next-in-2027/",
+      "summary": "Listen to the session or watch below As 2026 comes to a close, what were the biggest storylines that unfolded across AI and climate tech? And what’s coming in 2027? Join MIT Technology Review executive editor Niall Firth in conversation with senior c",
+      "date": "2026-12-10T10:00:00+00:00",
+      "source": "MIT Tech Review",
+      "lang": "en",
+      "category": "Research",
+      "priority": 1,
+      "score": 5,
+      "reason": "未評価",
+      "summary_ja": "Listen to the session or watch below As 2026 comes to a close, what were the biggest storylines that unfolded across AI and climate tech? And what’s coming in 2027? Join MIT Technology Review executive editor Niall Firth in conversation with senior c"
     },
     {
       "id": "845de3299539",
@@ -683,20 +757,6 @@
       "caveat_ja": "原文ではモデルの安全性評価やテスト計画が明記されていないため確認が必要です。",
       "caveat_en": "The excerpt does not detail safety assessments or testing plans for the models.",
       "translation_status": "machine"
-    },
-    {
-      "id": "8b89cad0415b",
-      "title": "The creator of Pokémon Go has built an AI model that mirrors the real world",
-      "url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
-      "summary": "Niantic Spatial has unveiled Vega, an AI model that can turn photos and sensor data into an accurate 3D map of the real world much faster than previously possible. The company—a spinout from Niantic, which created the hugely popular mobile game Pokém",
-      "date": "2026-12-08T17:00:00+00:00",
-      "source": "MIT Tech Review",
-      "lang": "en",
-      "category": "Research",
-      "priority": 1,
-      "score": 5,
-      "reason": "未評価",
-      "summary_ja": "Niantic Spatial has unveiled Vega, an AI model that can turn photos and sensor data into an accurate 3D map of the real world much faster than previously possible. The company—a spinout from Niantic, which created the hugely popular mobile game Pokém"
     },
     {
       "id": "1d4d62b0f2a1",
