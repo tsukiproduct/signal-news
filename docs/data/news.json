@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-12T03:54:13.810604+00:00",
-  "fetched_at": "2026-12-12T03:48:06.723852+00:00",
-  "total": 42,
+  "updated_at": "2026-12-12T11:48:54.958401+00:00",
+  "fetched_at": "2026-12-12T11:39:12.607141+00:00",
+  "total": 43,
   "curated": true,
   "items": [
     {
@@ -170,6 +170,30 @@
       "try_next_en": "Audit current metadata schema and test new fields in routing or cost-control rules",
       "caveat_ja": "抜粋ではcf.user_id等のシステム付与メタデータの扱い変更に言及。ドキュメントで仕様確認要",
       "caveat_en": "Excerpt mentions system-added metadata like cf.user_id changes; verify in docs",
+      "translation_status": "machine"
+    },
+    {
+      "id": "f71848a58f45",
+      "title": "Workers AI - Introducing Clef 2: our most accurate decision model, now on Workers AI",
+      "url": "https://developers.cloudflare.com/changelog/post/2026-12-11-clef-2-workers-ai/",
+      "summary": "In October, we launched Clef and Clef-flash ↗︎, Cloudflare's open-weight decision models. Today, we are releasing @cf/cloudflare/clef-2, the second generation of Clef, on Workers AI. Clef 2 is our most accurate decision model yet. Like Clef, it is mu",
+      "date": "2026-12-11T17:00:00+00:00",
+      "source": "Cloudflare Workers AI",
+      "lang": "en",
+      "category": "Tech",
+      "priority": 1,
+      "score": 8,
+      "reason": "Concrete open-model release on Workers AI, but exact terms are unspecified.",
+      "summary_ja": "Cloudflareがオープンウェイトの判断モデルClef 2をWorkers AIでリリース。ClefとClef-flashの後継で、これまでで最も正確な判断モデルとされています。",
+      "title_ja": "Workers AI - Clef 2 の紹介：最も正確な判断モデル、Workers AI で提供開始",
+      "title_en": "Workers AI - Introducing Clef 2: our most accurate decision model, now on Workers AI",
+      "summary_en": "Cloudflare releases Clef 2, an open-weight decision model, on Workers AI. It succeeds Clef and Clef-flash and is described as the most accurate decision model yet.",
+      "useful_for_ja": "Workers AI で分類や判断タスクを扱う開発者。",
+      "useful_for_en": "Developers using Workers AI for classification or decision tasks.",
+      "try_next_ja": "Workers AI で @cf/cloudflare/clef-2 をデプロイし、現在の判断モデルと精度を比較する。",
+      "try_next_en": "Deploy @cf/cloudflare/clef-2 via Workers AI and compare accuracy against your current decision model.",
+      "caveat_ja": "抜粋に価格、レート制限、日本提供、ベンチマーク条件の記載はありません。",
+      "caveat_en": "Excerpt does not specify pricing, rate limits, Japan availability, or benchmark conditions.",
       "translation_status": "machine"
     },
     {
@@ -437,6 +461,20 @@
       "translation_status": "machine"
     },
     {
+      "id": "c28a0aee39eb",
+      "title": "OpenAIが高性能AI「GPT-6.3 Astra」をリリース、サブスク利用枠が3倍になりサム・アルトマンCEOは「完全復活」「前バージョンのことは勘弁して」とコメント",
+      "url": "https://gigazine.net/news/20261212-gpt-6-3-astra/",
+      "summary": "OpenAIが「GPT-6.3 Astra」を日本時間の2026年12月12日にリリースしました。前バージョンのGPT-6.2 Astraから性能が大きく向上しており、サム・アルトマンCEOは「完全復活」とアピールしています。続きを読む...",
+      "date": "2026-12-12T07:15:00+00:00",
+      "source": "Gigazine",
+      "lang": "ja",
+      "category": "Tech",
+      "priority": 2,
+      "score": 5,
+      "reason": "未評価",
+      "summary_ja": "OpenAIが「GPT-6.3 Astra」を日本時間の2026年12月12日にリリースしました。前バージョンのGPT-6.2 Astraから性能が大きく向上しており、サム・アルトマンCEOは「完全復活」とアピールしています。続きを読む..."
+    },
+    {
       "id": "36ff40e58c3f",
       "title": "OpenAI、「GPT-6.3 Astra」リリース 動画・音声を直接理解、同料金で6.2の約3倍使える",
       "url": "https://www.itmedia.co.jp/news/article/2612/12/2000003979/",
@@ -465,20 +503,6 @@
       "summary_ja": "Now Google's SynthID Detector can also spot C2PA content credentials, to flag more instances of AI-generated or AI-edited media, and give background on how it was made. SynthID is a Google-developed watermarking approach that can indicate if an uploa"
     },
     {
-      "id": "40a093990970",
-      "title": "GPT-6.3 Astra",
-      "url": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
-      "summary": "GPT-6.3 Astra Presumably OpenAI's last flagship model of 2026? It looks like it's a really good one. OpenAI's self-reported benchmarks are strong: On Terminal-Bench 4.1, GPT‑6.3 Astra scores higher than both Gemini 4 Neon and Claude Fable 5.2, at one",
-      "date": "2026-12-11T22:30:41+00:00",
-      "source": "Simon Willison",
-      "lang": "en",
-      "category": "Prompts",
-      "priority": 1,
-      "score": 5,
-      "reason": "未評価",
-      "summary_ja": "GPT-6.3 Astra Presumably OpenAI's last flagship model of 2026? It looks like it's a really good one. OpenAI's self-reported benchmarks are strong: On Terminal-Bench 4.1, GPT‑6.3 Astra scores higher than both Gemini 4 Neon and Claude Fable 5.2, at one"
-    },
-    {
       "id": "cb6f5cba8658",
       "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
@@ -493,34 +517,6 @@
       "summary_ja": "OpenAI is rolling out GPT-6.3 Astra, its new, more efficient flagship AI model that the company says can perceive audio and video natively for the first time. Now, instead of using tools that broke motion and sound into still images and text transcri"
     },
     {
-      "id": "041adb55434a",
-      "title": "Introducing GPT‑6.3 Astra",
-      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
-      "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
-      "date": "2026-12-11T19:00:00+00:00",
-      "source": "OpenAI Blog",
-      "lang": "en",
-      "category": "Research",
-      "priority": 1,
-      "score": 5,
-      "reason": "未評価",
-      "summary_ja": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work."
-    },
-    {
-      "id": "f71848a58f45",
-      "title": "Workers AI - Introducing Clef 2: our most accurate decision model, now on Workers AI",
-      "url": "https://developers.cloudflare.com/changelog/post/2026-12-11-clef-2-workers-ai/",
-      "summary": "In October, we launched Clef and Clef-flash ↗︎, Cloudflare's open-weight decision models. Today, we are releasing @cf/cloudflare/clef-2, the second generation of Clef, on Workers AI. Clef 2 is our most accurate decision model yet. Like Clef, it is mu",
-      "date": "2026-12-11T17:00:00+00:00",
-      "source": "Cloudflare Workers AI",
-      "lang": "en",
-      "category": "Tech",
-      "priority": 1,
-      "score": 5,
-      "reason": "未評価",
-      "summary_ja": "In October, we launched Clef and Clef-flash ↗︎, Cloudflare's open-weight decision models. Today, we are releasing @cf/cloudflare/clef-2, the second generation of Clef, on Workers AI. Clef 2 is our most accurate decision model yet. Like Clef, it is mu"
-    },
-    {
       "id": "aa77599443c7",
       "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
       "url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
@@ -531,8 +527,18 @@
       "category": "Industry",
       "priority": 1,
       "score": 5,
-      "reason": "未評価",
-      "summary_ja": "U.S. officials are exploring “soft nationalization” of AI, but foreign citizenship, drug use, and unconventional lifestyles could complicate security clearances for some of Silicon Valley’s most sought-after frontier AI researchers."
+      "reason": "Policy context with no immediate user-facing product change.",
+      "summary_ja": "米当局がAIの「軽微な国有化」を検討中。外国籍、薬物使用、型破りなライフスタイルがトップAI研究者のセキュリティクリアランスを複雑にする可能性。",
+      "title_ja": "セックス、ドラッグ、セキュリティクリアランス：AI国有化の問題",
+      "title_en": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
+      "summary_en": "U.S. officials are exploring “soft nationalization” of AI; foreign citizenship, drug use, and unconventional lifestyles may complicate security clearances for top AI researchers.",
+      "useful_for_ja": "米国の政策とクリアランス問題を懸念するAI専門家。",
+      "useful_for_en": "AI professionals concerned with U.S. policy and clearance issues.",
+      "try_next_ja": "TechCrunch記事全文を読み、政策変更が採用や協業にどう影響するか評価する。",
+      "try_next_en": "Read the full TechCrunch article to assess how policy shifts might affect hiring or collaboration.",
+      "caveat_ja": "抜粋に施行された政策、対象企業、スケジュールの記載はありません。",
+      "caveat_en": "Excerpt does not specify enacted policy, affected companies, or timeline.",
+      "translation_status": "machine"
     },
     {
       "id": "2f6290b25363",
@@ -545,8 +551,18 @@
       "category": "Research",
       "priority": 1,
       "score": 5,
-      "reason": "未評価",
-      "summary_ja": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. AI is infiltrating IVF. We don’t know if it’s actually helping. Artificial intelligence is rapidly infiltrating "
+      "reason": "General industry newsletter with no direct user impact.",
+      "summary_ja": "MIT Tech Review ニュースレターが、効果未確認のAIによるIVFとNvidiaの密輸対策計画を取り上げ。クリエイターや開発者向けリリースは記載なし。",
+      "title_ja": "The Download：AIのIVF賭けとNvidiaの密輸対策計画",
+      "title_en": "The Download: AI’s IVF gamble and Nvidia’s anti-smuggling plan",
+      "summary_en": "MIT Tech Review newsletter covers AI in IVF with unproven benefit and Nvidia’s anti-smuggling plan. No creator or developer-facing release is described.",
+      "useful_for_ja": "広範なAI業界文脈を求める読者。",
+      "useful_for_en": "Readers seeking broad AI industry context.",
+      "try_next_ja": "MIT Tech Review で Nvidia の計画と輸出管理への影響を確認する。",
+      "try_next_en": "Check MIT Tech Review for details on Nvidia’s plan and any export-control impacts.",
+      "caveat_ja": "抜粋に開発者向けツール、価格、地域提供の記載はありません。",
+      "caveat_en": "Excerpt does not specify actionable developer tools, pricing, or regional availability.",
+      "translation_status": "machine"
     },
     {
       "id": "752b5aac0e8b",
@@ -559,8 +575,18 @@
       "category": "Research",
       "priority": 1,
       "score": 5,
-      "reason": "未評価",
-      "summary_ja": "Artificial intelligence is rapidly infiltrating medicine. AI tools are being used to transcribe doctor appointments, triage patients, and analyze scans. And they might even be able to help people have babies. That’s the hope of plenty of doctors and "
+      "reason": "Medical AI context without creator/developer-facing action.",
+      "summary_ja": "AIツールが受診記録の文字起こし、患者トリアージ、スキャン分析に使われ、IVFへの応用も可能。有効性は不明。",
+      "title_ja": "AIがIVFに浸透。実際に役立っているかは不明",
+      "title_en": "AI is infiltrating IVF. We don’t know if it’s actually helping.",
+      "summary_en": "AI tools are transcribing appointments, triaging patients, and analyzing scans, with possible IVF applications. Effectiveness remains uncertain.",
+      "useful_for_ja": "ヘルスケアAI観察者と政策関係者。",
+      "useful_for_en": "Healthcare AI observers and policy readers.",
+      "try_next_ja": "生殖医療ユースケースでAIツールを検討する前に臨床研究を探す。",
+      "try_next_en": "Look for clinical studies before considering AI tools for reproductive health use cases.",
+      "caveat_ja": "抜粋に具体的な製品、ベンダー、精度データ、提供状況の記載はありません。",
+      "caveat_en": "Excerpt does not name specific products, vendors, accuracy data, or availability.",
+      "translation_status": "machine"
     },
     {
       "id": "34320371599c",
@@ -637,6 +663,34 @@
       "caveat_ja": "GPT-6 Cyberは未発表モデル。抜粋にアクセス条件・ライセンス・日本語対応の記載なし",
       "caveat_en": "GPT-6 Cyber is unannounced; excerpt lacks access terms, license, Japanese support",
       "translation_status": "machine"
+    },
+    {
+      "id": "849ecc633230",
+      "title": "Honoring human rights defenders",
+      "url": "https://openai.com/index/honoring-human-rights-defenders",
+      "summary": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.",
+      "date": "2026-12-10T14:00:00+00:00",
+      "source": "OpenAI Blog",
+      "lang": "en",
+      "category": "Research",
+      "priority": 1,
+      "score": 5,
+      "reason": "未評価",
+      "summary_ja": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns."
+    },
+    {
+      "id": "98d7fe7a6fe1",
+      "title": "The Download: An AI doomsday forecast and the end of gas stations",
+      "url": "https://www.technologyreview.com/2026/12/10/1152196/the-download-ai-2027-doomsday-forecast-gas-stations-evs/",
+      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. A landmark report forecast AI doom by 2030. We checked if it’s on track In April 2025, the AI Futures Project re",
+      "date": "2026-12-10T13:10:00+00:00",
+      "source": "MIT Tech Review",
+      "lang": "en",
+      "category": "Research",
+      "priority": 1,
+      "score": 5,
+      "reason": "未評価",
+      "summary_ja": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. A landmark report forecast AI doom by 2030. We checked if it’s on track In April 2025, the AI Futures Project re"
     },
     {
       "id": "0f5a079cb678",
