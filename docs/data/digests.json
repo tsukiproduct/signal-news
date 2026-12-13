@@ -1,6 +1,19 @@
 {
   "articles": [
     {
+      "id": "2026-12-14_morning-openai-google-github-new-releases-dec-2026",
+      "date": "2026-12-14",
+      "file_key": "2026-12-14_morning",
+      "title": "OpenAI・Google・GitHubが相次ぐ新機能発表",
+      "summary": "GPT-6.3 Astra、Gemini 4 Live、Copilot Fusionなど主要AIが大型アップデート",
+      "tags": [
+        "OpenAI",
+        "Google",
+        "GitHub"
+      ],
+      "slug": "openai-google-github-new-releases-dec-2026"
+    },
+    {
       "id": "2026-12-05_evening-gemini-api-cloudflare-multi-provider",
       "date": "2026-12-05",
       "file_key": "2026-12-05_evening",
@@ -407,22 +420,7 @@
         "Cloudflare"
       ],
       "slug": "ai-updates-week-oct-2026"
-    },
-    {
-      "id": "2026-10-20_morning-workers-ai-new-models-voice-vision-data-extraction",
-      "date": "2026-10-20",
-      "file_key": "2026-10-20_morning",
-      "title": "Workers AI Adds New Models for Voice, Vision, and Data Extraction",
-      "summary": "Cloudflare Workers AI now offers PhoneLLM Mini for real‑time voice tasks, Clef‑omni for multimodal audio/video input, and Clairic for structured data extraction, expanding edge AI capabilities.",
-      "tags": [
-        "Workers AI",
-        "Edge AI",
-        "Multimodal AI",
-        "Data Extraction",
-        "OpenAI Academic Plan"
-      ],
-      "slug": "workers-ai-new-models-voice-vision-data-extraction"
     }
   ],
-  "updated_at": "2026-12-05T13:11:17.391673+00:00"
+  "updated_at": "2026-12-13T19:00:03.881116+00:00"
 }

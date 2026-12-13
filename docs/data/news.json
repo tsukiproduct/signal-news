@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-13T09:24:57.205136+00:00",
-  "fetched_at": "2026-12-13T09:22:57.196067+00:00",
-  "total": 37,
+  "updated_at": "2026-12-13T18:58:48.259586+00:00",
+  "fetched_at": "2026-12-13T18:56:48.530084+00:00",
+  "total": 44,
   "curated": true,
   "items": [
     {
@@ -365,30 +365,6 @@
       "translation_status": "machine"
     },
     {
-      "id": "73550344f109",
-      "title": "AI人事評価とは？任せてよい工程とメリット・注意点、プロンプト例を解説！",
-      "url": "https://ainow.ai/2026/12/04/278589/?utm_source=rss&utm_medium=rss&utm_campaign=ai%25e4%25ba%25ba%25e4%25ba%258b%25e8%25a9%2595%25e4%25be%25a1%25e3%2581%25a8%25e3%2581%25af%25ef%25bc%259f%25e4%25bb%25bb%25e3%2581%259b%25e3%2581%25a6%25e3%2582%2588%25e3%2581%2584%25e5%25b7%25a5%25e7%25a8%258b%25e3%2581%25a8%25e3%2583%25a1%25e3%2583%25aa%25e3%2583%2583%25e3%2583%2588%25e3%2583%25bb%25e6%25b3%25a8%25e6%2584%258f",
-      "summary": "AI人事評価とは、目標設定の添削や実績の整理、評価コメントの下書きをAIに任せ、評価者が最終判断に集中できるようにする仕組みです。 「評価期間のたびに管理職の負担が大きく、評価のばらつきへの不満も出ている。AIで改善した... The post AI人事評価とは？任せてよい工程とメリット・注意点、プロンプト例を解説！ first appeared on AI専門ニュースメディア AINOW.",
-      "date": "2026-12-03T16:02:59+00:00",
-      "source": "AINOW",
-      "lang": "ja",
-      "category": "AI",
-      "priority": 1,
-      "score": 7,
-      "reason": "Tutorial with prompt examples for a specific business task (HR evaluation), limitations noted.",
-      "summary_ja": "目標設定の添削・実績整理・評価コメント下書きをAIに任せ、評価者は最終判断に集中する仕組みを解説。プロンプト例付き。",
-      "title_ja": "AI人事評価の導入ガイド：任せられる工程とプロンプト例",
-      "title_en": "Guide to AI HR Evaluation: Delegable Steps and Prompt Examples",
-      "summary_en": "Explains a workflow where AI handles goal-setting review, achievement organization, and draft evaluation comments, letting managers focus on final decisions. Includes prompt examples.",
-      "useful_for_ja": "評価業務を効率化したい人事・管理職、プロンプト設計者",
-      "useful_for_en": "HR managers and prompt designers streamlining performance reviews",
-      "try_next_ja": "自社の評価フォーム1つを選び、記事のプロンプトを適用して下書き生成を試す",
-      "try_next_en": "Pick one review form, apply the article's prompts, and test draft generation",
-      "caveat_ja": "記事は一般的手法の紹介。法的要件・公平性・データ機密性は自社で検証必須",
-      "caveat_en": "Article presents general method; legal compliance, fairness, and data privacy must be verified internally",
-      "translation_status": "machine"
-    },
-    {
       "id": "b114abd2a5d9",
       "title": "How do you build securely when AI is writing more of the code?",
       "url": "https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/",
@@ -485,6 +461,48 @@
       "translation_status": "machine"
     },
     {
+      "id": "5d30da70d85e",
+      "title": "There’s more to the AI viking slop that’s circulating the internet",
+      "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
+      "summary": "These videos echo Viking-inspired imagery that lingers around far-right political movements.",
+      "date": "2026-12-13T16:00:00+00:00",
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "category": "Industry",
+      "priority": 1,
+      "score": 5,
+      "reason": "未評価",
+      "summary_ja": "These videos echo Viking-inspired imagery that lingers around far-right political movements."
+    },
+    {
+      "id": "c1ddc7f8d26c",
+      "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+      "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
+      "summary": "Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks.",
+      "date": "2026-12-13T15:00:00+00:00",
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "category": "Industry",
+      "priority": 1,
+      "score": 5,
+      "reason": "未評価",
+      "summary_ja": "Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks."
+    },
+    {
+      "id": "13269f21cc8a",
+      "title": "Anthropicが世界中の50万人に「AIは生活を変えたか？」「AI開発企業に何を望むか？」などを聞いた調査結果を公開",
+      "url": "https://gigazine.net/news/20261213-anthropic-thoughts-ai/",
+      "summary": "AI企業のAnthropicが、180か国の約50万人の人々に「AIが生活をどのように変えているか」「AIを開発する企業に何を望んでいるのか」を調査した結果の「Your thoughts on AI」を公開しています。続きを読む...",
+      "date": "2026-12-13T13:00:00+00:00",
+      "source": "Gigazine",
+      "lang": "ja",
+      "category": "Tech",
+      "priority": 2,
+      "score": 5,
+      "reason": "未評価",
+      "summary_ja": "AI企業のAnthropicが、180か国の約50万人の人々に「AIが生活をどのように変えているか」「AIを開発する企業に何を望んでいるのか」を調査した結果の「Your thoughts on AI」を公開しています。続きを読む..."
+    },
+    {
       "id": "0d5232781e70",
       "title": "Researchers derailed AI cyberattacks with video games",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
@@ -523,28 +541,32 @@
       "translation_status": "machine"
     },
     {
-      "id": "aa77599443c7",
-      "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
-      "url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
-      "summary": "U.S. officials are exploring “soft nationalization” of AI, but foreign citizenship, drug use, and unconventional lifestyles could complicate security clearances for some of Silicon Valley’s most sought-after frontier AI researchers.",
-      "date": "2026-12-11T16:05:06+00:00",
-      "source": "TechCrunch AI",
+      "id": "40a093990970",
+      "title": "GPT-6.3 Astra",
+      "url": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
+      "summary": "GPT-6.3 Astra Presumably OpenAI's last flagship model of 2026? It looks like it's a really good one. OpenAI's self-reported benchmarks are strong: On Terminal-Bench 4.1, GPT‑6.3 Astra scores higher than both Gemini 4 Neon and Claude Fable 5.2, at one",
+      "date": "2026-12-11T22:30:41+00:00",
+      "source": "Simon Willison",
       "lang": "en",
-      "category": "Industry",
+      "category": "Prompts",
       "priority": 1,
       "score": 5,
-      "reason": "Policy context with no immediate user-facing product change.",
-      "summary_ja": "米当局がAIの「軽微な国有化」を検討中。外国籍、薬物使用、型破りなライフスタイルがトップAI研究者のセキュリティクリアランスを複雑にする可能性。",
-      "title_ja": "セックス、ドラッグ、セキュリティクリアランス：AI国有化の問題",
-      "title_en": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
-      "summary_en": "U.S. officials are exploring “soft nationalization” of AI; foreign citizenship, drug use, and unconventional lifestyles may complicate security clearances for top AI researchers.",
-      "useful_for_ja": "米国の政策とクリアランス問題を懸念するAI専門家。",
-      "useful_for_en": "AI professionals concerned with U.S. policy and clearance issues.",
-      "try_next_ja": "TechCrunch記事全文を読み、政策変更が採用や協業にどう影響するか評価する。",
-      "try_next_en": "Read the full TechCrunch article to assess how policy shifts might affect hiring or collaboration.",
-      "caveat_ja": "抜粋に施行された政策、対象企業、スケジュールの記載はありません。",
-      "caveat_en": "Excerpt does not specify enacted policy, affected companies, or timeline.",
-      "translation_status": "machine"
+      "reason": "未評価",
+      "summary_ja": "GPT-6.3 Astra Presumably OpenAI's last flagship model of 2026? It looks like it's a really good one. OpenAI's self-reported benchmarks are strong: On Terminal-Bench 4.1, GPT‑6.3 Astra scores higher than both Gemini 4 Neon and Claude Fable 5.2, at one"
+    },
+    {
+      "id": "041adb55434a",
+      "title": "Introducing GPT‑6.3 Astra",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+      "date": "2026-12-11T19:00:00+00:00",
+      "source": "OpenAI Blog",
+      "lang": "en",
+      "category": "Research",
+      "priority": 1,
+      "score": 5,
+      "reason": "未評価",
+      "summary_ja": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work."
     },
     {
       "id": "2f6290b25363",
@@ -667,6 +689,34 @@
       "translation_status": "machine"
     },
     {
+      "id": "98d7fe7a6fe1",
+      "title": "The Download: An AI doomsday forecast and the end of gas stations",
+      "url": "https://www.technologyreview.com/2026/12/10/1152196/the-download-ai-2027-doomsday-forecast-gas-stations-evs/",
+      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. A landmark report forecast AI doom by 2030. We checked if it’s on track In April 2025, the AI Futures Project re",
+      "date": "2026-12-10T13:10:00+00:00",
+      "source": "MIT Tech Review",
+      "lang": "en",
+      "category": "Research",
+      "priority": 1,
+      "score": 5,
+      "reason": "未評価",
+      "summary_ja": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. A landmark report forecast AI doom by 2030. We checked if it’s on track In April 2025, the AI Futures Project re"
+    },
+    {
+      "id": "0f5a079cb678",
+      "title": "Roundtables: What’s Working, What’s Changing, What’s Next in 2027",
+      "url": "https://www.technologyreview.com/2026/12/10/1150376/roundtables-whats-working-whats-changing-whats-next-in-2027/",
+      "summary": "Listen to the session or watch below As 2026 comes to a close, what were the biggest storylines that unfolded across AI and climate tech? And what’s coming in 2027? Join MIT Technology Review executive editor Niall Firth in conversation with senior c",
+      "date": "2026-12-10T10:00:00+00:00",
+      "source": "MIT Tech Review",
+      "lang": "en",
+      "category": "Research",
+      "priority": 1,
+      "score": 5,
+      "reason": "未評価",
+      "summary_ja": "Listen to the session or watch below As 2026 comes to a close, what were the biggest storylines that unfolded across AI and climate tech? And what’s coming in 2027? Join MIT Technology Review executive editor Niall Firth in conversation with senior c"
+    },
+    {
       "id": "329092bf245e",
       "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
       "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
@@ -771,6 +821,20 @@
       "translation_status": "machine"
     },
     {
+      "id": "ecddba576613",
+      "title": "Import AI 484: Semi-autonomous AI research; Google's cell LLM; and a love letter for an AI",
+      "url": "https://importai.substack.com/p/import-ai-484-semi-autonomous-ai",
+      "summary": "Who decides about the moon?",
+      "date": "2026-12-07T14:02:45+00:00",
+      "source": "Import AI",
+      "lang": "en",
+      "category": "Research",
+      "priority": 1,
+      "score": 5,
+      "reason": "未評価",
+      "summary_ja": "Who decides about the moon?"
+    },
+    {
       "id": "f67d03da218d",
       "title": "AI Gateway - Control spend and model access with AI Gateway policies",
       "url": "https://developers.cloudflare.com/changelog/post/2026-12-04-policies/",
@@ -831,6 +895,20 @@
       "caveat_ja": "要旨は具体例、提供状況、制約を示していない。",
       "caveat_en": "Excerpt does not specify concrete examples, availability, or limitations.",
       "translation_status": "machine"
+    },
+    {
+      "id": "091409cdb77c",
+      "title": "Import AI 483: Google's self-healing datacenter; autonomous electrical engineering; AI and the scientific method",
+      "url": "https://importai.substack.com/p/import-ai-483-googles-self-healing",
+      "summary": "What else reaches back in time besides AI?",
+      "date": "2026-11-30T13:31:36+00:00",
+      "source": "Import AI",
+      "lang": "en",
+      "category": "Research",
+      "priority": 1,
+      "score": 5,
+      "reason": "未評価",
+      "summary_ja": "What else reaches back in time besides AI?"
     }
   ]
 }
