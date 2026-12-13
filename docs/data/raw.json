@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2026-12-13T02:25:23.036652+00:00",
-  "total": 42,
+  "fetched_at": "2026-12-13T09:22:57.196067+00:00",
+  "total": 41,
   "items": [
     {
       "id": "0d5232781e70",
@@ -23,17 +23,6 @@
       "lang": "en",
       "category": "Industry",
       "priority": 1
-    },
-    {
-      "id": "c28a0aee39eb",
-      "title": "OpenAIが高性能AI「GPT-6.3 Astra」をリリース、サブスク利用枠が3倍になりサム・アルトマンCEOは「完全復活」「前バージョンのことは勘弁して」とコメント",
-      "url": "https://gigazine.net/news/20261212-gpt-6-3-astra/",
-      "summary": "OpenAIが「GPT-6.3 Astra」を日本時間の2026年12月12日にリリースしました。前バージョンのGPT-6.2 Astraから性能が大きく向上しており、サム・アルトマンCEOは「完全復活」とアピールしています。続きを読む...",
-      "date": "2026-12-12T07:15:00+00:00",
-      "source": "Gigazine",
-      "lang": "ja",
-      "category": "Tech",
-      "priority": 2
     },
     {
       "id": "36ff40e58c3f",
