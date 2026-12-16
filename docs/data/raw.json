@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2026-12-16T04:53:01.712948+00:00",
-  "total": 47,
+  "fetched_at": "2026-12-16T09:40:19.156984+00:00",
+  "total": 46,
   "items": [
     {
       "id": "272e85442bc8",
@@ -8,17 +8,6 @@
       "url": "https://gigazine.net/news/20261216-anthropic-ai-work/",
       "summary": "AIの「Claude」を開発するAnthropicでは、Claudeが多くの業務を担うようになっているとのこと。2026年、社内で一体どれほどAIが使われたのかについてAnthropicが共有しました。続きを読む...",
       "date": "2026-12-16T04:46:00+00:00",
-      "source": "Gigazine",
-      "lang": "ja",
-      "category": "Tech",
-      "priority": 2
-    },
-    {
-      "id": "0d08bf5f68d5",
-      "title": "Googleが意思決定モデル「Gemini Decision 2」をリリース、テキスト・画像・音声・動画・PDFを入力可能でベンチマークテストでは世界最高性能",
-      "url": "https://gigazine.net/news/20261216-google-gemini-decision-2/",
-      "summary": "Googleが意思決定モデル「Gemini Decision 2」を現地時間の2026年12月15日にリリースしました。前バージョンから性能が向上して第三者機関のベンチマークテストで世界最高性能を記録しています。続きを読む...",
-      "date": "2026-12-16T02:28:00+00:00",
       "source": "Gigazine",
       "lang": "ja",
       "category": "Tech",
