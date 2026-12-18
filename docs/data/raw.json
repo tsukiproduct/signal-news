@@ -1,38 +1,71 @@
 {
-  "fetched_at": "2026-12-17T16:58:31.839067+00:00",
-  "total": 46,
+  "fetched_at": "2026-12-18T01:07:33.303213+00:00",
+  "total": 40,
   "items": [
     {
-      "id": "fedeb31a9aac",
-      "title": "The Halide camera app is now faster at capturing photos",
-      "url": "https://www.theverge.com/tech/1058134/slug-halide-mark-iii-update-faster-process-zero-capture-prora",
-      "summary": "Lux Optics' Halide camera app for the iPhone and iPad just got a big speed boost when taking photos as part of an update to Halide Mark III released yesterday. Capturing photos using the app's Process Zero option that skips all of Apple's AI and imag",
-      "date": "2026-12-17T16:02:44+00:00",
-      "source": "The Verge",
-      "lang": "en",
+      "id": "258c2619999b",
+      "title": "セキュアでガバナンスの効いたAX基盤をスモールスタートで構築できる「HULFT Square」",
+      "url": "https://ascii.jp/elem/000/004/460/4460582/?rss",
+      "summary": "社内データをAIエージェントで活用したいと考える企業は多い。しかし、そのためにはAIエージェント不正なデータアクセスや暴走、誤作動などを制御する仕組みが必要だ。さまざまな社内システムのデータを連携できるセゾンテクノロジーの「HULFT Square」に、AIのオーケストレーション機能を統合した「AI-Startパック」なら、セキュアでガバナンスの効いたAX基盤をスモールスタートで構築できる。",
+      "date": "2026-12-18T00:00:00+00:00",
+      "source": "ASCII.jp",
+      "lang": "ja",
       "category": "Tech",
       "priority": 2
     },
     {
-      "id": "82d1316514c2",
-      "title": "Signal’s Meredith Whittaker warns AI could end private messaging within two years",
-      "url": "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption",
-      "summary": "Today, I’m talking with Meredith Whittaker, president of the Signal Foundation, the nonprofit that oversees the encrypted messaging app Signal. Meredith is also the cofounder and chief advisor of the AI Now Institute, an independent AI research group",
-      "date": "2026-12-17T15:57:44+00:00",
-      "source": "The Verge",
+      "id": "9330d18bd9e4",
+      "title": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
+      "url": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/",
+      "summary": "Get answers to your top questions from GitHub Copilot Day, from how Copilot Fusion picks models to fine-tuning code reviews, building automations, and keeping AI costs predictable. The post How GitHub Copilot Fusion picks a model, and other questions",
+      "date": "2026-12-17T23:34:10+00:00",
+      "source": "GitHub AI & ML",
       "lang": "en",
+      "category": "Prompts",
+      "priority": 1
+    },
+    {
+      "id": "64533e2e3351",
+      "title": "Claude、ほぼ全てのPCアプリに声で文章を入力できる「クイック入力」 対面会話の音声翻訳も",
+      "url": "https://www.itmedia.co.jp/news/article/2612/18/2000004168/",
+      "summary": "Anthropicは、デスクトップ版「Claude」に、ほぼ全てのPCアプリやWebサイトで音声入力や文章編集ができるβ版機能「クイック入力」を追加したと発表した。無料プランでも利用できる。スマホアプリには50言語対応の対面リアルタイム翻訳も加わったほか、音声入力は60言語、音声モードは50言語に拡大した。",
+      "date": "2026-12-17T22:10:50+00:00",
+      "source": "ITmedia News",
+      "lang": "ja",
       "category": "Tech",
       "priority": 2
     },
     {
-      "id": "02d9c2100768",
-      "title": "Frontier labs aren’t opening up AI chatbots for user safety testing",
-      "url": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/",
-      "summary": "AI safety researchers say they can't determine if chatbots are safe for users' mental health without more access from frontier labs.",
-      "date": "2026-12-17T15:21:16+00:00",
+      "id": "bf4e9cd2fa84",
+      "title": "Mistral takes aim at China’s open AI dominance with two new models",
+      "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+      "summary": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier.",
+      "date": "2026-12-17T18:29:37+00:00",
       "source": "TechCrunch AI",
       "lang": "en",
       "category": "Industry",
+      "priority": 1
+    },
+    {
+      "id": "d20e4172c58e",
+      "title": "Lovable now lets you vibe-code native iOS and Android apps",
+      "url": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
+      "summary": "The AI app builder is expanding beyond web apps, helping users create, test, and submit native mobile apps to Apple's and Google's app stores.",
+      "date": "2026-12-17T18:09:35+00:00",
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "category": "Industry",
+      "priority": 1
+    },
+    {
+      "id": "74d9d3042ad3",
+      "title": "Global post-election report",
+      "url": "https://openai.com/index/global-post-election-report",
+      "summary": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
+      "date": "2026-12-17T17:00:00+00:00",
+      "source": "OpenAI Blog",
+      "lang": "en",
+      "category": "Research",
       "priority": 1
     },
     {
@@ -69,39 +102,6 @@
       "priority": 1
     },
     {
-      "id": "6548855c1680",
-      "title": "How Higgsfield built a fast-growing business around AI video",
-      "url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
-      "summary": "Higgsfield’s co-founder explains what’s fueling the AI video startup’s rapid growth and how it aims to stay ahead of competitors.",
-      "date": "2026-12-17T04:53:24+00:00",
-      "source": "TechCrunch AI",
-      "lang": "en",
-      "category": "Industry",
-      "priority": 1
-    },
-    {
-      "id": "bb86d3d2955f",
-      "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
-      "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
-      "summary": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps.",
-      "date": "2026-12-17T01:09:22+00:00",
-      "source": "TechCrunch AI",
-      "lang": "en",
-      "category": "Industry",
-      "priority": 1
-    },
-    {
-      "id": "ced3bc7080bf",
-      "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
-      "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
-      "summary": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability to police their own AI safety practices.",
-      "date": "2026-12-17T00:21:58+00:00",
-      "source": "TechCrunch AI",
-      "lang": "en",
-      "category": "Industry",
-      "priority": 1
-    },
-    {
       "id": "2e94190f1c15",
       "title": "PerfectTed is making AI everyone’s advantage",
       "url": "https://openai.com/business/customer-stories/perfectted",
@@ -132,28 +132,6 @@
       "source": "Simon Willison",
       "lang": "en",
       "category": "Prompts",
-      "priority": 1
-    },
-    {
-      "id": "ccd0b6d1a3fc",
-      "title": "Who’s responsible for what an AI agent does with your money? No one’s sure",
-      "url": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
-      "summary": "Over the past few months, financial institutions including Citibank, Bank of America, and JPMorgan Chase have all warned their customers: If you give an AI agent access to your account, don't come crying to us. As users begin giving agents access to ",
-      "date": "2026-12-16T22:15:17+00:00",
-      "source": "The Verge",
-      "lang": "en",
-      "category": "Tech",
-      "priority": 2
-    },
-    {
-      "id": "8af16e2ba82b",
-      "title": "State AGs say they don’t need new laws to rein in frontier AI",
-      "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
-      "summary": "Four state attorneys general are invoking long-standing negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass new safety legislation.",
-      "date": "2026-12-16T20:48:54+00:00",
-      "source": "TechCrunch AI",
-      "lang": "en",
-      "category": "Industry",
       "priority": 1
     },
     {
@@ -234,17 +212,6 @@
       "priority": 1
     },
     {
-      "id": "de27f570f3e1",
-      "title": "Introducing AI @ Work",
-      "url": "https://www.technologyreview.com/2026/12/16/1153290/introducing-ai-work/",
-      "summary": "For more than 125 years, we’ve been writing about the ways technology is changing the world. In recent years that has meant we have concentrated much of our attention on AI. Our journalism has dug into how the technology is being developed, who is bu",
-      "date": "2026-12-16T10:00:00+00:00",
-      "source": "MIT Tech Review",
-      "lang": "en",
-      "category": "Research",
-      "priority": 1
-    },
-    {
       "id": "2698f3451717",
       "title": "How Deutsche Telekom turns conversation into connection",
       "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
@@ -267,10 +234,10 @@
       "priority": 1
     },
     {
-      "id": "37f7608a38e3",
-      "title": "The judgement bubble",
-      "url": "https://openai.com/index/the-judgement-bubble",
-      "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
+      "id": "d270f1b1fec6",
+      "title": "Dynamic Weird Machine Programming",
+      "url": "https://openai.com/index/dynamic-weird-machine-programming",
+      "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
       "date": "2026-12-15T18:00:00+00:00",
       "source": "OpenAI Blog",
       "lang": "en",
@@ -278,10 +245,10 @@
       "priority": 1
     },
     {
-      "id": "d270f1b1fec6",
-      "title": "Dynamic Weird Machine Programming",
-      "url": "https://openai.com/index/dynamic-weird-machine-programming",
-      "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
+      "id": "37f7608a38e3",
+      "title": "The judgement bubble",
+      "url": "https://openai.com/index/the-judgement-bubble",
+      "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
       "date": "2026-12-15T18:00:00+00:00",
       "source": "OpenAI Blog",
       "lang": "en",
@@ -465,17 +432,6 @@
       "priority": 1
     },
     {
-      "id": "f5cfad3b81c3",
-      "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
-      "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
-      "summary": "Copilot Fusion chooses the models, workflow, and reasoning effort for every turn of an agentic coding task. Here's how we built it, and how it ranked first on the Artificial Analysis Coding Agent Index. The post Copilot Fusion: #1 among coding agents",
-      "date": "2026-12-07T16:54:29+00:00",
-      "source": "GitHub AI & ML",
-      "lang": "en",
-      "category": "Prompts",
-      "priority": 1
-    },
-    {
       "id": "28e6f6ca8de1",
       "title": "Fantastic ML Discoveries and Where to Find Them",
       "url": "https://bair.berkeley.edu/blog/2026/12/05/fantasticml/",
@@ -484,28 +440,6 @@
       "source": "BAIR Blog",
       "lang": "en",
       "category": "Research",
-      "priority": 1
-    },
-    {
-      "id": "f67d03da218d",
-      "title": "AI Gateway - Control spend and model access with AI Gateway policies",
-      "url": "https://developers.cloudflare.com/changelog/post/2026-12-04-policies/",
-      "summary": "You can now control who can use which models and providers on your gateway, and how much each user or team can spend, with AI Gateway policies. Policies use the verified identity of the caller from Cloudflare Access, such as the user's email or ident",
-      "date": "2026-12-04T00:00:00+00:00",
-      "source": "Cloudflare AI Gateway",
-      "lang": "en",
-      "category": "Tech",
-      "priority": 1
-    },
-    {
-      "id": "d93e55103b99",
-      "title": "Introducing mid-conversation instructions in the Gemini API",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
-      "summary": "Update system instructions and tools mid-conversation while preserving your prompt cache.",
-      "date": "2026-12-03T18:00:00+00:00",
-      "source": "Google Developers",
-      "lang": "en",
-      "category": "Tech",
       "priority": 1
     }
   ]

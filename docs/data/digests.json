@@ -1,6 +1,21 @@
 {
   "articles": [
     {
+      "id": "2026-12-18_afternoon-claude-quick-input-gemini-voice-updates",
+      "date": "2026-12-18",
+      "file_key": "2026-12-18_afternoon",
+      "title": "Claude音声入力が全アプリ対応、Gemini音声モデル強化",
+      "summary": "Claudeデスクトップ版に全アプリ対応の音声入力β機能。Geminiは意思決定・文字起こし・リアルタイム会話モデルを相次ぎ公開。",
+      "tags": [
+        "Claude",
+        "Gemini",
+        "音声AI",
+        "開発ツール",
+        "コスト管理"
+      ],
+      "slug": "claude-quick-input-gemini-voice-updates"
+    },
+    {
       "id": "2026-12-14_morning-openai-google-github-new-releases-dec-2026",
       "date": "2026-12-14",
       "file_key": "2026-12-14_morning",
@@ -405,22 +420,7 @@
         "Multimodal AI"
       ],
       "slug": "openai-google-cloud-workers-ai-updates"
-    },
-    {
-      "id": "2026-10-21_morning-ai-updates-week-oct-2026",
-      "date": "2026-10-21",
-      "file_key": "2026-10-21_morning",
-      "title": "AI活用の最新動向：銀行・研究・Workers AI",
-      "summary": "今週のAIニュースでは、銀行のAI戦略、研究支援、Cloudflare Workers AIの新モデルなどについて解説します。",
-      "tags": [
-        "generative AI",
-        "financial AI",
-        "edge AI",
-        "research tools",
-        "Cloudflare"
-      ],
-      "slug": "ai-updates-week-oct-2026"
     }
   ],
-  "updated_at": "2026-12-13T19:00:03.881116+00:00"
+  "updated_at": "2026-12-18T01:12:32.703418+00:00"
 }
