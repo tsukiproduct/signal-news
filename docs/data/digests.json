@@ -1,6 +1,21 @@
 {
   "articles": [
     {
+      "id": "2026-12-19_evening-google-cloudflare-new-models-december-2026",
+      "date": "2026-12-19",
+      "file_key": "2026-12-19_evening",
+      "title": "GoogleとCloudflareが新モデル・機能を相次ぎ公開",
+      "summary": "Gemini Decision 2/Transcribe 1、CloudflareのClef 2/DeepSeek V4.1、AI Gateway支出アラートなど開発者向け新機能が登場。",
+      "tags": [
+        "Gemini",
+        "Cloudflare",
+        "音声認識",
+        "判断モデル",
+        "コスト管理"
+      ],
+      "slug": "google-cloudflare-new-models-december-2026"
+    },
+    {
       "id": "2026-12-18_afternoon-claude-quick-input-gemini-voice-updates",
       "date": "2026-12-18",
       "file_key": "2026-12-18_afternoon",
@@ -407,20 +422,7 @@
         "エッジAI"
       ],
       "slug": "ai-agent-hardware-fusion"
-    },
-    {
-      "id": "2026-10-22_evening-openai-google-cloud-workers-ai-updates",
-      "date": "2026-10-22",
-      "file_key": "2026-10-22_evening",
-      "title": "OpenAIとGoogleCloud連携WorkersAI最新アップデート",
-      "summary": "OpenAIモデルがGoogle Cloudに登場、Workers AIはDeepSeek V4.1 FlashやClef-omniで多様な入力が可能に",
-      "tags": [
-        "Workers AI",
-        "OpenAI",
-        "Multimodal AI"
-      ],
-      "slug": "openai-google-cloud-workers-ai-updates"
     }
   ],
-  "updated_at": "2026-12-18T01:12:32.703418+00:00"
+  "updated_at": "2026-12-19T10:04:14.635018+00:00"
 }

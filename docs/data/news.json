@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-19T01:05:36.746064+00:00",
-  "fetched_at": "2026-12-19T00:58:25.481357+00:00",
-  "total": 43,
+  "updated_at": "2026-12-19T10:03:10.701075+00:00",
+  "fetched_at": "2026-12-19T09:56:09.279016+00:00",
+  "total": 41,
   "curated": true,
   "items": [
     {
@@ -341,28 +341,18 @@
       "translation_status": "machine"
     },
     {
-      "id": "28e6f6ca8de1",
-      "title": "Fantastic ML Discoveries and Where to Find Them",
-      "url": "https://bair.berkeley.edu/blog/2026/12/05/fantasticml/",
-      "summary": "Large language models now make superhuman progress in fields where progress can be verified reliably, settling open problems in mathematics and theoretical computer science. In empirical machine learning, they have made no comparable breakthrough. Th",
-      "date": "2026-12-05T09:00:00+00:00",
-      "source": "BAIR Blog",
-      "lang": "en",
-      "category": "Research",
-      "priority": 1,
-      "score": 7,
-      "reason": "Evaluation with clear limitations, relevant for researchers assessing where LLMs help.",
-      "summary_ja": "大規模言語モデルは検証可能な分野（数学や理論計算機科学）で未解決問題を解く一方、経験的機械学習では同様の突破口はないと指摘しています。",
-      "title_ja": "LLMの発見と限界に関するBAIRの考察",
-      "title_en": "BAIR reflections on ML discoveries and LLM limits",
-      "summary_en": "LLMs solve open problems in verifiable fields like math and theoretical CS, but have not achieved comparable breakthroughs in empirical machine learning.",
-      "useful_for_ja": "LLM能力の評価に関心のある研究者や開発者",
-      "useful_for_en": "Researchers and developers evaluating LLM capabilities",
-      "try_next_ja": "自社タスクが検証可能な形式か確認し、LLM適用の可否を検討する",
-      "try_next_en": "Check whether your task is verifiable and assess LLM applicability",
-      "caveat_ja": "具体的モデル名や利用条件は抜粋に記載なし。出典を確認してください。",
-      "caveat_en": "Specific models and usage terms not specified; check the source.",
-      "translation_status": "machine"
+      "id": "d9b2d5332dc9",
+      "title": "OpenAI、「GPT-Live-1.2」発表 見る、聞く、話すを同時に処理 「dot」との音声通話にも採用",
+      "url": "https://www.itmedia.co.jp/news/article/2612/19/2000004206/",
+      "summary": "OpenAIは、聞き取りと発話に加え、リアルタイムの映像認識も同時に行う全二重音声AIモデル「GPT-Live-1.2」を発表した。同日からChatGPTの有料プラン向けに順次提供し、iOS／Android版でカメラ映像や画面共有をしながら自然な会話ができる。APIやCodex、dotとの通話にも対応する。",
+      "date": "2026-12-19T09:13:57+00:00",
+      "source": "ITmedia News",
+      "lang": "ja",
+      "category": "Tech",
+      "priority": 2,
+      "score": 5,
+      "reason": "未評価",
+      "summary_ja": "OpenAIは、聞き取りと発話に加え、リアルタイムの映像認識も同時に行う全二重音声AIモデル「GPT-Live-1.2」を発表した。同日からChatGPTの有料プラン向けに順次提供し、iOS／Android版でカメラ映像や画面共有をしながら自然な会話ができる。APIやCodex、dotとの通話にも対応する。"
     },
     {
       "id": "f66a0a1a227e",
@@ -447,34 +437,6 @@
       "score": 5,
       "reason": "未評価",
       "summary_ja": "You can now create API tokens that only work on the gateways you choose. Previously, any token with AI Gateway permissions worked on every gateway in the account, so a token made for one application could send traffic through, read the logs of, or sp"
-    },
-    {
-      "id": "984963e84ad2",
-      "title": "AIの10年、石山洸氏らが「答え合わせ」 記念番組を公開",
-      "url": "https://ascii.jp/elem/000/004/462/4462511/?rss",
-      "summary": "MITテクノロジーレビュー［日本版］は、創刊10周年を記念したYouTube番組「Breakthrough—or Not」の配信を開始した。第1回のテーマは「人工知能」。石山洸氏と遠藤諭氏をゲストに迎え、チャットGPT登場以前のAIを振り返る前編を公開中だ。",
-      "date": "2026-12-18T13:22:58+00:00",
-      "source": "ASCII.jp",
-      "lang": "ja",
-      "category": "Tech",
-      "priority": 2,
-      "score": 5,
-      "reason": "未評価",
-      "summary_ja": "MITテクノロジーレビュー［日本版］は、創刊10周年を記念したYouTube番組「Breakthrough—or Not」の配信を開始した。第1回のテーマは「人工知能」。石山洸氏と遠藤諭氏をゲストに迎え、チャットGPT登場以前のAIを振り返る前編を公開中だ。"
-    },
-    {
-      "id": "e41186f501d5",
-      "title": "GoogleとBingのAI概要をブロックするブラウザ拡張機能「Just the Links」レビュー、電子フロンティア財団が作ったオープンソースの無料アドオン",
-      "url": "https://gigazine.net/news/20261218-just-the-links/",
-      "summary": "GoogleとBingには、検索結果のトップに「AIによる概要(AI Overview)」が表示されることがあります。この概要だけをブロックするブラウザ拡張機能「Just the Links」が登場したので使って見ました。PC版とスマートフォン版があります。続きを読む...",
-      "date": "2026-12-18T12:00:00+00:00",
-      "source": "Gigazine",
-      "lang": "ja",
-      "category": "Tech",
-      "priority": 2,
-      "score": 5,
-      "reason": "未評価",
-      "summary_ja": "GoogleとBingには、検索結果のトップに「AIによる概要(AI Overview)」が表示されることがあります。この概要だけをブロックするブラウザ拡張機能「Just the Links」が登場したので使って見ました。PC版とスマートフォン版があります。続きを読む..."
     },
     {
       "id": "eb26097c6113",

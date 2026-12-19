@@ -1,0 +1,97 @@
+{
+  "id": "2026-12-19_evening-google-cloudflare-new-models-december-2026",
+  "file_key": "2026-12-19_evening",
+  "date": "2026-12-19",
+  "generated_at": "2026-12-19T10:04:14.634394+00:00",
+  "title": "GoogleとCloudflareが新モデル・機能を相次ぎ公開",
+  "slug": "google-cloudflare-new-models-december-2026",
+  "summary": "Gemini Decision 2/Transcribe 1、CloudflareのClef 2/DeepSeek V4.1、AI Gateway支出アラートなど開発者向け新機能が登場。",
+  "tags": [
+    "Gemini",
+    "Cloudflare",
+    "音声認識",
+    "判断モデル",
+    "コスト管理"
+  ],
+  "sections": [
+    {
+      "type": "overview",
+      "heading": "今日のAI概観",
+      "body": "GoogleとCloudflareが相次いで開発者向けの新モデルとインフラ機能を発表した。Googleは判断特化のGemini Decision 2と音声文字起こしのGemini Transcribe 1/Live 1を、Cloudflareはオープンウェイト判断モデルClef 2と552BパラメータのDeepSeek V4.1 Flash、さらにAI Gatewayへの支出アラート機能を提供開始した。Simon Willison氏は既存のOpenAI Codex/ChatGPTセッションをCLIから利用できるプラグインを公開し、サブスクリプション課金のままモデルアクセス可能にした。いずれもAPIやワーカー経由で即座に試せるが、料金・レート制限・商用利用条件は各公式ドキュメントでの確認が必要だ。"
+    },
+    {
+      "type": "deep_dive",
+      "heading": "注目トピック詳説：判断モデルと音声処理の実用化が加速",
+      "body": "GoogleのGemini Decision 2は長文脈・マルチモーダル・ルーティングタスクで性能向上を謳う「フロンティア判断モデル」として位置づけられる。同時に公開されたGemini Transcribe 1とLive 1は、音声エージェント向けストリーミング対応、8時間分のバッチ処理、1000語までのバイアス語彙指定に対応し、実運用での精度向上を狙う。\n\nCloudflare側はClef 2を「これまでで最も正確な判断モデル」としてWorkers AIに追加。オープンウェイトである点が特徴で、自社環境への持ち帰りやファインチューニングの余地がある。DeepSeek V4.1 Flash 1214は552BパラメータのマルチモーダルMoEモデルとして@cf/deepseek-ai/deepseek-v4.1-flash-1214の識別子で提供される。\n\nAI Gatewayの支出アラートは、ポリシー上限（例：日次100ドル）に対して50%・80%など最大5段階の閾値を設定し、メールやWebhookで通知を受け取れる。予算超過リスクを運用レベルで抑制できる実用的な機能だ。\n\nSimon Willison氏のllm-openai-via-codexプラグインは、LLM CLIツールから既存のCodex/ChatGPTセッションを再利用し、追加APIキーなしでモデル呼び出しを可能にする。個人開発者のコスト削減に寄与しそうだ。",
+      "source_title": "Gemini Decision 2: A frontier decision model / Accurate, robust transcription for real-world audio / Workers AI - Introducing Clef 2 / Workers AI - DeepSeek V4.1 Flash 1214 now available / AI Gateway - Receive spend alerts / llm-openai-via-codex 0.1a1",
+      "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/"
+    },
+    {
+      "type": "prompt_of_day",
+      "heading": "今日のプロンプト",
+      "prompt_title": "音声エージェント向けバイアス語彙設計",
+      "prompt_body": "以下の業務用語・固有名詞100語を優先的に認識させるため、Gemini Transcribe 1のバイアス語彙パラメータに設定するJSON配列を生成してください。業界：医療、用途：電子カルテ入力支援。出力形式は[\"語彙1\", \"語彙2\", ...]のみ。",
+      "prompt_usecase": "Gemini Transcribe 1の1000語バイアス指定機能を活用し、専門用語の誤認識を減らす設定を素早く作成できる。",
+      "prompt_source": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/"
+    },
+    {
+      "type": "practical",
+      "heading": "実践：ビジネスへの応用",
+      "body": "音声エージェントを開発するチームは、Gemini Transcribe 1のストリーミングAPIとバイアス語彙を組み合わせ、専門用語が多いドメイン（医療・法務・製造）での文字起こし精度を底上げできる。8時間バッチ処理は会議録・コールセンター録音の一括処理に適する。\n\n判断・ルーティングが必要なワークフロー（問い合わせ振り分け、コンテンツモデレーション、機能フラグ制御）では、Gemini Decision 2やClef 2をWorkers AI経由でエッジ配置し、レイテンシを抑えた実装が可能。Clef 2はオープンウェイトのため、社内データで追加学習し精度を高める選択肢もある。\n\nコスト管理面では、AI Gatewayの支出アラートを本番環境の各ポリシーに設定し、閾値超過時にSlackやPagerDutyへWebhook通知する運用フローを構築すべきだ。日次・月次上限の50%/80%/95%など段階的アラートで、予算超過前に対応できる。\n\n個人・小規模開発では、llm-openai-via-codexで既存のChatGPT Plus/ProやCodexサブスクリプションをCLI自動化に流用し、別途API課金を発生させずにプロトタイピングを進められる。"
+    },
+    {
+      "type": "weekly_watch",
+      "heading": "今週注目すべきこと",
+      "body": "GoogleのGemini系新モデルはAPIドキュメントの更新を待ち、料金体系・レート制限・リージョン提供状況を確認の上で本番投入を判断したい。Clef 2とDeepSeek V4.1 FlashはWorkers AIのダッシュボードから即座に試せるが、商用利用条件とモデルカードのライセンス詳細を原典で確認すること。AI Gatewayのアラート機能は既存ユーザーなら設定のみで有効化可能。Simon Willison氏のプラグインはアルファ版のため、安定版リリースとOpenAI側の利用規約変更リスクをウォッチする。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Gemini Decision 2: A frontier decision model",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+      "source": "Google Developers",
+      "category": "Tech"
+    },
+    {
+      "title": "Accurate, robust transcription for real-world audio",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+      "source": "Google Developers",
+      "category": "Tech"
+    },
+    {
+      "title": "AI Gateway - Receive spend alerts for AI Gateway policies",
+      "url": "https://developers.cloudflare.com/changelog/post/2026-12-10-policy-spend-alerts/",
+      "source": "Cloudflare AI Gateway",
+      "category": "Tech"
+    },
+    {
+      "title": "Workers AI - DeepSeek V4.1 Flash 1214 now available on Workers AI",
+      "url": "https://developers.cloudflare.com/changelog/post/2026-12-14-deepseek-v4.1-flash-1214-workers-ai/",
+      "source": "Cloudflare Workers AI",
+      "category": "Tech"
+    },
+    {
+      "title": "Workers AI - Introducing Clef 2: our most accurate decision model, now on Workers AI",
+      "url": "https://developers.cloudflare.com/changelog/post/2026-12-11-clef-2-workers-ai/",
+      "source": "Cloudflare Workers AI",
+      "category": "Tech"
+    },
+    {
+      "title": "llm-openai-via-codex 0.1a1",
+      "url": "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/",
+      "source": "Simon Willison",
+      "category": "Prompts"
+    }
+  ],
+  "affiliate": {
+    "label": "AIを学ぶための入門書セレクション",
+    "url": "https://www.amazon.co.jp/s?k=人工知能+機械学習+入門&tag=tsukiproduct-22",
+    "cta": "Amazon で探す →",
+    "disclosure": "※本リンクはアフィリエイトリンクです（PR）"
+  },
+  "legal": {
+    "ai_disclosure": "この記事はAI（OpenRouter経由のオープンソースLLM）が生成したコンテンツを含みます。",
+    "editorial_note": "事実関係は参照元記事をご確認ください。",
+    "copyright_note": "引用部分の著作権は各原著作者に帰属します。"
+  }
+}
