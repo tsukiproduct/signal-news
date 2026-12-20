@@ -1,9 +1,33 @@
 {
-  "updated_at": "2026-12-20T10:24:22.798173+00:00",
-  "fetched_at": "2026-12-20T09:59:38.019027+00:00",
+  "updated_at": "2026-12-20T15:57:36.207350+00:00",
+  "fetched_at": "2026-12-20T15:53:23.674709+00:00",
   "total": 43,
   "curated": true,
   "items": [
+    {
+      "id": "d9b2d5332dc9",
+      "title": "OpenAI、「GPT-Live-1.2」発表 見る、聞く、話すを同時に処理 「dot」との音声通話にも採用",
+      "url": "https://www.itmedia.co.jp/news/article/2612/19/2000004206/",
+      "summary": "OpenAIは、聞き取りと発話に加え、リアルタイムの映像認識も同時に行う全二重音声AIモデル「GPT-Live-1.2」を発表した。同日からChatGPTの有料プラン向けに順次提供し、iOS／Android版でカメラ映像や画面共有をしながら自然な会話ができる。APIやCodex、dotとの通話にも対応する。",
+      "date": "2026-12-19T09:13:57+00:00",
+      "source": "ITmedia News",
+      "lang": "ja",
+      "category": "Tech",
+      "priority": 2,
+      "score": 9,
+      "reason": "Concrete multimodal capability release with paid‑plan rollout",
+      "summary_ja": "OpenAIはリアルタイム映像認識・音声・会話を同時に処理するGPT‑Live‑1.2を発表し、有料ChatGPTプランから順次提供、iOS／Androidアプリでカメラ映像や画面共有が可能に。",
+      "title_ja": "OpenAI、「GPT-Live-1.2」発表 見る、聞く、話すを同時に処理 「dot」との音声通話にも採用",
+      "title_en": "OpenAI announces 'GPT-Live-1.2', processing seeing, hearing, speaking simultaneously; also adopted for voice calls with 'dot'",
+      "summary_en": "OpenAI launches GPT‑Live‑1.2, a multimodal AI that processes video, audio and speech in real time, now available on paid ChatGPT plans via iOS/Android apps and API.",
+      "useful_for_ja": "動画・音声・会話を同時に扱うアプリ開発者やユーザー",
+      "useful_for_en": "Developers and power users building multimodal apps",
+      "try_next_ja": "公式ドキュメントとAPIで実装可能性を確認",
+      "try_next_en": "Check official docs and API for implementation feasibility",
+      "caveat_ja": "提供は有料プランのみ、対応端末・地域は不明",
+      "caveat_en": "Availability limited to paid plans; device and region support unspecified",
+      "translation_status": "machine"
+    },
     {
       "id": "b65358795975",
       "title": "AI Gateway - AI Gateway API tokens can now be scoped to specific gateways",
@@ -389,6 +413,34 @@
       "translation_status": "machine"
     },
     {
+      "id": "e3e652de3eb3",
+      "title": "名画500点を気分に合わせて飾り替え。SwitchBotのコードレス電子ペーパー額縁「AI アート キャンバス2」が予約受付中",
+      "url": "https://ascii.jp/elem/000/004/461/4461942/?rss",
+      "summary": "SwitchBotの「AI アート キャンバス2」（13.3型）がAmazonで予約受付中。参考価格76,780円から9％オフの69,800円で、12月30日発売予定。画面自体が発光しない電子ペーパーを採用し、世界の名画500点を収録する。電源コードなしで壁に飾れ、額縁を軽く3回ノックするだけで別の作品に切り替えられる。",
+      "date": "2026-12-20T12:30:00+00:00",
+      "source": "ASCII.jp",
+      "lang": "ja",
+      "category": "Tech",
+      "priority": 2,
+      "score": 5,
+      "reason": "未評価",
+      "summary_ja": "SwitchBotの「AI アート キャンバス2」（13.3型）がAmazonで予約受付中。参考価格76,780円から9％オフの69,800円で、12月30日発売予定。画面自体が発光しない電子ペーパーを採用し、世界の名画500点を収録する。電源コードなしで壁に飾れ、額縁を軽く3回ノックするだけで別の作品に切り替えられる。"
+    },
+    {
+      "id": "e3c49bf4f529",
+      "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+      "summary": "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing series of groundbreaking AI achievements tha",
+      "date": "2026-12-20T11:59:15+00:00",
+      "source": "The Verge",
+      "lang": "en",
+      "category": "Tech",
+      "priority": 2,
+      "score": 5,
+      "reason": "未評価",
+      "summary_ja": "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing series of groundbreaking AI achievements tha"
+    },
+    {
       "id": "7266f9ca1ce3",
       "title": "The year AI got better, and the backlash got worse",
       "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
@@ -457,34 +509,6 @@
       "score": 5,
       "reason": "未評価",
       "summary_ja": "Anthropic said, \"We expect this approach to be unpopular.\""
-    },
-    {
-      "id": "d9b2d5332dc9",
-      "title": "OpenAI、「GPT-Live-1.2」発表 見る、聞く、話すを同時に処理 「dot」との音声通話にも採用",
-      "url": "https://www.itmedia.co.jp/news/article/2612/19/2000004206/",
-      "summary": "OpenAIは、聞き取りと発話に加え、リアルタイムの映像認識も同時に行う全二重音声AIモデル「GPT-Live-1.2」を発表した。同日からChatGPTの有料プラン向けに順次提供し、iOS／Android版でカメラ映像や画面共有をしながら自然な会話ができる。APIやCodex、dotとの通話にも対応する。",
-      "date": "2026-12-19T09:13:57+00:00",
-      "source": "ITmedia News",
-      "lang": "ja",
-      "category": "Tech",
-      "priority": 2,
-      "score": 5,
-      "reason": "未評価",
-      "summary_ja": "OpenAIは、聞き取りと発話に加え、リアルタイムの映像認識も同時に行う全二重音声AIモデル「GPT-Live-1.2」を発表した。同日からChatGPTの有料プラン向けに順次提供し、iOS／Android版でカメラ映像や画面共有をしながら自然な会話ができる。APIやCodex、dotとの通話にも対応する。"
-    },
-    {
-      "id": "d66321bf5f66",
-      "title": "Of course AI can’t make GTA VI",
-      "url": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
-      "summary": "The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto VI, which had the biggest launch of any video game ever in the US, is a huge technical achievement, but also one",
-      "date": "2026-12-19T00:45:16+00:00",
-      "source": "The Verge",
-      "lang": "en",
-      "category": "Tech",
-      "priority": 2,
-      "score": 5,
-      "reason": "未評価",
-      "summary_ja": "The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto VI, which had the biggest launch of any video game ever in the US, is a huge technical achievement, but also one"
     },
     {
       "id": "f66a0a1a227e",
@@ -831,20 +855,6 @@
       "caveat_ja": "価格・機能詳細は各社サイトで確認必要。記事は概要のみ",
       "caveat_en": "Pricing and feature details must be verified on vendor sites; article gives overview only",
       "translation_status": "machine"
-    },
-    {
-      "id": "ecddba576613",
-      "title": "Import AI 484: Semi-autonomous AI research; Google's cell LLM; and a love letter for an AI",
-      "url": "https://importai.substack.com/p/import-ai-484-semi-autonomous-ai",
-      "summary": "Who decides about the moon?",
-      "date": "2026-12-07T14:02:45+00:00",
-      "source": "Import AI",
-      "lang": "en",
-      "category": "Research",
-      "priority": 1,
-      "score": 5,
-      "reason": "未評価",
-      "summary_ja": "Who decides about the moon?"
     }
   ]
 }
