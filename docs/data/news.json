@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-20T00:28:12.587868+00:00",
-  "fetched_at": "2026-12-20T00:19:37.536173+00:00",
-  "total": 46,
+  "updated_at": "2026-12-20T10:24:22.798173+00:00",
+  "fetched_at": "2026-12-20T09:59:38.019027+00:00",
+  "total": 43,
   "curated": true,
   "items": [
     {
@@ -98,30 +98,6 @@
       "try_next_en": "set thresholds per policy in dashboard and verify alert delivery with test spend",
       "caveat_ja": "Cloudflare AI Gateway利用前提。アラート通知先の設定・レート制限はドキュメント要確認。",
       "caveat_en": "requires Cloudflare AI Gateway; check docs for notification config and rate limits",
-      "translation_status": "machine"
-    },
-    {
-      "id": "4ec8884002f7",
-      "title": "llm-openai-via-codex 0.1a1",
-      "url": "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/",
-      "summary": "Release: llm-openai-via-codex 0.1a1 I fixed this plugin for compatibility with the latest LLM releases. It uses your existing OpenAI Codex/ChatGPT session to provide access to models that are then billed to your existing subscription. Tags: openai, l",
-      "date": "2026-12-18T07:10:13+00:00",
-      "source": "Simon Willison",
-      "lang": "en",
-      "category": "Prompts",
-      "priority": 1,
-      "score": 8,
-      "reason": "Concrete tool release enabling cost-efficient model access for developers; alpha status noted",
-      "summary_ja": "Simon WillisonがLLM CLIツール用プラグインを更新。既存のOpenAI Codex/ChatGPTセッションを利用し、モデルアクセスを既存サブスクリプションで課金可能に。",
-      "title_ja": "llm-openai-via-codex 0.1a1 リリース",
-      "title_en": "llm-openai-via-codex 0.1a1 released",
-      "summary_en": "Simon Willison updated the LLM CLI plugin to use existing OpenAI Codex/ChatGPT sessions, billing model access to the user's current subscription.",
-      "useful_for_ja": "LLM CLIユーザー、Codex/ChatGPT加入者",
-      "useful_for_en": "LLM CLI users, Codex/ChatGPT subscribers",
-      "try_next_ja": "pip install -U llm-openai-via-codex で更新し、llm models で利用可能モデルを確認",
-      "try_next_en": "Upgrade with pip install -U llm-openai-via-codex; run llm models to list available models",
-      "caveat_ja": "アルファ版（0.1a1）。安定性・対応モデル一覧・認証フローはリリースノートで確認必要",
-      "caveat_en": "Alpha release (0.1a1); verify stability, supported models, and auth flow in release notes",
       "translation_status": "machine"
     },
     {
@@ -719,32 +695,18 @@
       "translation_status": "machine"
     },
     {
-      "id": "078ad3d70f50",
+      "id": "906718444306",
       "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-      "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
-      "summary": "",
-      "date": "2026-12-16T20:03:38+00:00",
-      "source": "Google DeepMind",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+      "summary": "Today, we’re announcing Gemini Live 1 and Gemini Live Duplex 1, pushing the frontier of natural, real-time audio and video conversation.",
+      "date": "2026-12-16T20:00:00+00:00",
+      "source": "Google Developers",
       "lang": "en",
-      "category": "Research",
+      "category": "Tech",
       "priority": 1,
       "score": 5,
       "reason": "未評価",
-      "summary_ja": ""
-    },
-    {
-      "id": "2b3a80b64ce1",
-      "title": "Advancing frontier cyber defense with Gemini Titanium",
-      "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
-      "summary": "",
-      "date": "2026-12-16T16:00:35+00:00",
-      "source": "Google DeepMind",
-      "lang": "en",
-      "category": "Research",
-      "priority": 1,
-      "score": 5,
-      "reason": "未評価",
-      "summary_ja": ""
+      "summary_ja": "Today, we’re announcing Gemini Live 1 and Gemini Live Duplex 1, pushing the frontier of natural, real-time audio and video conversation."
     },
     {
       "id": "a82216f2f3c1",
@@ -793,20 +755,6 @@
       "caveat_ja": "抜粋が空のため内容不明。モデルリリースならライセンス・クォータ・地域制限を要確認。",
       "caveat_en": "Excerpt empty; content unknown. If model release, verify license, quotas, region limits.",
       "translation_status": "machine"
-    },
-    {
-      "id": "243cbc46da2c",
-      "title": "How Gemini 4 is helping scientists accelerate their research",
-      "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
-      "summary": "",
-      "date": "2026-12-15T17:53:30+00:00",
-      "source": "Google DeepMind",
-      "lang": "en",
-      "category": "Research",
-      "priority": 1,
-      "score": 5,
-      "reason": "未評価",
-      "summary_ja": ""
     },
     {
       "id": "21f209a8565d",
