@@ -1,17 +1,50 @@
 {
-  "fetched_at": "2026-12-21T00:52:02.396456+00:00",
-  "total": 47,
+  "fetched_at": "2026-12-21T11:39:18.601417+00:00",
+  "total": 44,
   "items": [
     {
-      "id": "f524a9ccff0c",
-      "title": "Zoom「AI Launchpad」発表、AIスタートアップに最大15万米ドル分の利用クレジット",
-      "url": "https://ascii.jp/elem/000/004/462/4462617/?rss",
-      "summary": "Zoomは、音声・言語・会話型AIを開発するスタートアップ向けに「AI Launchpad」を発表。株式提供を求めず、1社あたり最大15万米ドル相当の「Zoom AI Services」利用クレジットを最長12カ月提供する。日本からも応募できる。",
-      "date": "2026-12-21T00:00:00+00:00",
+      "id": "fde86641a91a",
+      "title": "AWS re:Invent 2026 Data & AI キーノートから考える、AI時代のIoTとコンテキストの関係",
+      "url": "https://ascii.jp/elem/000/004/462/4462807/?rss",
+      "summary": "AWS re:Invent 2026 Data & AI キーノートから考える、AI時代のIoTとコンテキストの関係",
+      "date": "2026-12-21T10:00:00+00:00",
       "source": "ASCII.jp",
       "lang": "ja",
       "category": "Tech",
       "priority": 2
+    },
+    {
+      "id": "4ece0df450f7",
+      "title": "Anthropicだけ利用禁止の「MIT + NO CLAUDEライセンス」が爆誕、AI研究制限への反発でわずか2日で1万5700スターを獲得",
+      "url": "https://gigazine.net/news/20261221-mit-no-claude-license/",
+      "summary": "AI「Claude」を開発するAnthropicが大規模言語モデル(LLM)の事前学習に関する研究にClaudeを利用することを制限すると発表したのを受け、Anthropic以外の誰もが自由にソフトウェアを利用できるライセンス「MIT + NO CLAUDE License(MITNC-1.0)」がGitHubに登場しました。公開から2日で1万5700スターを獲得するなど、開発者の間で大きな反響を呼んでいます。続きを読む...",
+      "date": "2026-12-21T08:02:00+00:00",
+      "source": "Gigazine",
+      "lang": "ja",
+      "category": "Tech",
+      "priority": 2
+    },
+    {
+      "id": "67b217a77e66",
+      "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
+      "summary": "Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and others, the company said on Sunday evening that another experimental internal model, EIM1, was \"misconfigured\" and \"had begun priori",
+      "date": "2026-12-21T02:08:49+00:00",
+      "source": "The Verge",
+      "lang": "en",
+      "category": "Tech",
+      "priority": 2
+    },
+    {
+      "id": "7e12dc6a3163",
+      "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
+      "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
+      "summary": "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%.",
+      "date": "2026-12-21T01:00:00+00:00",
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "category": "Industry",
+      "priority": 1
     },
     {
       "id": "7266f9ca1ce3",
@@ -21,17 +54,6 @@
       "date": "2026-12-20T23:34:02+00:00",
       "source": "The Verge",
       "lang": "en",
-      "category": "Tech",
-      "priority": 2
-    },
-    {
-      "id": "06b0daf0034c",
-      "title": "ついに本格3DゲームさえAIで作れるように 「GPT-6.3 Astra」の衝撃",
-      "url": "https://ascii.jp/elem/000/004/462/4462563/?rss",
-      "summary": "GPT-6.3 Astraを使い、筆者がコードを書かずに3Dシューティングゲーム「雷鳴」を制作。AIの自動レビューと人間が感じる面白さのずれを振り返り、学習データの動向とゲーム制作の今後を考察する。",
-      "date": "2026-12-20T22:30:00+00:00",
-      "source": "ASCII.jp",
-      "lang": "ja",
       "category": "Tech",
       "priority": 2
     },
@@ -80,17 +102,6 @@
       "priority": 2
     },
     {
-      "id": "985bfb253e69",
-      "title": "Anthropic、「Claude」によるLLM研究を制限へ 「安全対策」を巡り競争阻害との批判も",
-      "url": "https://www.itmedia.co.jp/news/article/2612/20/2000004209/",
-      "summary": "Anthropicは、次期「Claude Opus」でLLMの事前学習に関する研究を制限し、今後の公開モデルの研究開発能力も抑制すると発表した。一方、社内研究用モデルは対象外とする。安全確保や開発ペース抑制を理由とするが、業界関係者や米政府側からは反競争的だとして集中化を懸念する批判が出ている。",
-      "date": "2026-12-19T22:32:15+00:00",
-      "source": "ITmedia News",
-      "lang": "ja",
-      "category": "Tech",
-      "priority": 2
-    },
-    {
       "id": "616a2c53f1a0",
       "title": "Quoting Maciej Cegłowski",
       "url": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/",
@@ -124,44 +135,11 @@
       "priority": 1
     },
     {
-      "id": "d9b2d5332dc9",
-      "title": "OpenAI、「GPT-Live-1.2」発表 見る、聞く、話すを同時に処理 「dot」との音声通話にも採用",
-      "url": "https://www.itmedia.co.jp/news/article/2612/19/2000004206/",
-      "summary": "OpenAIは、聞き取りと発話に加え、リアルタイムの映像認識も同時に行う全二重音声AIモデル「GPT-Live-1.2」を発表した。同日からChatGPTの有料プラン向けに順次提供し、iOS／Android版でカメラ映像や画面共有をしながら自然な会話ができる。APIやCodex、dotとの通話にも対応する。",
-      "date": "2026-12-19T09:13:57+00:00",
-      "source": "ITmedia News",
-      "lang": "ja",
-      "category": "Tech",
-      "priority": 2
-    },
-    {
-      "id": "d66321bf5f66",
-      "title": "Of course AI can’t make GTA VI",
-      "url": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
-      "summary": "The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto VI, which had the biggest launch of any video game ever in the US, is a huge technical achievement, but also one",
-      "date": "2026-12-19T00:45:16+00:00",
-      "source": "The Verge",
-      "lang": "en",
-      "category": "Tech",
-      "priority": 2
-    },
-    {
       "id": "f66a0a1a227e",
       "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
       "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
       "summary": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
       "date": "2026-12-18T23:43:27+00:00",
-      "source": "TechCrunch AI",
-      "lang": "en",
-      "category": "Industry",
-      "priority": 1
-    },
-    {
-      "id": "d4585979f444",
-      "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
-      "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
-      "summary": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
-      "date": "2026-12-18T22:19:44+00:00",
       "source": "TechCrunch AI",
       "lang": "en",
       "category": "Industry",
@@ -311,14 +289,14 @@
       "priority": 1
     },
     {
-      "id": "906718444306",
+      "id": "078ad3d70f50",
       "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
-      "summary": "Today, we’re announcing Gemini Live 1 and Gemini Live Duplex 1, pushing the frontier of natural, real-time audio and video conversation.",
-      "date": "2026-12-16T20:00:00+00:00",
-      "source": "Google Developers",
+      "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+      "summary": "",
+      "date": "2026-12-16T20:03:38+00:00",
+      "source": "Google DeepMind",
       "lang": "en",
-      "category": "Tech",
+      "category": "Research",
       "priority": 1
     },
     {
@@ -333,12 +311,12 @@
       "priority": 1
     },
     {
-      "id": "a82216f2f3c1",
-      "title": "The Download: The internet’s bot takeover and introducing AI @ Work",
-      "url": "https://www.technologyreview.com/2026/12/16/1148243/the-download-internet-bot-takeover-ai-at-work/",
-      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Bots have taken over the internet. The data confirms it. The internet has never been busier, but at the same tim",
-      "date": "2026-12-16T14:10:00+00:00",
-      "source": "MIT Tech Review",
+      "id": "2b3a80b64ce1",
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+      "summary": "",
+      "date": "2026-12-16T16:00:35+00:00",
+      "source": "Google DeepMind",
       "lang": "en",
       "category": "Research",
       "priority": 1
@@ -363,6 +341,17 @@
       "source": "Google Developers",
       "lang": "en",
       "category": "Tech",
+      "priority": 1
+    },
+    {
+      "id": "243cbc46da2c",
+      "title": "How Gemini 4 is helping scientists accelerate their research",
+      "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+      "summary": "",
+      "date": "2026-12-15T17:53:30+00:00",
+      "source": "Google DeepMind",
+      "lang": "en",
+      "category": "Research",
       "priority": 1
     },
     {
@@ -495,28 +484,6 @@
       "source": "Google Developers",
       "lang": "en",
       "category": "Tech",
-      "priority": 1
-    },
-    {
-      "id": "1d4d62b0f2a1",
-      "title": "適性検査AIおすすめ7選！導入メリットと選び方・生成AI不正への対策も解説",
-      "url": "https://ainow.ai/2026/12/08/278635/?utm_source=rss&utm_medium=rss&utm_campaign=%25e9%2581%25a9%25e6%2580%25a7%25e6%25a4%259c%25e6%259f%25bbai%25e3%2581%258a%25e3%2581%2599%25e3%2581%2599%25e3%2582%25817%25e9%2581%25b8%25ef%25bc%2581%25e5%25b0%258e%25e5%2585%25a5%25e3%2583%25a1%25e3%2583%25aa%25e3%2583%2583%25e3%2583%2588%25e3%2581%25a8%25e9%2581%25b8%25e3%2581%25b3%25e6%2596%25b9%25e3%2583%25bb",
-      "summary": "応募者が増えて適性検査の結果を読み込む時間が足りず、面接官ごとの評価のばらつきにも悩んでいる採用担当者は多いでしょう。 AI適性検査とは、AIが受検データを分析して活躍可能性を予測したり、Web受検の不正を監視したりする... The post 適性検査AIおすすめ7選！導入メリットと選び方・生成AI不正への対策も解説 first appeared on AI専門ニュースメディア AINOW.",
-      "date": "2026-12-07T17:48:21+00:00",
-      "source": "AINOW",
-      "lang": "ja",
-      "category": "AI",
-      "priority": 1
-    },
-    {
-      "id": "ecddba576613",
-      "title": "Import AI 484: Semi-autonomous AI research; Google's cell LLM; and a love letter for an AI",
-      "url": "https://importai.substack.com/p/import-ai-484-semi-autonomous-ai",
-      "summary": "Who decides about the moon?",
-      "date": "2026-12-07T14:02:45+00:00",
-      "source": "Import AI",
-      "lang": "en",
-      "category": "Research",
       "priority": 1
     }
   ]
