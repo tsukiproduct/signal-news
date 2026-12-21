@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-20T15:57:36.207350+00:00",
-  "fetched_at": "2026-12-20T15:53:23.674709+00:00",
-  "total": 43,
+  "updated_at": "2026-12-21T00:56:10.538774+00:00",
+  "fetched_at": "2026-12-21T00:52:02.396456+00:00",
+  "total": 41,
   "curated": true,
   "items": [
     {
@@ -413,18 +413,46 @@
       "translation_status": "machine"
     },
     {
-      "id": "e3e652de3eb3",
-      "title": "名画500点を気分に合わせて飾り替え。SwitchBotのコードレス電子ペーパー額縁「AI アート キャンバス2」が予約受付中",
-      "url": "https://ascii.jp/elem/000/004/461/4461942/?rss",
-      "summary": "SwitchBotの「AI アート キャンバス2」（13.3型）がAmazonで予約受付中。参考価格76,780円から9％オフの69,800円で、12月30日発売予定。画面自体が発光しない電子ペーパーを採用し、世界の名画500点を収録する。電源コードなしで壁に飾れ、額縁を軽く3回ノックするだけで別の作品に切り替えられる。",
-      "date": "2026-12-20T12:30:00+00:00",
+      "id": "f524a9ccff0c",
+      "title": "Zoom「AI Launchpad」発表、AIスタートアップに最大15万米ドル分の利用クレジット",
+      "url": "https://ascii.jp/elem/000/004/462/4462617/?rss",
+      "summary": "Zoomは、音声・言語・会話型AIを開発するスタートアップ向けに「AI Launchpad」を発表。株式提供を求めず、1社あたり最大15万米ドル相当の「Zoom AI Services」利用クレジットを最長12カ月提供する。日本からも応募できる。",
+      "date": "2026-12-21T00:00:00+00:00",
       "source": "ASCII.jp",
       "lang": "ja",
       "category": "Tech",
       "priority": 2,
       "score": 5,
       "reason": "未評価",
-      "summary_ja": "SwitchBotの「AI アート キャンバス2」（13.3型）がAmazonで予約受付中。参考価格76,780円から9％オフの69,800円で、12月30日発売予定。画面自体が発光しない電子ペーパーを採用し、世界の名画500点を収録する。電源コードなしで壁に飾れ、額縁を軽く3回ノックするだけで別の作品に切り替えられる。"
+      "summary_ja": "Zoomは、音声・言語・会話型AIを開発するスタートアップ向けに「AI Launchpad」を発表。株式提供を求めず、1社あたり最大15万米ドル相当の「Zoom AI Services」利用クレジットを最長12カ月提供する。日本からも応募できる。"
+    },
+    {
+      "id": "7266f9ca1ce3",
+      "title": "The year AI got better, and the backlash got worse",
+      "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+      "summary": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the models got shock",
+      "date": "2026-12-20T23:34:02+00:00",
+      "source": "The Verge",
+      "lang": "en",
+      "category": "Tech",
+      "priority": 2,
+      "score": 5,
+      "reason": "未評価",
+      "summary_ja": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the models got shock"
+    },
+    {
+      "id": "06b0daf0034c",
+      "title": "ついに本格3DゲームさえAIで作れるように 「GPT-6.3 Astra」の衝撃",
+      "url": "https://ascii.jp/elem/000/004/462/4462563/?rss",
+      "summary": "GPT-6.3 Astraを使い、筆者がコードを書かずに3Dシューティングゲーム「雷鳴」を制作。AIの自動レビューと人間が感じる面白さのずれを振り返り、学習データの動向とゲーム制作の今後を考察する。",
+      "date": "2026-12-20T22:30:00+00:00",
+      "source": "ASCII.jp",
+      "lang": "ja",
+      "category": "Tech",
+      "priority": 2,
+      "score": 5,
+      "reason": "未評価",
+      "summary_ja": "GPT-6.3 Astraを使い、筆者がコードを書かずに3Dシューティングゲーム「雷鳴」を制作。AIの自動レビューと人間が感じる面白さのずれを振り返り、学習データの動向とゲーム制作の今後を考察する。"
     },
     {
       "id": "e3c49bf4f529",
@@ -441,20 +469,6 @@
       "summary_ja": "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing series of groundbreaking AI achievements tha"
     },
     {
-      "id": "7266f9ca1ce3",
-      "title": "The year AI got better, and the backlash got worse",
-      "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
-      "summary": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the models got shock",
-      "date": "2026-12-20T00:06:08+00:00",
-      "source": "The Verge",
-      "lang": "en",
-      "category": "Tech",
-      "priority": 2,
-      "score": 5,
-      "reason": "未評価",
-      "summary_ja": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the models got shock"
-    },
-    {
       "id": "985bfb253e69",
       "title": "Anthropic、「Claude」によるLLM研究を制限へ 「安全対策」を巡り競争阻害との批判も",
       "url": "https://www.itmedia.co.jp/news/article/2612/20/2000004209/",
@@ -469,46 +483,18 @@
       "summary_ja": "Anthropicは、次期「Claude Opus」でLLMの事前学習に関する研究を制限し、今後の公開モデルの研究開発能力も抑制すると発表した。一方、社内研究用モデルは対象外とする。安全確保や開発ペース抑制を理由とするが、業界関係者や米政府側からは反競争的だとして集中化を懸念する批判が出ている。"
     },
     {
-      "id": "616a2c53f1a0",
-      "title": "Quoting Maciej Cegłowski",
-      "url": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/",
-      "summary": "There was a sharp divide between participants who used AI coding assistants in their work, and those who had only interacted with them in text. Anyone who wrote code or massaged data with AI help was completely persuaded that AI was a transformative ",
-      "date": "2026-12-19T21:53:24+00:00",
-      "source": "Simon Willison",
+      "id": "d66321bf5f66",
+      "title": "Of course AI can’t make GTA VI",
+      "url": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
+      "summary": "The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto VI, which had the biggest launch of any video game ever in the US, is a huge technical achievement, but also one",
+      "date": "2026-12-19T00:45:16+00:00",
+      "source": "The Verge",
       "lang": "en",
-      "category": "Prompts",
-      "priority": 1,
+      "category": "Tech",
+      "priority": 2,
       "score": 5,
       "reason": "未評価",
-      "summary_ja": "There was a sharp divide between participants who used AI coding assistants in their work, and those who had only interacted with them in text. Anyone who wrote code or massaged data with AI help was completely persuaded that AI was a transformative "
-    },
-    {
-      "id": "d833a9899808",
-      "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
-      "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
-      "summary": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
-      "date": "2026-12-19T20:43:28+00:00",
-      "source": "TechCrunch AI",
-      "lang": "en",
-      "category": "Industry",
-      "priority": 1,
-      "score": 5,
-      "reason": "未評価",
-      "summary_ja": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”"
-    },
-    {
-      "id": "80b55bc7f09f",
-      "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
-      "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
-      "summary": "Anthropic said, \"We expect this approach to be unpopular.\"",
-      "date": "2026-12-19T20:05:57+00:00",
-      "source": "TechCrunch AI",
-      "lang": "en",
-      "category": "Industry",
-      "priority": 1,
-      "score": 5,
-      "reason": "未評価",
-      "summary_ja": "Anthropic said, \"We expect this approach to be unpopular.\""
+      "summary_ja": "The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto VI, which had the biggest launch of any video game ever in the US, is a huge technical achievement, but also one"
     },
     {
       "id": "f66a0a1a227e",
@@ -523,30 +509,6 @@
       "score": 5,
       "reason": "未評価",
       "summary_ja": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him."
-    },
-    {
-      "id": "0e0621b8ee3c",
-      "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
-      "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
-      "summary": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.",
-      "date": "2026-12-18T20:48:26+00:00",
-      "source": "TechCrunch AI",
-      "lang": "en",
-      "category": "Industry",
-      "priority": 1,
-      "score": 5,
-      "reason": "Context on company strategy without concrete user impact",
-      "summary_ja": "ウォール街はAnthropicに数兆ドルの収益を予測する一方、安全研究者と立法者は開発速度の制限を求める。ユーザー向けリリースや方針変更の詳細はない。",
-      "title_ja": "Anthropic、AI開発ペース緩和を求める圧力とウォール街の収益予測",
-      "title_en": "Anthropic faces pressure to slow AI development amid Wall Street revenue bets",
-      "summary_en": "Wall Street forecasts trillion-dollar revenues for Anthropic while safety researchers and lawmakers push to restrict development speed. No user-facing release or policy change is detailed.",
-      "useful_for_ja": "AI企業戦略や規制議論を追う読者",
-      "useful_for_en": "Readers following AI company strategy and regulation debates",
-      "try_next_ja": "Anthropicのモデルリリースや安全方針変更の実際の発表を監視",
-      "try_next_en": "Monitor Anthropic announcements for actual model release or safety policy changes",
-      "caveat_ja": "抜粋にユーザー利用可能な変更、時期、地域の記載なし",
-      "caveat_en": "Excerpt does not specify any user-available change, timeline, or region",
-      "translation_status": "machine"
     },
     {
       "id": "e6e7798541f4",
@@ -585,20 +547,6 @@
       "score": 5,
       "reason": "未評価",
       "summary_ja": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time."
-    },
-    {
-      "id": "aa114080021a",
-      "title": "Thinking Machines launches its real-time AI model in limited preview",
-      "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
-      "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win — the real-time AI model it said was coming.",
-      "date": "2026-12-18T01:32:25+00:00",
-      "source": "TechCrunch AI",
-      "lang": "en",
-      "category": "Industry",
-      "priority": 1,
-      "score": 5,
-      "reason": "未評価",
-      "summary_ja": "After a bumpy year, Murati's Thinking Machines delivered a small but real win — the real-time AI model it said was coming."
     },
     {
       "id": "b7d2f28eb24a",
@@ -855,6 +803,20 @@
       "caveat_ja": "価格・機能詳細は各社サイトで確認必要。記事は概要のみ",
       "caveat_en": "Pricing and feature details must be verified on vendor sites; article gives overview only",
       "translation_status": "machine"
+    },
+    {
+      "id": "ecddba576613",
+      "title": "Import AI 484: Semi-autonomous AI research; Google's cell LLM; and a love letter for an AI",
+      "url": "https://importai.substack.com/p/import-ai-484-semi-autonomous-ai",
+      "summary": "Who decides about the moon?",
+      "date": "2026-12-07T14:02:45+00:00",
+      "source": "Import AI",
+      "lang": "en",
+      "category": "Research",
+      "priority": 1,
+      "score": 5,
+      "reason": "未評価",
+      "summary_ja": "Who decides about the moon?"
     }
   ]
 }
