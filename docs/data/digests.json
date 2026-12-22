@@ -1,6 +1,20 @@
 {
   "articles": [
     {
+      "id": "2026-12-23_morning-ai-gateway-updates-gemini-new-models",
+      "date": "2026-12-23",
+      "file_key": "2026-12-23_morning",
+      "title": "AI基盤の管理強化とGemini新モデルによる実用性の拡大",
+      "summary": "Cloudflare AI Gatewayの管理機能拡充と、Google Geminiの特化型モデルによる音声・意思決定処理の高度化を解説します。",
+      "tags": [
+        "Cloudflare",
+        "Google Gemini",
+        "GitHub Copilot",
+        "AIガバナンス"
+      ],
+      "slug": "ai-gateway-updates-gemini-new-models"
+    },
+    {
       "id": "2026-12-22_afternoon-cloudflare-google-openai-december-updates",
       "date": "2026-12-22",
       "file_key": "2026-12-22_afternoon",
@@ -410,20 +424,7 @@
         "AI開発"
       ],
       "slug": "openai-ends-live-internet-training-edge-ai-surge"
-    },
-    {
-      "id": "2026-10-25_morning-kimi-k3-1-pro-openai-live-stop",
-      "date": "2026-10-25",
-      "file_key": "2026-10-25_morning",
-      "title": "Kimi K3.1 ProとOpenAIのライブ学習停止",
-      "summary": "中国のKimi K3.1 ProがGPT-6相当性能を無料公開、OpenAIは生配信学習を停止",
-      "tags": [
-        "AIモデル",
-        "OpenAI",
-        "Cloudflare"
-      ],
-      "slug": "kimi-k3-1-pro-openai-live-stop"
     }
   ],
-  "updated_at": "2026-12-22T03:10:24.270287+00:00"
+  "updated_at": "2026-12-22T18:00:30.713078+00:00"
 }

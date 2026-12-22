@@ -1,0 +1,88 @@
+{
+  "id": "2026-12-23_morning-ai-gateway-updates-gemini-new-models",
+  "file_key": "2026-12-23_morning",
+  "date": "2026-12-23",
+  "generated_at": "2026-12-22T18:00:30.712453+00:00",
+  "title": "AI基盤の管理強化とGemini新モデルによる実用性の拡大",
+  "slug": "ai-gateway-updates-gemini-new-models",
+  "summary": "Cloudflare AI Gatewayの管理機能拡充と、Google Geminiの特化型モデルによる音声・意思決定処理の高度化を解説します。",
+  "tags": [
+    "Cloudflare",
+    "Google Gemini",
+    "GitHub Copilot",
+    "AIガバナンス"
+  ],
+  "sections": [
+    {
+      "type": "overview",
+      "heading": "今日のAI概観",
+      "body": "AIの導入フェーズが「単なる試行」から「実運用」へと移行しており、APIのコスト管理やセキュリティ、特定タスクへの最適化への要求が高まっています。今回は、API管理基盤を強化するCloudflareのアップデートと、音声処理や意思決定に特化したGoogleのGemini新モデル、そして開発効率を定量的に改善するGitHubの評価手法についてお伝えします。"
+    },
+    {
+      "type": "deep_dive",
+      "heading": "AI GatewayによるAPIガバナンスの強化",
+      "body": "Cloudflare AI Gatewayに、APIトークンのスコープ制限、カスタムドメイン対応、支出アラートの3つの重要機能が追加されました。これにより、アプリごとにアクセス権限を分離してセキュリティを高め、独自ドメインでのAPI呼び出しによる柔軟な運用が可能になります。特に、最大5段階の閾値で設定できる支出アラートは、予期せぬコスト増を防ぐ実用的な機能です。商用利用において「誰が、どこで、いくら使ったか」を厳密に管理したいエンジニアにとって必須のアップデートと言えます。詳細な利用条件は原典をご確認ください。",
+      "source_title": "AI Gateway - AI Gateway API tokens can now be scoped to specific gateways / Use the REST API with AI Gateway custom domains / Receive spend alerts for AI Gateway policies",
+      "source_url": "https://developers.cloudflare.com/changelog/"
+    },
+    {
+      "type": "practical",
+      "heading": "実践：ビジネスへの応用",
+      "body": "Googleが発表したGemini Decision 2およびTranscribe 1/Live 1を組み合わせることで、高度な音声AIエージェントの構築が可能です。例えば、最大8時間の長時間音声をバッチ処理し、特定の専門用語（最大1000語のバイアス指定）を正確に書き起こした上で、Decision 2による高速なルーティング処理を行うことで、複雑な顧客対応フローを自動化できます。また、GitHub Copilotの導入企業は、単なる利用に留まらず「evals（評価）」を導入し、コード生成の正解率を定量的に測定してプロンプトを改善するサイクルを構築することが推奨されます。"
+    },
+    {
+      "type": "weekly_watch",
+      "heading": "今週注目すべきこと",
+      "body": "汎用的なLLMから、意思決定や文字起こしといった「特定タスクに特化した高速・高精度モデル」への分化が進んでいます。また、AI導入の焦点が「何ができるか」から、コスト管理や評価指標の策定といった「いかに安定的に運用するか」というガバナンス領域へシフトしている点に注目です。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "AI Gateway - AI Gateway API tokens can now be scoped to specific gateways",
+      "url": "https://developers.cloudflare.com/changelog/post/2026-12-18-gateway-scoped-tokens/",
+      "source": "Cloudflare AI Gateway",
+      "category": "Tech"
+    },
+    {
+      "title": "Gemini Decision 2: A frontier decision model",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+      "source": "Google Developers",
+      "category": "Tech"
+    },
+    {
+      "title": "AI Gateway - Use the REST API with AI Gateway custom domains",
+      "url": "https://developers.cloudflare.com/changelog/post/2026-12-15-custom-domains-rest-api/",
+      "source": "Cloudflare AI Gateway",
+      "category": "Tech"
+    },
+    {
+      "title": "Accurate, robust transcription for real-world audio",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+      "source": "Google Developers",
+      "category": "Tech"
+    },
+    {
+      "title": "AI Gateway - Receive spend alerts for AI Gateway policies",
+      "url": "https://developers.cloudflare.com/changelog/post/2026-12-10-policy-spend-alerts/",
+      "source": "Cloudflare AI Gateway",
+      "category": "Tech"
+    },
+    {
+      "title": "How to use evals to make GitHub Copilot more effective",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/",
+      "source": "GitHub AI & ML",
+      "category": "Prompts"
+    }
+  ],
+  "affiliate": {
+    "label": "AIを学ぶための入門書セレクション",
+    "url": "https://www.amazon.co.jp/s?k=人工知能+機械学習+入門&tag=tsukiproduct-22",
+    "cta": "Amazon で探す →",
+    "disclosure": "※本リンクはアフィリエイトリンクです（PR）"
+  },
+  "legal": {
+    "ai_disclosure": "この記事はAI（OpenRouter経由のオープンソースLLM）が生成したコンテンツを含みます。",
+    "editorial_note": "事実関係は参照元記事をご確認ください。",
+    "copyright_note": "引用部分の著作権は各原著作者に帰属します。"
+  }
+}
