@@ -1,6 +1,21 @@
 {
   "articles": [
     {
+      "id": "2026-12-22_afternoon-cloudflare-google-openai-december-updates",
+      "date": "2026-12-22",
+      "file_key": "2026-12-22_afternoon",
+      "title": "Cloudflare・Google・OpenAIの新機能一挙公開",
+      "summary": "AIゲートウェイの権限分離、Gemini新モデル、OpenAI新プログラムなど実務に直結する更新を解説",
+      "tags": [
+        "Cloudflare",
+        "Gemini",
+        "OpenAI",
+        "GitHub Copilot",
+        "AIガバナンス"
+      ],
+      "slug": "cloudflare-google-openai-december-updates"
+    },
+    {
       "id": "2026-12-19_evening-google-cloudflare-new-models-december-2026",
       "date": "2026-12-19",
       "file_key": "2026-12-19_evening",
@@ -408,21 +423,7 @@
         "Cloudflare"
       ],
       "slug": "kimi-k3-1-pro-openai-live-stop"
-    },
-    {
-      "id": "2026-10-23_morning-ai-agent-hardware-fusion",
-      "date": "2026-10-23",
-      "file_key": "2026-10-23_morning",
-      "title": "AIエージェントとハードウェアの融合週",
-      "summary": "Claude Duet、Nirvaペンダント、OpenAI×Google Cloud連携などAIの新展開を週次解説。",
-      "tags": [
-        "AIエージェント",
-        "ハードウェア",
-        "クラウド",
-        "エッジAI"
-      ],
-      "slug": "ai-agent-hardware-fusion"
     }
   ],
-  "updated_at": "2026-12-19T10:04:14.635018+00:00"
+  "updated_at": "2026-12-22T03:10:24.270287+00:00"
 }
