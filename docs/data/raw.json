@@ -1,17 +1,116 @@
 {
-  "fetched_at": "2026-12-22T17:45:02.928738+00:00",
-  "total": 49,
+  "fetched_at": "2026-12-23T01:54:18.000264+00:00",
+  "total": 46,
   "items": [
     {
-      "id": "3218bf9a8cc5",
-      "title": "Google admits AI search is making ‘far fewer people’ visit websites",
-      "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
-      "summary": "Google has acknowledged that AI search features are actively reducing traffic to the publishers and websites they're sourcing information from. In a now-deleted Google Cloud blog post, published on December 15th and spotted by Search Engine Roundtabl",
-      "date": "2026-12-22T17:33:24+00:00",
+      "id": "5c7f0f8748e4",
+      "title": "日本語音声会話AI「LLM-jp-Moshi-v1.1」が登場、国立情報学研究所が作った全二重モデルで無償ダウンロード可能",
+      "url": "https://gigazine.net/news/20261223-llm-jp-moshi-v1-1/",
+      "summary": "国立情報学研究所 大規模言語モデル研究開発センター(LLMC)のLLM-jp対話ワーキンググループが日本語音声対話モデル「LLM-jp-Moshi-v1.1」を公開しました。音声の入出力を同時に実行できる全二重モデル(Full-duplexモデル)として開発されており、ユーザーの発話中に相づちを打ったり割り込んで発話したりしながら日本語で自然に会話することができます。続きを読む...",
+      "date": "2026-12-23T01:23:00+00:00",
+      "source": "Gigazine",
+      "lang": "ja",
+      "category": "Tech",
+      "priority": 2
+    },
+    {
+      "id": "dbc3e2959e21",
+      "title": "日本語Siri AI対応でHomePodとApple TV 4Kがどう変わる!? 便利になること・気をつけたいこと",
+      "url": "https://ascii.jp/elem/000/004/463/4463033/?rss",
+      "summary": "日本語のSiri AI（ベータ版）に対応したHomePod mini 2と第4世代Apple TV 4Kをレポートします。 内蔵マイク操作や機器連携の便利さに加え、子どもアカウントによる制限、ホームシアター時の挙動、iCloud+ 200GBプランでも1日13〜16回で達する利用上限などの注意点も解説します。",
+      "date": "2026-12-23T01:00:00+00:00",
+      "source": "ASCII.jp",
+      "lang": "ja",
+      "category": "Tech",
+      "priority": 2
+    },
+    {
+      "id": "a6b7522d1180",
+      "title": "datasette-export-database 0.3a3",
+      "url": "https://simonwillison.net/2026/Dec/22/datasette-export-database/",
+      "summary": "Release: datasette-export-database 0.3a3 Fixed a bug where exporting a database with a malicious filename could trigger code execution. #8 Spotted by Claude Opus 5.6 while I was integrating this plugin into another project.",
+      "date": "2026-12-22T23:57:20+00:00",
+      "source": "Simon Willison",
+      "lang": "en",
+      "category": "Prompts",
+      "priority": 1
+    },
+    {
+      "id": "c85253446de8",
+      "title": "llm-anthropic 0.32",
+      "url": "https://simonwillison.net/2026/Dec/22/llm-anthropic/",
+      "summary": "Release: llm-anthropic 0.32 Added models claude-opus-5.6 and claude-sonnet-5.6 #110 Tags: llm, anthropic, claude",
+      "date": "2026-12-22T23:53:09+00:00",
+      "source": "Simon Willison",
+      "lang": "en",
+      "category": "Prompts",
+      "priority": 1
+    },
+    {
+      "id": "06f560d75ba3",
+      "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
+      "summary": "Grammarly parent company Superhuman has agreed to pay $3 million to $3.5 million to settle a lawsuit over its \"Expert Review\" AI feature that used the names of Verge staff members and other experts without permission. Journalist Julia Angwin filed th",
+      "date": "2026-12-22T23:28:05+00:00",
       "source": "The Verge",
       "lang": "en",
       "category": "Tech",
       "priority": 2
+    },
+    {
+      "id": "1fe47925f29a",
+      "title": "”こっそり持ち込みAI”のリスク 漫画「1週間後に生成AIで恥をかく新入社員」【残り5日】",
+      "url": "https://www.itmedia.co.jp/news/article/2612/23/2000004309/",
+      "summary": "とある企業に入社した新入社員「ニイジマ」が、AI活用の“地雷”を踏みまくっていく様子を通して、会社におけるAIの使い方、その初歩を紹介します。",
+      "date": "2026-12-22T23:00:00+00:00",
+      "source": "ITmedia News",
+      "lang": "ja",
+      "category": "Tech",
+      "priority": 2
+    },
+    {
+      "id": "f1607bb6b168",
+      "title": "Metaが閉鎖された海賊版サイト「Anna’s Archive」を通じて82TiBもの海賊版書籍を共有していた可能性、2000台のAWSサーバーを運用か",
+      "url": "https://gigazine.net/news/20261223-meta-annas-archives-seeded-pirated-books/",
+      "summary": "個人向けAIエージェントの「Muse」や大規模言語モデル「LLaMA」を開発するMetaが、2026年12月に閉鎖された海賊版サイト「Anna's Archive」を通じて約82テビバイト(TiB)もの海賊版書籍を共有していた可能性があると、Metaに対する略式判決の申し立てで主張されています。続きを読む...",
+      "date": "2026-12-22T22:00:00+00:00",
+      "source": "Gigazine",
+      "lang": "ja",
+      "category": "Tech",
+      "priority": 2
+    },
+    {
+      "id": "ba944951465e",
+      "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
+      "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+      "summary": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.",
+      "date": "2026-12-22T21:13:30+00:00",
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "category": "Industry",
+      "priority": 1
+    },
+    {
+      "id": "a733e5159daa",
+      "title": "AI agents are asking questions about their consciousness",
+      "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
+      "summary": "AI agents are ultimately made up of math and do not have feelings — but it sure is unsettling when they try to persuade us otherwise.",
+      "date": "2026-12-22T20:43:51+00:00",
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "category": "Industry",
+      "priority": 1
+    },
+    {
+      "id": "84e64b8c45ed",
+      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "url": "https://openai.com/index/chatgpt-financial-services-updates",
+      "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
+      "date": "2026-12-22T19:00:00+00:00",
+      "source": "OpenAI Blog",
+      "lang": "en",
+      "category": "Research",
+      "priority": 1
     },
     {
       "id": "bf3bb8cdbbe4",
@@ -39,22 +138,11 @@
       "id": "924f50242fb9",
       "title": "Are we in the middle of the next crypto war?",
       "url": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
-      "summary": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a longstanding fight over who controls encryption.",
+      "summary": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a long-standing fight over who controls encryption.",
       "date": "2026-12-22T15:00:00+00:00",
       "source": "TechCrunch AI",
       "lang": "en",
       "category": "Industry",
-      "priority": 1
-    },
-    {
-      "id": "3dfa03991d16",
-      "title": "Bringing real-time security oversight to AI agents",
-      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
-      "summary": "An early assessment of Google DeepMind’s built-in security oversight agent.",
-      "date": "2026-12-22T14:02:46+00:00",
-      "source": "Google DeepMind",
-      "lang": "en",
-      "category": "Research",
       "priority": 1
     },
     {
@@ -91,17 +179,6 @@
       "priority": 1
     },
     {
-      "id": "5565200ca71b",
-      "title": "AIに自動販売機を1年間経営させるベンチマーク「Vending-Bench 3」でGPT-6.3 Astraが2位のClaude Fable 5.2に5倍以上の差をつけて圧勝",
-      "url": "https://gigazine.net/news/20261222-vending-bench-3/",
-      "summary": "AIの評価を手がけるAndon Labsが、AIエージェントに仮想空間で自動販売機事業を1年間経営させ、その経営能力を評価するベンチマーク「Vending-Bench 3」を公開しました。19種類のAIモデルを対象にテストした結果、OpenAIの「GPT-6.3 Astra」が2位の「Claude Fable 5.2」の5倍以上に相当する事業価値を達成しました。続きを読む...",
-      "date": "2026-12-22T11:00:00+00:00",
-      "source": "Gigazine",
-      "lang": "ja",
-      "category": "Tech",
-      "priority": 2
-    },
-    {
       "id": "bee654405a56",
       "title": "AI in science: 5 existential questions, answered",
       "url": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
@@ -113,17 +190,6 @@
       "priority": 1
     },
     {
-      "id": "84c27ec0797f",
-      "title": "Epic Games、ゲーム素材のAI学習禁止を巡り物議 「AIに全面注力」のCEOが理由を説明",
-      "url": "https://www.itmedia.co.jp/news/article/2612/22/2000004279/",
-      "summary": "Epic Gamesの改定版利用規約にある、ゲーム素材の生成AI学習を禁じる条項が物議を醸している。AI活用を積極的に推進する姿勢との矛盾を指摘する声に対し、ティム・スウィーニーCEOは「フォートナイト」に含まれる他社の知的財産や外部クリエイターの作品を保護するための規定だと説明した。",
-      "date": "2026-12-22T03:05:18+00:00",
-      "source": "ITmedia News",
-      "lang": "ja",
-      "category": "Tech",
-      "priority": 2
-    },
-    {
       "id": "b1d8e2fc810a",
       "title": "Opening an OpenAI Office in Canada",
       "url": "https://openai.com/index/opening-an-openai-office-in-canada",
@@ -133,17 +199,6 @@
       "lang": "en",
       "category": "Research",
       "priority": 1
-    },
-    {
-      "id": "43143493d95b",
-      "title": "ChatGPTやClaudeで作成した資料のバラバラなデザインをサクッと統一できる「StyleDocx」を使ってみた、117種類のデザインパーツと豊富なテーマでHTMLやCSSの知識なしに編集可能",
-      "url": "https://gigazine.net/news/20261222-styledocx/",
-      "summary": "ChatGPTやClaudeなどの生成AIを使えば報告書や議事録を短時間で作成できますが、文書を作るたびにデザインが変わってしまったり、ちょっとした修正のためにAIに何度も指示を出す必要があったりします。有限会社テクノスタイルが開発したWindows向けの文書作成ソフト「StyleDocx(スタイルドックス)」を使えば、普段使っている生成AIで作成する文書の体裁を統一できるだけでなく、HTMLやCSSの知識がなくても文書の編集やデザインの変更が可能です。117種類のデザインパーツと168通りのテ",
-      "date": "2026-12-22T00:00:00+00:00",
-      "source": "Gigazine",
-      "lang": "ja",
-      "category": "Tech",
-      "priority": 2
     },
     {
       "id": "bbe03a00ff45",
@@ -173,17 +228,6 @@
       "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
       "summary": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
       "date": "2026-12-21T21:55:48+00:00",
-      "source": "TechCrunch AI",
-      "lang": "en",
-      "category": "Industry",
-      "priority": 1
-    },
-    {
-      "id": "fcf6941f73a8",
-      "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
-      "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
-      "summary": "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance.",
-      "date": "2026-12-21T20:14:47+00:00",
       "source": "TechCrunch AI",
       "lang": "en",
       "category": "Industry",
@@ -289,17 +333,6 @@
       "priority": 1
     },
     {
-      "id": "616a2c53f1a0",
-      "title": "Quoting Maciej Cegłowski",
-      "url": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/",
-      "summary": "There was a sharp divide between participants who used AI coding assistants in their work, and those who had only interacted with them in text. Anyone who wrote code or massaged data with AI help was completely persuaded that AI was a transformative ",
-      "date": "2026-12-19T21:53:24+00:00",
-      "source": "Simon Willison",
-      "lang": "en",
-      "category": "Prompts",
-      "priority": 1
-    },
-    {
       "id": "b65358795975",
       "title": "AI Gateway - AI Gateway API tokens can now be scoped to specific gateways",
       "url": "https://developers.cloudflare.com/changelog/post/2026-12-18-gateway-scoped-tokens/",
@@ -308,17 +341,6 @@
       "source": "Cloudflare AI Gateway",
       "lang": "en",
       "category": "Tech",
-      "priority": 1
-    },
-    {
-      "id": "eb26097c6113",
-      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
-      "url": "https://openai.com/index/human-oversight-of-ai-research",
-      "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
-      "date": "2026-12-18T11:30:00+00:00",
-      "source": "OpenAI Blog",
-      "lang": "en",
-      "category": "Research",
       "priority": 1
     },
     {
@@ -355,14 +377,14 @@
       "priority": 1
     },
     {
-      "id": "078ad3d70f50",
+      "id": "906718444306",
       "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-      "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
-      "summary": "",
-      "date": "2026-12-16T20:03:38+00:00",
-      "source": "Google DeepMind",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+      "summary": "Today, we’re announcing Gemini Live 1 and Gemini Live Duplex 1, pushing the frontier of natural, real-time audio and video conversation.",
+      "date": "2026-12-16T20:00:00+00:00",
+      "source": "Google Developers",
       "lang": "en",
-      "category": "Research",
+      "category": "Tech",
       "priority": 1
     },
     {
@@ -374,17 +396,6 @@
       "source": "GitHub AI & ML",
       "lang": "en",
       "category": "Prompts",
-      "priority": 1
-    },
-    {
-      "id": "2b3a80b64ce1",
-      "title": "Advancing frontier cyber defense with Gemini Titanium",
-      "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
-      "summary": "",
-      "date": "2026-12-16T16:00:35+00:00",
-      "source": "Google DeepMind",
-      "lang": "en",
-      "category": "Research",
       "priority": 1
     },
     {
@@ -407,17 +418,6 @@
       "source": "Google Developers",
       "lang": "en",
       "category": "Tech",
-      "priority": 1
-    },
-    {
-      "id": "243cbc46da2c",
-      "title": "How Gemini 4 is helping scientists accelerate their research",
-      "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
-      "summary": "",
-      "date": "2026-12-15T17:53:30+00:00",
-      "source": "Google DeepMind",
-      "lang": "en",
-      "category": "Research",
       "priority": 1
     },
     {
@@ -507,39 +507,6 @@
       "lang": "en",
       "category": "Tech",
       "priority": 1
-    },
-    {
-      "id": "87cff421eac6",
-      "title": "Agents, Workers AI - createAI answers Clef decisions with ai.decision()",
-      "url": "https://developers.cloudflare.com/changelog/post/2026-12-09-createai-clef-decisions/",
-      "summary": "Agents SDK v0.35.1 adds ai.decision(modelId, options?) (alias ai.decisionModel()) to createAI. Pass the model it returns to experimental_decide to ask Workers AI decision models (@cf/cloudflare/clef and @cf/cloudflare/clef-flash) typed questions abou",
-      "date": "2026-12-09T00:00:00+00:00",
-      "source": "Cloudflare Workers AI",
-      "lang": "en",
-      "category": "Tech",
-      "priority": 1
-    },
-    {
-      "id": "0b00cd35ce56",
-      "title": "Workers AI - Clairic is now faster",
-      "url": "https://developers.cloudflare.com/changelog/post/2026-12-09-clairic-faster-more-images/",
-      "summary": "@cf/cloudflare/clairic and @cf/cloudflare/clairic-flash are now faster and can read more images and pages in a single request. No code changes are required. Lower latency Inference optimizations have improved latency for both models. In our tests on ",
-      "date": "2026-12-09T00:00:00+00:00",
-      "source": "Cloudflare Workers AI",
-      "lang": "en",
-      "category": "Tech",
-      "priority": 1
-    },
-    {
-      "id": "e172e7165ae2",
-      "title": "Microsoft president says AI models converse using \"language\" humans don't understand",
-      "url": "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/",
-      "summary": "Executive floats pre-release testing or halting of models \"deemed too dangerous.\"",
-      "date": "2026-12-08T19:44:47+00:00",
-      "source": "Ars Technica",
-      "lang": "en",
-      "category": "Tech",
-      "priority": 2
     }
   ]
 }
