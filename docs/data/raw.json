@@ -1,28 +1,39 @@
 {
-  "fetched_at": "2026-12-23T01:54:18.000264+00:00",
-  "total": 46,
+  "fetched_at": "2026-12-23T11:18:30.836873+00:00",
+  "total": 48,
   "items": [
     {
-      "id": "5c7f0f8748e4",
-      "title": "日本語音声会話AI「LLM-jp-Moshi-v1.1」が登場、国立情報学研究所が作った全二重モデルで無償ダウンロード可能",
-      "url": "https://gigazine.net/news/20261223-llm-jp-moshi-v1-1/",
-      "summary": "国立情報学研究所 大規模言語モデル研究開発センター(LLMC)のLLM-jp対話ワーキンググループが日本語音声対話モデル「LLM-jp-Moshi-v1.1」を公開しました。音声の入出力を同時に実行できる全二重モデル(Full-duplexモデル)として開発されており、ユーザーの発話中に相づちを打ったり割り込んで発話したりしながら日本語で自然に会話することができます。続きを読む...",
-      "date": "2026-12-23T01:23:00+00:00",
-      "source": "Gigazine",
+      "id": "a26f0371f2e7",
+      "title": "32GBメモリー搭載のThinkPadが28万円台！ ボーナスセールで9900円オフ",
+      "url": "https://ascii.jp/elem/000/004/463/4463535/?rss",
+      "summary": "Core Ultra 7と32GBメモリーを搭載した14型ノートPC。Copilot+ PCとしてAI機能に対応し、Wi-Fi 7やThunderbolt 4などの接続機能も備えています。",
+      "date": "2026-12-23T11:00:00+00:00",
+      "source": "ASCII.jp",
       "lang": "ja",
       "category": "Tech",
       "priority": 2
     },
     {
-      "id": "dbc3e2959e21",
-      "title": "日本語Siri AI対応でHomePodとApple TV 4Kがどう変わる!? 便利になること・気をつけたいこと",
-      "url": "https://ascii.jp/elem/000/004/463/4463033/?rss",
-      "summary": "日本語のSiri AI（ベータ版）に対応したHomePod mini 2と第4世代Apple TV 4Kをレポートします。 内蔵マイク操作や機器連携の便利さに加え、子どもアカウントによる制限、ホームシアター時の挙動、iCloud+ 200GBプランでも1日13〜16回で達する利用上限などの注意点も解説します。",
-      "date": "2026-12-23T01:00:00+00:00",
-      "source": "ASCII.jp",
-      "lang": "ja",
+      "id": "74598437c993",
+      "title": "This $99 phone has a vibe-codable OS",
+      "url": "https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os",
+      "summary": "Using AI to code your own custom apps is slowly taking off, and now there's a phone that lets you vibe-code almost all of its software. The $99 Violet Phone from Immortal Protocols is designed to offer an alternative to established operating systems ",
+      "date": "2026-12-23T10:39:56+00:00",
+      "source": "The Verge",
+      "lang": "en",
       "category": "Tech",
       "priority": 2
+    },
+    {
+      "id": "e4a469378150",
+      "title": "Quoting Boris Cherny",
+      "url": "https://simonwillison.net/2026/Dec/23/boris-cherny/",
+      "summary": "When Claude Code launched in February 2025, Claude wrote a low single-digit percentage of the code merged at Anthropic. Fifteen months later, it wrote more than 80%. Today it’s nearly 100%, and I haven’t written a line by hand in over a year. [...] W",
+      "date": "2026-12-23T10:29:47+00:00",
+      "source": "Simon Willison",
+      "lang": "en",
+      "category": "Prompts",
+      "priority": 1
     },
     {
       "id": "a6b7522d1180",
@@ -64,17 +75,6 @@
       "summary": "とある企業に入社した新入社員「ニイジマ」が、AI活用の“地雷”を踏みまくっていく様子を通して、会社におけるAIの使い方、その初歩を紹介します。",
       "date": "2026-12-22T23:00:00+00:00",
       "source": "ITmedia News",
-      "lang": "ja",
-      "category": "Tech",
-      "priority": 2
-    },
-    {
-      "id": "f1607bb6b168",
-      "title": "Metaが閉鎖された海賊版サイト「Anna’s Archive」を通じて82TiBもの海賊版書籍を共有していた可能性、2000台のAWSサーバーを運用か",
-      "url": "https://gigazine.net/news/20261223-meta-annas-archives-seeded-pirated-books/",
-      "summary": "個人向けAIエージェントの「Muse」や大規模言語モデル「LLaMA」を開発するMetaが、2026年12月に閉鎖された海賊版サイト「Anna's Archive」を通じて約82テビバイト(TiB)もの海賊版書籍を共有していた可能性があると、Metaに対する略式判決の申し立てで主張されています。続きを読む...",
-      "date": "2026-12-22T22:00:00+00:00",
-      "source": "Gigazine",
       "lang": "ja",
       "category": "Tech",
       "priority": 2
@@ -146,6 +146,17 @@
       "priority": 1
     },
     {
+      "id": "3dfa03991d16",
+      "title": "Bringing real-time security oversight to AI agents",
+      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+      "summary": "An early assessment of Google DeepMind’s built-in security oversight agent.",
+      "date": "2026-12-22T14:02:46+00:00",
+      "source": "Google DeepMind",
+      "lang": "en",
+      "category": "Research",
+      "priority": 1
+    },
+    {
       "id": "29473197fd32",
       "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
       "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
@@ -155,17 +166,6 @@
       "lang": "en",
       "category": "Industry",
       "priority": 1
-    },
-    {
-      "id": "9aa922926af1",
-      "title": "中国は内モンゴル自治区に34GW規模のデータセンターを展開予定",
-      "url": "https://gigazine.net/news/20261222-inner-monglia-data-center/",
-      "summary": "AI・半導体産業に関する調査を行っているSemiAnalysisが、中国の「ウエストテキサス」と表現する内モンゴル自治区のデータセンター事情のレポートを公開しました。運用中のデータセンター規模はおよそ4GWにとどまりますが、4GW分が建設中で、2028年までに運用量は3倍になると見積もられています。続きを読む...",
-      "date": "2026-12-22T13:30:00+00:00",
-      "source": "Gigazine",
-      "lang": "ja",
-      "category": "Tech",
-      "priority": 2
     },
     {
       "id": "af24c0332846",
@@ -377,14 +377,14 @@
       "priority": 1
     },
     {
-      "id": "906718444306",
+      "id": "078ad3d70f50",
       "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
-      "summary": "Today, we’re announcing Gemini Live 1 and Gemini Live Duplex 1, pushing the frontier of natural, real-time audio and video conversation.",
-      "date": "2026-12-16T20:00:00+00:00",
-      "source": "Google Developers",
+      "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+      "summary": "",
+      "date": "2026-12-16T20:03:38+00:00",
+      "source": "Google DeepMind",
       "lang": "en",
-      "category": "Tech",
+      "category": "Research",
       "priority": 1
     },
     {
@@ -396,6 +396,17 @@
       "source": "GitHub AI & ML",
       "lang": "en",
       "category": "Prompts",
+      "priority": 1
+    },
+    {
+      "id": "2b3a80b64ce1",
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+      "summary": "",
+      "date": "2026-12-16T16:00:35+00:00",
+      "source": "Google DeepMind",
+      "lang": "en",
+      "category": "Research",
       "priority": 1
     },
     {
@@ -418,6 +429,17 @@
       "source": "Google Developers",
       "lang": "en",
       "category": "Tech",
+      "priority": 1
+    },
+    {
+      "id": "243cbc46da2c",
+      "title": "How Gemini 4 is helping scientists accelerate their research",
+      "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+      "summary": "",
+      "date": "2026-12-15T17:53:30+00:00",
+      "source": "Google DeepMind",
+      "lang": "en",
+      "category": "Research",
       "priority": 1
     },
     {

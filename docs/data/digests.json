@@ -1,6 +1,19 @@
 {
   "articles": [
     {
+      "id": "2026-12-23_evening-ai-news-roundup-agent-pricing-and-token-scoping",
+      "date": "2026-12-23",
+      "file_key": "2026-12-23_evening",
+      "title": "AIペンダント月999ドル、開発基盤は権限分離へ",
+      "summary": "Friendの高額プラン、Devinのモバイル対応、Cloudflareのトークン分離など、利用判断に直結する変更を整理する。",
+      "tags": [
+        "AIエージェント",
+        "APIセキュリティ",
+        "開発ツール"
+      ],
+      "slug": "ai-news-roundup-agent-pricing-and-token-scoping"
+    },
+    {
       "id": "2026-12-23_morning-ai-gateway-updates-gemini-new-models",
       "date": "2026-12-23",
       "file_key": "2026-12-23_morning",
@@ -409,22 +422,7 @@
         "開発ツール"
       ],
       "slug": "openai-stops-live-training-cloudflare-unifies-ai-access"
-    },
-    {
-      "id": "2026-10-25_evening-openai-ends-live-internet-training-edge-ai-surge",
-      "date": "2026-10-25",
-      "file_key": "2026-10-25_evening",
-      "title": "OpenAI ends live‑internet training, edge AI surge continues",
-      "summary": "OpenAI stops training models on real‑time web data due to risks, while Cloudflare releases new Workers AI models and tools.",
-      "tags": [
-        "OpenAI",
-        "Edge AI",
-        "Cloudflare Workers AI",
-        "GitHub Copilot",
-        "AI開発"
-      ],
-      "slug": "openai-ends-live-internet-training-edge-ai-surge"
     }
   ],
-  "updated_at": "2026-12-22T18:00:30.713078+00:00"
+  "updated_at": "2026-12-23T11:28:54.319712+00:00"
 }

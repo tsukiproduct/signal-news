@@ -1,0 +1,87 @@
+{
+  "id": "2026-12-23_evening-ai-news-roundup-agent-pricing-and-token-scoping",
+  "file_key": "2026-12-23_evening",
+  "date": "2026-12-23",
+  "generated_at": "2026-12-23T11:28:54.319222+00:00",
+  "title": "AIペンダント月999ドル、開発基盤は権限分離へ",
+  "slug": "ai-news-roundup-agent-pricing-and-token-scoping",
+  "summary": "Friendの高額プラン、Devinのモバイル対応、Cloudflareのトークン分離など、利用判断に直結する変更を整理する。",
+  "tags": [
+    "AIエージェント",
+    "APIセキュリティ",
+    "開発ツール"
+  ],
+  "sections": [
+    {
+      "type": "overview",
+      "heading": "今日のAI概観",
+      "body": "今回の発表群は、モデルの性能競争よりも「誰が使えて、いくら払い、どこまで権限を持つか」に寄っている。FriendのAIペンダントはWeb閲覧と買い物の代行機能を加え、月額999ドルの上位サブスクへ移行すると報じられた。CognitionのDevinはiPhone/iPadから操作でき、Cloudflare AI GatewayはAPIトークンをゲートウェイ単位に絞れるようになった。OpenAIは金融特化版ChatGPTにGPT-6.3 Astraを搭載し、GoogleはGemini Decision 2を投入している。いずれも料金・提供地域・利用上限の詳細は原典で確認が必要だ。"
+    },
+    {
+      "type": "deep_dive",
+      "heading": "注目トピック詳説",
+      "body": "実務への影響が最も読みやすいのはCloudflare AI Gatewayの変更だ。従来、権限付きトークンはアカウント内の全ゲートウェイに到達し得たため、複数アプリを同じアカウントで運用していると、鍵の使い回しが避けにくかった。ゲートウェイ単位にスコープできるようになると、アプリAの鍵が漏れてもアプリBのトラフィックに触れにくくなる。これは事実としての仕様変更で、影響範囲の限定とログの切り分けがしやすくなる。ただし、トークンの発行・ローテーション・失効をどの単位で回すかは利用側の設計課題として残る。既存トークンの扱い、無料枠の有無、レート制限はchangelogと公式ドキュメントで確認したい。",
+      "source_title": "AI Gateway - AI Gateway API tokens can now be scoped to specific gateways",
+      "source_url": "https://developers.cloudflare.com/changelog/post/2026-12-18-gateway-scoped-tokens/"
+    },
+    {
+      "type": "practical",
+      "heading": "実践：ビジネスへの応用",
+      "body": "第一に、AI Gatewayを複数アプリで使っているなら、トークンをアプリ単位に分割し、CI/CDのシークレットも別々に管理する。第二に、Devinのモバイル対応は、移動中のPRレビューやタスク委任の導線を広げるが、まずは読み取り中心の権限で試し、マージ権限の付与は範囲を限定したい。第三に、llm CLIのllm-anthropic 0.32はclaude-opus-5.6とclaude-sonnet-5.6を扱えるようになったとされる。バージョンを固定し、既存プロンプトの出力差分を比較してから本番投入する。第四に、金融特化版ChatGPTは機密データの投入可否と契約形態が導入の前提になる。いずれも料金・上限・商用利用条件は原典で確認する。"
+    },
+    {
+      "type": "weekly_watch",
+      "heading": "今週注目すべきこと",
+      "body": "モデル名と価格が短い周期で変わる局面では、RSSの抜粋だけで導入判断をしないことが重要だ。特にエージェントが「代行」する範囲が買い物やコードマージまで広がるほど、権限分離・監査ログ・失効手順が導入可否を左右する。性能比較より先に、鍵と権限の設計を確認しておきたい。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
+      "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+      "source": "TechCrunch AI",
+      "category": "Industry"
+    },
+    {
+      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "url": "https://openai.com/index/chatgpt-financial-services-updates",
+      "source": "OpenAI Blog",
+      "category": "Research"
+    },
+    {
+      "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+      "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+      "source": "TechCrunch AI",
+      "category": "Industry"
+    },
+    {
+      "title": "AI Gateway - AI Gateway API tokens can now be scoped to specific gateways",
+      "url": "https://developers.cloudflare.com/changelog/post/2026-12-18-gateway-scoped-tokens/",
+      "source": "Cloudflare AI Gateway",
+      "category": "Tech"
+    },
+    {
+      "title": "Gemini Decision 2: A frontier decision model",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+      "source": "Google Developers",
+      "category": "Tech"
+    },
+    {
+      "title": "llm-anthropic 0.32",
+      "url": "https://simonwillison.net/2026/Dec/22/llm-anthropic/",
+      "source": "Simon Willison",
+      "category": "Prompts"
+    }
+  ],
+  "affiliate": {
+    "label": "AIを学ぶための入門書セレクション",
+    "url": "https://www.amazon.co.jp/s?k=人工知能+機械学習+入門&tag=tsukiproduct-22",
+    "cta": "Amazon で探す →",
+    "disclosure": "※本リンクはアフィリエイトリンクです（PR）"
+  },
+  "legal": {
+    "ai_disclosure": "この記事はAI（OpenRouter経由のオープンソースLLM）が生成したコンテンツを含みます。",
+    "editorial_note": "事実関係は参照元記事をご確認ください。",
+    "copyright_note": "引用部分の著作権は各原著作者に帰属します。"
+  }
+}
