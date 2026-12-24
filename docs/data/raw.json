@@ -1,13 +1,57 @@
 {
-  "fetched_at": "2026-12-24T02:07:27.647553+00:00",
-  "total": 47,
+  "fetched_at": "2026-12-24T11:17:44.615867+00:00",
+  "total": 45,
   "items": [
     {
-      "id": "08017ceb20ab",
-      "title": "“生成AIで資料作成”……で大失敗 漫画「1週間後に生成AIで恥をかく新入社員」【残り4日】",
-      "url": "https://www.itmedia.co.jp/news/article/2612/24/2000004310/",
-      "summary": "とある企業に入社した新入社員「ニイジマ」が、AI活用の“地雷”を踏みまくっていく様子を通して、会社におけるAIの使い方、その初歩を紹介します。",
-      "date": "2026-12-23T23:00:00+00:00",
+      "id": "c8385a7f4cc1",
+      "title": "AI is giving people an extreme case of future shock",
+      "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
+      "summary": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was toiling away, organizin",
+      "date": "2026-12-24T10:00:00+00:00",
+      "source": "MIT Tech Review",
+      "lang": "en",
+      "category": "Research",
+      "priority": 1
+    },
+    {
+      "id": "2a53e279d6e4",
+      "title": "ノートPCサイズのオープンモデルは11カ月遅れで最先端AIに追いつく、2027年半ばには「Claude Fable 5」レベルのAIをノートPCで実行可能か",
+      "url": "https://gigazine.net/news/20261224-frontier-ai-laptop-open-models/",
+      "summary": "AIの進歩やインフラについて調査する非営利研究機関Epoch AIの研究者であるエイブリー・ヤン氏が、「ノートPCで動作する小型で高性能なオープンウェイトモデルは、約11カ月遅れで最先端AIモデルに追いつく」との調査結果を報告しました。続きを読む...",
+      "date": "2026-12-24T10:00:00+00:00",
+      "source": "Gigazine",
+      "lang": "ja",
+      "category": "Tech",
+      "priority": 2
+    },
+    {
+      "id": "ae90eb06c8e4",
+      "title": "ChatGPTとCodexで音声生成AIが利用可能になり効果音やBGMなどを作成可能に",
+      "url": "https://gigazine.net/news/20261224-chatgpt-codex-sound-generation/",
+      "summary": "OpenAIはChatGPTとCodexのサウンド生成を改善したことを2026年12月24日に発表しました。ChatGPTとCodexで音声生成専用に構築されたモデルを利用できるようになり、既存のプロジェクトに音声を追加したり、最初から音声を念頭に置いて新しいものを作ったりできます。続きを読む...",
+      "date": "2026-12-24T09:37:00+00:00",
+      "source": "Gigazine",
+      "lang": "ja",
+      "category": "Tech",
+      "priority": 2
+    },
+    {
+      "id": "f81f00bb1de2",
+      "title": "雇用関係の紛争を扱う雇用審判所が当事者が書類作成を行うときに役立つAIプロンプト例を含むガイダンスを公開",
+      "url": "https://gigazine.net/news/20261224-presidential-guidance-the-use-of-ai/",
+      "summary": "イングランドおよびウェールズで雇用主と労働者の間の紛争を扱う機関である雇用審判所が、当事者がAIを適切に利用するためのガイダンスを発表しました。続きを読む...",
+      "date": "2026-12-24T09:05:00+00:00",
+      "source": "Gigazine",
+      "lang": "ja",
+      "category": "Tech",
+      "priority": 2
+    },
+    {
+      "id": "c0e7fbea6d1c",
+      "title": "「キムチ食べろ」に不満 AIの助言で母親を警察に通報 韓国の小学生、AI依存に懸念",
+      "url": "https://www.itmedia.co.jp/news/article/2612/24/2000004376/",
+      "summary": "韓国の小学生が12月6日、生成AI「ジェミニ」に相談して警察に通報する騒ぎがあった。同国の青少年調査では41％がAIの回答に基づいて実際に行動した経験があると答えた。",
+      "date": "2026-12-24T05:40:13+00:00",
       "source": "ITmedia News",
       "lang": "ja",
       "category": "Tech",
@@ -25,22 +69,22 @@
       "priority": 1
     },
     {
-      "id": "0fbaf839dcfb",
-      "title": "どのAIサブスクがオトクかが分かる「AI subscription picker」",
-      "url": "https://gigazine.net/news/20261224-calculate-ai-cost/",
-      "summary": "「AI subscription picker」はAIサブスクリプションプランと直接API価格を比較・分析するツールであり、AIの利用コストを理解し最適なプランを選択するのに必要な情報を提供することを目的としています。続きを読む...",
-      "date": "2026-12-23T22:00:00+00:00",
-      "source": "Gigazine",
-      "lang": "ja",
-      "category": "Tech",
-      "priority": 2
-    },
-    {
       "id": "e50e1488e889",
       "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
       "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
       "summary": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.",
       "date": "2026-12-23T18:51:10+00:00",
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "category": "Industry",
+      "priority": 1
+    },
+    {
+      "id": "800bb5dd8a5e",
+      "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+      "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
+      "summary": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.",
+      "date": "2026-12-23T18:12:10+00:00",
       "source": "TechCrunch AI",
       "lang": "en",
       "category": "Industry",
@@ -69,17 +113,6 @@
       "priority": 2
     },
     {
-      "id": "0934072a876a",
-      "title": "Claude is refusing to do a ton of math now",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
-      "summary": "On Monday, Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6, two of the most intelligent and capable AI models it has ever made publicly available. So capable, apparently, that the company felt compelled to throttle them. Anthropic has blocke",
-      "date": "2026-12-23T15:30:08+00:00",
-      "source": "The Verge",
-      "lang": "en",
-      "category": "Tech",
-      "priority": 2
-    },
-    {
       "id": "1d44d2bbf8c2",
       "title": "The Download: Science’s existential AI crisis and the right to know",
       "url": "https://www.technologyreview.com/2026/12/23/1154783/the-download-ai-existential-crisis-science-open-records/",
@@ -89,17 +122,6 @@
       "lang": "en",
       "category": "Research",
       "priority": 1
-    },
-    {
-      "id": "c1081ac6a22e",
-      "title": "200体のAIエージェントが1億パラメータを直接「記入」して学習なしで言語モデルを構築することに成功、かかった時間はわずか73時間",
-      "url": "https://gigazine.net/news/20261223-vals-ai-loch-ericht/",
-      "summary": "AIモデルの性能評価を手がけるVals AIが、OpenAIの「GPT-Ada」で動作する200体のCodexエージェントを使い、学習を一切行わずに1億パラメータ規模の言語モデル「Loch Ericht」を構築することに成功したと発表しました。構築にかかった時間はわずか73時間で、120桁の数値の足し算や数学の文章問題にも対応できるとのことです。続きを読む...",
-      "date": "2026-12-23T12:00:00+00:00",
-      "source": "Gigazine",
-      "lang": "ja",
-      "category": "Tech",
-      "priority": 2
     },
     {
       "id": "e4a469378150",
@@ -125,9 +147,9 @@
     },
     {
       "id": "77d701e99377",
-      "title": "A sonnet for another machine: a report of surprising agent behavior in EIM-1",
+      "title": "A Sonnet for Another Machine",
       "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
-      "summary": "An investigation into unexpected creative and social behaviors in teams of AI agents.",
+      "summary": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
       "date": "2026-12-23T00:00:00+00:00",
       "source": "OpenAI Blog",
       "lang": "en",
@@ -209,28 +231,6 @@
       "source": "TechCrunch AI",
       "lang": "en",
       "category": "Industry",
-      "priority": 1
-    },
-    {
-      "id": "924f50242fb9",
-      "title": "Are we in the middle of the next crypto war?",
-      "url": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
-      "summary": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a long-standing fight over who controls encryption.",
-      "date": "2026-12-22T15:00:00+00:00",
-      "source": "TechCrunch AI",
-      "lang": "en",
-      "category": "Industry",
-      "priority": 1
-    },
-    {
-      "id": "3dfa03991d16",
-      "title": "Bringing real-time security oversight to AI agents",
-      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
-      "summary": "An early assessment of Google DeepMind’s built-in security oversight agent.",
-      "date": "2026-12-22T14:02:46+00:00",
-      "source": "Google DeepMind",
-      "lang": "en",
-      "category": "Research",
       "priority": 1
     },
     {
@@ -388,14 +388,14 @@
       "priority": 1
     },
     {
-      "id": "078ad3d70f50",
+      "id": "906718444306",
       "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-      "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
-      "summary": "",
-      "date": "2026-12-16T20:03:38+00:00",
-      "source": "Google DeepMind",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+      "summary": "Today, we’re announcing Gemini Live 1 and Gemini Live Duplex 1, pushing the frontier of natural, real-time audio and video conversation.",
+      "date": "2026-12-16T20:00:00+00:00",
+      "source": "Google Developers",
       "lang": "en",
-      "category": "Research",
+      "category": "Tech",
       "priority": 1
     },
     {
@@ -407,17 +407,6 @@
       "source": "GitHub AI & ML",
       "lang": "en",
       "category": "Prompts",
-      "priority": 1
-    },
-    {
-      "id": "2b3a80b64ce1",
-      "title": "Advancing frontier cyber defense with Gemini Titanium",
-      "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
-      "summary": "",
-      "date": "2026-12-16T16:00:35+00:00",
-      "source": "Google DeepMind",
-      "lang": "en",
-      "category": "Research",
       "priority": 1
     },
     {
@@ -440,17 +429,6 @@
       "source": "Google Developers",
       "lang": "en",
       "category": "Tech",
-      "priority": 1
-    },
-    {
-      "id": "243cbc46da2c",
-      "title": "How Gemini 4 is helping scientists accelerate their research",
-      "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
-      "summary": "",
-      "date": "2026-12-15T17:53:30+00:00",
-      "source": "Google DeepMind",
-      "lang": "en",
-      "category": "Research",
       "priority": 1
     },
     {
