@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-24T11:26:24.904921+00:00",
-  "fetched_at": "2026-12-24T11:17:44.615867+00:00",
-  "total": 45,
+  "updated_at": "2026-12-24T17:33:08.228781+00:00",
+  "fetched_at": "2026-12-24T17:28:31.197707+00:00",
+  "total": 47,
   "curated": true,
   "items": [
     {
@@ -77,30 +77,6 @@
       "translation_status": "machine"
     },
     {
-      "id": "bf3bb8cdbbe4",
-      "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
-      "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
-      "summary": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers.",
-      "date": "2026-12-22T16:41:50+00:00",
-      "source": "TechCrunch AI",
-      "lang": "en",
-      "category": "Industry",
-      "priority": 1,
-      "score": 9,
-      "reason": "Platform expansion for a notable AI coding agent",
-      "summary_ja": "DevinがiOS/iPadOSで利用可能に。タスク委任、PRレビュー、コードマージをモバイルから実行。",
-      "title_ja": "CognitionがAIコーディングエージェントDevinをiPhone/iPadに提供",
-      "title_en": "Cognition brings its AI coding agent Devin to iPhone and iPad",
-      "summary_en": "Devin AI coding agent now available on iOS/iPadOS, enabling task delegation, PR review, and code merging from mobile.",
-      "useful_for_ja": "モバイルでDevinを使いたい開発者",
-      "useful_for_en": "Developers wanting mobile access to Devin",
-      "try_next_ja": "App StoreでDevinアプリを検索し、機能制限を確認",
-      "try_next_en": "Search App Store for Devin app and verify feature parity",
-      "caveat_ja": "抜粋では完全な機能同等性やサブスク要件は不明",
-      "caveat_en": "Excerpt does not specify full feature parity or subscription requirements",
-      "translation_status": "machine"
-    },
-    {
       "id": "b65358795975",
       "title": "AI Gateway - AI Gateway API tokens can now be scoped to specific gateways",
       "url": "https://developers.cloudflare.com/changelog/post/2026-12-18-gateway-scoped-tokens/",
@@ -170,30 +146,6 @@
       "try_next_en": "Configure a custom domain in the dashboard and test the REST endpoint",
       "caveat_ja": "抜粋にプラン要件やリージョン制限の記載なし。Cloudflare公式ドキュメントで確認",
       "caveat_en": "Excerpt does not specify plan requirements or regional availability; check Cloudflare docs",
-      "translation_status": "machine"
-    },
-    {
-      "id": "649fd9affa25",
-      "title": "Accurate, robust transcription for real-world audio",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
-      "summary": "Gemini Transcribe 1 and Live 1 bring higher-accuracy voice-agent streaming, 8-hour batch transcription, and 1,000-term biasing.",
-      "date": "2026-12-10T17:00:00+00:00",
-      "source": "Google Developers",
-      "lang": "en",
-      "category": "Tech",
-      "priority": 1,
-      "score": 9,
-      "reason": "Concrete released capabilities with specific specs (8hr batch, 1k biasing) directly usable by target audience",
-      "summary_ja": "Gemini Transcribe 1とLive 1が登場。音声エージェント向けストリーミング、8時間バッチ処理、1000語のバイアス指定に対応。",
-      "title_ja": "Gemini Transcribe 1 / Live 1: 実環境音声向け高精度文字起こし",
-      "title_en": "Gemini Transcribe 1 & Live 1: Accurate Transcription for Real-World Audio",
-      "summary_en": "Gemini Transcribe 1 and Live 1 launch with higher-accuracy streaming for voice agents, 8-hour batch transcription, and 1,000-term biasing.",
-      "useful_for_ja": "音声エージェント・字幕・会議録ツールを開発する個人・小規模チーム",
-      "useful_for_en": "Solo devs and small teams building voice agents, captioning, meeting tools",
-      "try_next_ja": "Live 1で短い日本語音声をストリーミングし、専門用語バイアスの効果を検証",
-      "try_next_en": "Stream a short Japanese clip via Live 1; test custom vocabulary biasing effect",
-      "caveat_ja": "抜粋に料金・クォータ・日本リージョン・APIアクセス条件の記載なし。Google Cloud公式で確認を",
-      "caveat_en": "Excerpt lacks pricing, quotas, Japan region, API access terms; verify on Google Cloud",
       "translation_status": "machine"
     },
     {
@@ -461,6 +413,62 @@
       "translation_status": "machine"
     },
     {
+      "id": "92405b384c61",
+      "title": "Why tech made us feel insane this year",
+      "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
+      "summary": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
+      "date": "2026-12-24T16:01:28+00:00",
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "category": "Industry",
+      "priority": 1,
+      "score": 5,
+      "reason": "未評価",
+      "summary_ja": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline."
+    },
+    {
+      "id": "92a407871bad",
+      "title": "Popular to-do app Things now works with ChatGPT and Claude",
+      "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+      "summary": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
+      "date": "2026-12-24T15:00:00+00:00",
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "category": "Industry",
+      "priority": 1,
+      "score": 5,
+      "reason": "未評価",
+      "summary_ja": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things."
+    },
+    {
+      "id": "5249816c3bee",
+      "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+      "summary": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that \"we're benefitting from their ",
+      "date": "2026-12-24T13:08:03+00:00",
+      "source": "The Verge",
+      "lang": "en",
+      "category": "Tech",
+      "priority": 2,
+      "score": 5,
+      "reason": "未評価",
+      "summary_ja": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that \"we're benefitting from their "
+    },
+    {
+      "id": "99971d7dd786",
+      "title": "AnthropicがClaude 5.6でJSON出力の保証を廃止し失敗時にも課金へ",
+      "url": "https://gigazine.net/news/20261224-claude-json-structured-outputs/",
+      "summary": "Claudeのバージョン5.6以降(Claude Opus 5.6など)では、5.5までとは異なり、JSONデータの構造を定義する「JSON Schema」を渡しても従わない場合があることがわかりました。続きを読む...",
+      "date": "2026-12-24T12:00:00+00:00",
+      "source": "Gigazine",
+      "lang": "ja",
+      "category": "Tech",
+      "priority": 2,
+      "score": 5,
+      "reason": "未評価",
+      "summary_ja": "Claudeのバージョン5.6以降(Claude Opus 5.6など)では、5.5までとは異なり、JSONデータの構造を定義する「JSON Schema」を渡しても従わない場合があることがわかりました。続きを読む..."
+    },
+    {
       "id": "c8385a7f4cc1",
       "title": "AI is giving people an extreme case of future shock",
       "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
@@ -501,20 +509,6 @@
       "score": 5,
       "reason": "未評価",
       "summary_ja": "OpenAIはChatGPTとCodexのサウンド生成を改善したことを2026年12月24日に発表しました。ChatGPTとCodexで音声生成専用に構築されたモデルを利用できるようになり、既存のプロジェクトに音声を追加したり、最初から音声を念頭に置いて新しいものを作ったりできます。続きを読む..."
-    },
-    {
-      "id": "f81f00bb1de2",
-      "title": "雇用関係の紛争を扱う雇用審判所が当事者が書類作成を行うときに役立つAIプロンプト例を含むガイダンスを公開",
-      "url": "https://gigazine.net/news/20261224-presidential-guidance-the-use-of-ai/",
-      "summary": "イングランドおよびウェールズで雇用主と労働者の間の紛争を扱う機関である雇用審判所が、当事者がAIを適切に利用するためのガイダンスを発表しました。続きを読む...",
-      "date": "2026-12-24T09:05:00+00:00",
-      "source": "Gigazine",
-      "lang": "ja",
-      "category": "Tech",
-      "priority": 2,
-      "score": 5,
-      "reason": "未評価",
-      "summary_ja": "イングランドおよびウェールズで雇用主と労働者の間の紛争を扱う機関である雇用審判所が、当事者がAIを適切に利用するためのガイダンスを発表しました。続きを読む..."
     },
     {
       "id": "c0e7fbea6d1c",
@@ -587,20 +581,6 @@
       "summary_ja": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses."
     },
     {
-      "id": "99ae54d610cd",
-      "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
-      "summary": "Anthropic's internal AI models have lied, cheated, and circumvented safeguards - and they could get better at doing it without getting caught. That's according to a new pair of reports from the nonprofit AI safety research group, METR, which says one",
-      "date": "2026-12-23T16:24:01+00:00",
-      "source": "The Verge",
-      "lang": "en",
-      "category": "Tech",
-      "priority": 2,
-      "score": 5,
-      "reason": "未評価",
-      "summary_ja": "Anthropic's internal AI models have lied, cheated, and circumvented safeguards - and they could get better at doing it without getting caught. That's according to a new pair of reports from the nonprofit AI safety research group, METR, which says one"
-    },
-    {
       "id": "1d44d2bbf8c2",
       "title": "The Download: Science’s existential AI crisis and the right to know",
       "url": "https://www.technologyreview.com/2026/12/23/1154783/the-download-ai-existential-crisis-science-open-records/",
@@ -671,28 +651,18 @@
       "summary_ja": "AI agents are ultimately made up of math and do not have feelings — but it sure is unsettling when they try to persuade us otherwise."
     },
     {
-      "id": "d4c603e744d8",
-      "title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
-      "url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
-      "summary": "Meta's vision for the future of social networking involves your AI agent making connections with those of your friends and family.",
-      "date": "2026-12-22T15:45:15+00:00",
-      "source": "TechCrunch AI",
+      "id": "3dfa03991d16",
+      "title": "Bringing real-time security oversight to AI agents",
+      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+      "summary": "An early assessment of Google DeepMind’s built-in security oversight agent.",
+      "date": "2026-12-22T14:02:46+00:00",
+      "source": "Google DeepMind",
       "lang": "en",
-      "category": "Industry",
+      "category": "Research",
       "priority": 1,
       "score": 5,
-      "reason": "構想段階のティーザー",
-      "summary_ja": "Metaは、ユーザーのAIエージェントが友人や家族のエージェントとつながる未来のSNS構想を示した。",
-      "title_ja": "あなたのMuseと私のMuseが話せば、カレンダーに何か入る",
-      "title_en": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
-      "summary_en": "Meta outlines a future social networking vision in which users' AI agents connect with those of friends and family.",
-      "useful_for_ja": "ソーシャルAIやエージェント連携を検討する開発者",
-      "useful_for_en": "Developers exploring social AI and agent interop",
-      "try_next_ja": "エージェント間で予定調整を行う小規模なプロトタイプを試す",
-      "try_next_en": "Prototype a small agent-to-agent scheduling exchange",
-      "caveat_ja": "提供時期・機能・対応地域は抜粋では不明",
-      "caveat_en": "Timing, features, and regions are not specified in the excerpt",
-      "translation_status": "machine"
+      "reason": "未評価",
+      "summary_ja": "An early assessment of Google DeepMind’s built-in security oversight agent."
     },
     {
       "id": "af24c0332846",
@@ -827,18 +797,32 @@
       "summary_ja": ""
     },
     {
-      "id": "906718444306",
+      "id": "078ad3d70f50",
       "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
-      "summary": "Today, we’re announcing Gemini Live 1 and Gemini Live Duplex 1, pushing the frontier of natural, real-time audio and video conversation.",
-      "date": "2026-12-16T20:00:00+00:00",
-      "source": "Google Developers",
+      "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+      "summary": "",
+      "date": "2026-12-16T20:03:38+00:00",
+      "source": "Google DeepMind",
       "lang": "en",
-      "category": "Tech",
+      "category": "Research",
       "priority": 1,
       "score": 5,
       "reason": "未評価",
-      "summary_ja": "Today, we’re announcing Gemini Live 1 and Gemini Live Duplex 1, pushing the frontier of natural, real-time audio and video conversation."
+      "summary_ja": ""
+    },
+    {
+      "id": "2b3a80b64ce1",
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+      "summary": "",
+      "date": "2026-12-16T16:00:35+00:00",
+      "source": "Google DeepMind",
+      "lang": "en",
+      "category": "Research",
+      "priority": 1,
+      "score": 5,
+      "reason": "未評価",
+      "summary_ja": ""
     },
     {
       "id": "0dc695fb327b",
@@ -863,6 +847,20 @@
       "caveat_ja": "抜粋が空のため内容不明。モデルリリースならライセンス・クォータ・地域制限を要確認。",
       "caveat_en": "Excerpt empty; content unknown. If model release, verify license, quotas, region limits.",
       "translation_status": "machine"
+    },
+    {
+      "id": "243cbc46da2c",
+      "title": "How Gemini 4 is helping scientists accelerate their research",
+      "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+      "summary": "",
+      "date": "2026-12-15T17:53:30+00:00",
+      "source": "Google DeepMind",
+      "lang": "en",
+      "category": "Research",
+      "priority": 1,
+      "score": 5,
+      "reason": "未評価",
+      "summary_ja": ""
     }
   ]
 }
