@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-25T11:34:03.316665+00:00",
-  "fetched_at": "2026-12-25T11:25:28.078399+00:00",
-  "total": 42,
+  "updated_at": "2026-12-25T17:27:45.212474+00:00",
+  "fetched_at": "2026-12-25T17:25:17.020665+00:00",
+  "total": 39,
   "curated": true,
   "items": [
     {
@@ -221,30 +221,6 @@
       "translation_status": "machine"
     },
     {
-      "id": "f71848a58f45",
-      "title": "Workers AI - Introducing Clef 2: our most accurate decision model, now on Workers AI",
-      "url": "https://developers.cloudflare.com/changelog/post/2026-12-11-clef-2-workers-ai/",
-      "summary": "In October, we launched Clef and Clef-flash ↗︎, Cloudflare's open-weight decision models. Today, we are releasing @cf/cloudflare/clef-2, the second generation of Clef, on Workers AI. Clef 2 is our most accurate decision model yet. Like Clef, it is mu",
-      "date": "2026-12-11T17:00:00+00:00",
-      "source": "Cloudflare Workers AI",
-      "lang": "en",
-      "category": "Tech",
-      "priority": 1,
-      "score": 8,
-      "reason": "Concrete open-model release on Workers AI, but exact terms are unspecified.",
-      "summary_ja": "Cloudflareがオープンウェイトの判断モデルClef 2をWorkers AIでリリース。ClefとClef-flashの後継で、これまでで最も正確な判断モデルとされています。",
-      "title_ja": "Workers AI - Clef 2 の紹介：最も正確な判断モデル、Workers AI で提供開始",
-      "title_en": "Workers AI - Introducing Clef 2: our most accurate decision model, now on Workers AI",
-      "summary_en": "Cloudflare releases Clef 2, an open-weight decision model, on Workers AI. It succeeds Clef and Clef-flash and is described as the most accurate decision model yet.",
-      "useful_for_ja": "Workers AI で分類や判断タスクを扱う開発者。",
-      "useful_for_en": "Developers using Workers AI for classification or decision tasks.",
-      "try_next_ja": "Workers AI で @cf/cloudflare/clef-2 をデプロイし、現在の判断モデルと精度を比較する。",
-      "try_next_en": "Deploy @cf/cloudflare/clef-2 via Workers AI and compare accuracy against your current decision model.",
-      "caveat_ja": "抜粋に価格、レート制限、日本提供、ベンチマーク条件の記載はありません。",
-      "caveat_en": "Excerpt does not specify pricing, rate limits, Japan availability, or benchmark conditions.",
-      "translation_status": "machine"
-    },
-    {
       "id": "a6b7522d1180",
       "title": "datasette-export-database 0.3a3",
       "url": "https://simonwillison.net/2026/Dec/22/datasette-export-database/",
@@ -413,42 +389,32 @@
       "translation_status": "machine"
     },
     {
-      "id": "bbe03a00ff45",
-      "title": "Quoting Artificial Analysis",
-      "url": "https://simonwillison.net/2026/Dec/21/artificial-analysis/",
-      "summary": "Anthropic has released Claude Opus 5.6 and Claude Sonnet 5.6, with Opus 5.6 taking the #1 spot on the Artificial Analysis Intelligence Index at less than half the Cost per Task versus Fable 5.2 Claude Opus 5.6 (max) scores 65 on the Intelligence Inde",
-      "date": "2026-12-21T23:59:32+00:00",
+      "id": "ee56aca7b227",
+      "title": "Pelican brass band Christmas carols",
+      "url": "https://simonwillison.net/2026/Dec/25/pelican-brass-band/",
+      "summary": "For Christmas Day, I had Claude (Opus 5.6) create this animated scene of a pelican brass band performing classic Christmas carols to an audience of lollipopping harbor seals. Don't miss the diva pelican hidden in the gift box at the back of the scene",
+      "date": "2026-12-25T15:45:33+00:00",
       "source": "Simon Willison",
       "lang": "en",
       "category": "Prompts",
       "priority": 1,
-      "score": 6,
-      "reason": "Benchmark evaluation from third-party site via blog; not an official release announcement. Version numbering (5.6) differs from known Anthropic conventions",
-      "summary_ja": "Simon Willison氏がArtificial Analysisのベンチマークを引用。Claude Opus 5.6が知能指数1位、タスク単価はFable 5.2の半分未満と報告。",
-      "title_ja": "Artificial Analysis引用：Claude Opus 5.6とSonnet 5.6",
-      "title_en": "Quoting Artificial Analysis: Claude Opus 5.6 and Sonnet 5.6",
-      "summary_en": "Simon Willison cites Artificial Analysis benchmark: Claude Opus 5.6 ranks #1 on Intelligence Index at less than half cost-per-task vs Fable 5.2.",
-      "useful_for_ja": "モデル選定でベンチマーク比較を行う開発者",
-      "useful_for_en": "Developers comparing models via benchmarks for selection",
-      "try_next_ja": "Anthropic公式発表とArtificial Analysisサイトで最新スコア・価格を検証",
-      "try_next_en": "Verify latest scores and pricing on Anthropic official channels and Artificial Analysis site",
-      "caveat_ja": "二次情報源（ブログ経由のベンチマーク）。公式リリースノートでモデル名・提供状況・価格を確認必要",
-      "caveat_en": "Secondary source (blog citing benchmark). Confirm model names, availability, and pricing via official release notes",
-      "translation_status": "machine"
-    },
-    {
-      "id": "8df214621cf3",
-      "title": "Gemini 4 NeonとClaude Opus 5.5はAIコーディングベンチマークで同程度のスコアを記録しているのになぜ多くのユーザーは「Gemini 4 Neonの方が使いやすい」と感じるのか？",
-      "url": "https://gigazine.net/news/20261225-gemini-4-neon-vs-claude-opus-5-5/",
-      "summary": "GoogleのGemini 4 NeonとAnthropicのClaude Opus 5.5はプログラミング能力を測定するベンチマークで同程度のスコアを記録しています。しかし、「多くのユーザーが『Gemini 4 Neonの方が使い心地が良い』と報告している」とのことで、AIソフトウェアエンジニアリングプラットフォーム・Devinを開発するCognitionが、実際のユーザーによる利用データを分析し、ベンチマークのスコアには表れない両モデルの違いを明らかにしました。続きを読む...",
-      "date": "2026-12-25T10:00:00+00:00",
-      "source": "Gigazine",
-      "lang": "ja",
-      "category": "Tech",
-      "priority": 2,
       "score": 5,
       "reason": "未評価",
-      "summary_ja": "GoogleのGemini 4 NeonとAnthropicのClaude Opus 5.5はプログラミング能力を測定するベンチマークで同程度のスコアを記録しています。しかし、「多くのユーザーが『Gemini 4 Neonの方が使い心地が良い』と報告している」とのことで、AIソフトウェアエンジニアリングプラットフォーム・Devinを開発するCognitionが、実際のユーザーによる利用データを分析し、ベンチマークのスコアには表れない両モデルの違いを明らかにしました。続きを読む..."
+      "summary_ja": "For Christmas Day, I had Claude (Opus 5.6) create this animated scene of a pelican brass band performing classic Christmas carols to an audience of lollipopping harbor seals. Don't miss the diva pelican hidden in the gift box at the back of the scene"
+    },
+    {
+      "id": "da99260f4d17",
+      "title": "How I build and release Datasette plugins (Datasette Advent Day 25)",
+      "url": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/",
+      "summary": "How I build and release Datasette plugins (Datasette Advent Day 25) My full process for building and shipping a new Datasette plugin, using the datasette-plugin cookiecutter template, GitHub Actions, and a little bit of help from Claude Code. The plu",
+      "date": "2026-12-25T11:31:54+00:00",
+      "source": "Simon Willison",
+      "lang": "en",
+      "category": "Prompts",
+      "priority": 1,
+      "score": 5,
+      "reason": "未評価",
+      "summary_ja": "How I build and release Datasette plugins (Datasette Advent Day 25) My full process for building and shipping a new Datasette plugin, using the datasette-plugin cookiecutter template, GitHub Actions, and a little bit of help from Claude Code. The plu"
     },
     {
       "id": "f723da147028",
@@ -647,28 +613,18 @@
       "summary_ja": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control."
     },
     {
-      "id": "3dfa03991d16",
-      "title": "Bringing real-time security oversight to AI agents",
-      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
-      "summary": "An early assessment of Google DeepMind’s built-in security oversight agent.",
-      "date": "2026-12-22T14:02:46+00:00",
-      "source": "Google DeepMind",
+      "id": "af24c0332846",
+      "title": "The Download: The year’s worst tech and biology’s AI reckoning",
+      "url": "https://www.technologyreview.com/2026/12/22/1154532/the-download-worst-tech-2026-biology-ai-reckoning/",
+      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. The six worst technologies of 2026 It’s time for MIT Technology Review’s list of the top technological mistakes,",
+      "date": "2026-12-22T13:10:00+00:00",
+      "source": "MIT Tech Review",
       "lang": "en",
       "category": "Research",
       "priority": 1,
       "score": 5,
-      "reason": "Research-stage security assessment with no user-facing release details",
-      "summary_ja": "Google DeepMindがAIエージェント向け組み込みセキュリティ監視エージェントの初期評価を公開。一般提供や価格は未発表。",
-      "title_ja": "AIエージェント向けリアルタイムセキュリティ監督の導入",
-      "title_en": "Bringing real-time security oversight to AI agents",
-      "summary_en": "Google DeepMind published an early assessment of a built-in security oversight agent for AI agents; no general availability or pricing is announced.",
-      "useful_for_ja": "AIエージェントのセキュリティ制御を検討する開発者",
-      "useful_for_en": "Developers evaluating AI agent security controls",
-      "try_next_ja": "採用前に脅威モデルと制限事項を確認する",
-      "try_next_en": "Review the assessment for threat models and limitations before adopting",
-      "caveat_ja": "抜粋に提供地域、プラン、リリース日は記載されていません",
-      "caveat_en": "Excerpt does not specify availability, region, plan, or release date",
-      "translation_status": "machine"
+      "reason": "未評価",
+      "summary_ja": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. The six worst technologies of 2026 It’s time for MIT Technology Review’s list of the top technological mistakes,"
     },
     {
       "id": "b1d8e2fc810a",
@@ -767,32 +723,18 @@
       "translation_status": "machine"
     },
     {
-      "id": "078ad3d70f50",
+      "id": "906718444306",
       "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-      "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
-      "summary": "",
-      "date": "2026-12-16T20:03:38+00:00",
-      "source": "Google DeepMind",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+      "summary": "Today, we’re announcing Gemini Live 1 and Gemini Live Duplex 1, pushing the frontier of natural, real-time audio and video conversation.",
+      "date": "2026-12-16T20:00:00+00:00",
+      "source": "Google Developers",
       "lang": "en",
-      "category": "Research",
+      "category": "Tech",
       "priority": 1,
       "score": 5,
       "reason": "未評価",
-      "summary_ja": ""
-    },
-    {
-      "id": "2b3a80b64ce1",
-      "title": "Advancing frontier cyber defense with Gemini Titanium",
-      "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
-      "summary": "",
-      "date": "2026-12-16T16:00:35+00:00",
-      "source": "Google DeepMind",
-      "lang": "en",
-      "category": "Research",
-      "priority": 1,
-      "score": 5,
-      "reason": "未評価",
-      "summary_ja": ""
+      "summary_ja": "Today, we’re announcing Gemini Live 1 and Gemini Live Duplex 1, pushing the frontier of natural, real-time audio and video conversation."
     },
     {
       "id": "0dc695fb327b",
@@ -817,20 +759,6 @@
       "caveat_ja": "抜粋が空のため内容不明。モデルリリースならライセンス・クォータ・地域制限を要確認。",
       "caveat_en": "Excerpt empty; content unknown. If model release, verify license, quotas, region limits.",
       "translation_status": "machine"
-    },
-    {
-      "id": "243cbc46da2c",
-      "title": "How Gemini 4 is helping scientists accelerate their research",
-      "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
-      "summary": "",
-      "date": "2026-12-15T17:53:30+00:00",
-      "source": "Google DeepMind",
-      "lang": "en",
-      "category": "Research",
-      "priority": 1,
-      "score": 5,
-      "reason": "未評価",
-      "summary_ja": ""
     }
   ]
 }
