@@ -1,7 +1,29 @@
 {
-  "fetched_at": "2026-12-25T17:25:17.020665+00:00",
-  "total": 39,
+  "fetched_at": "2026-12-26T01:57:27.744436+00:00",
+  "total": 40,
   "items": [
+    {
+      "id": "d9880e2b4337",
+      "title": "AIに調べごとを頼み……失敗 漫画「1週間後に生成AIで恥をかく新入社員」【残り2日】",
+      "url": "https://www.itmedia.co.jp/news/article/2612/26/2000004313/",
+      "summary": "とある企業に入社した新入社員「ニイジマ」が、AI活用の“地雷”を踏みまくっていく様子を通して、会社におけるAIの使い方、その初歩を紹介します。",
+      "date": "2026-12-26T00:30:00+00:00",
+      "source": "ITmedia News",
+      "lang": "ja",
+      "category": "Tech",
+      "priority": 2
+    },
+    {
+      "id": "14e346f60a47",
+      "title": "2026 was the year AI pace-quitting became a thing",
+      "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+      "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
+      "date": "2026-12-25T23:25:29+00:00",
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "category": "Industry",
+      "priority": 1
+    },
     {
       "id": "ee56aca7b227",
       "title": "Pelican brass band Christmas carols",
@@ -198,17 +220,6 @@
       "source": "Simon Willison",
       "lang": "en",
       "category": "Prompts",
-      "priority": 1
-    },
-    {
-      "id": "ba944951465e",
-      "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
-      "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
-      "summary": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.",
-      "date": "2026-12-22T21:13:30+00:00",
-      "source": "TechCrunch AI",
-      "lang": "en",
-      "category": "Industry",
       "priority": 1
     },
     {
