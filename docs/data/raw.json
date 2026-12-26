@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2026-12-26T01:57:27.744436+00:00",
-  "total": 40,
+  "fetched_at": "2026-12-26T10:53:09.022528+00:00",
+  "total": 39,
   "items": [
     {
       "id": "d9880e2b4337",
@@ -206,17 +206,6 @@
       "url": "https://simonwillison.net/2026/Dec/22/datasette-export-database/",
       "summary": "Release: datasette-export-database 0.3a3 Fixed a bug where exporting a database with a malicious filename could trigger code execution. #8 Spotted by Claude Opus 5.6 while I was integrating this plugin into another project.",
       "date": "2026-12-22T23:57:20+00:00",
-      "source": "Simon Willison",
-      "lang": "en",
-      "category": "Prompts",
-      "priority": 1
-    },
-    {
-      "id": "c85253446de8",
-      "title": "llm-anthropic 0.32",
-      "url": "https://simonwillison.net/2026/Dec/22/llm-anthropic/",
-      "summary": "Release: llm-anthropic 0.32 Added models claude-opus-5.6 and claude-sonnet-5.6 #110 Tags: llm, anthropic, claude",
-      "date": "2026-12-22T23:53:09+00:00",
       "source": "Simon Willison",
       "lang": "en",
       "category": "Prompts",

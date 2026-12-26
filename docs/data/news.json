@@ -1,33 +1,9 @@
 {
-  "updated_at": "2026-12-26T02:00:54.391188+00:00",
-  "fetched_at": "2026-12-26T01:57:27.744436+00:00",
-  "total": 37,
+  "updated_at": "2026-12-26T10:55:28.544646+00:00",
+  "fetched_at": "2026-12-26T10:53:09.022528+00:00",
+  "total": 39,
   "curated": true,
   "items": [
-    {
-      "id": "c85253446de8",
-      "title": "llm-anthropic 0.32",
-      "url": "https://simonwillison.net/2026/Dec/22/llm-anthropic/",
-      "summary": "Release: llm-anthropic 0.32 Added models claude-opus-5.6 and claude-sonnet-5.6 #110 Tags: llm, anthropic, claude",
-      "date": "2026-12-22T23:53:09+00:00",
-      "source": "Simon Willison",
-      "lang": "en",
-      "category": "Prompts",
-      "priority": 1,
-      "score": 9,
-      "reason": "Concrete release adding new model capabilities for a popular developer tool",
-      "summary_ja": "llm CLIツールでclaude-opus-5.6とclaude-sonnet-5.6モデルが利用可能に。",
-      "title_ja": "llm-anthropic 0.32",
-      "title_en": "llm-anthropic 0.32",
-      "summary_en": "Added support for claude-opus-5.6 and claude-sonnet-5.6 models in the llm CLI tool.",
-      "useful_for_ja": "llmコマンドラインツールで最新Anthropicモデルを使う開発者",
-      "useful_for_en": "Developers using llm CLI to access latest Anthropic models",
-      "try_next_ja": "llm-anthropicを更新し、新モデルでプロンプトを試す",
-      "try_next_en": "Upgrade llm-anthropic and test prompts with new models",
-      "caveat_ja": "抜粋ではAPIアクセス要件や料金は記載なし",
-      "caveat_en": "Excerpt does not specify API access requirements or pricing",
-      "translation_status": "machine"
-    },
     {
       "id": "84e64b8c45ed",
       "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
@@ -573,6 +549,34 @@
       "translation_status": "machine"
     },
     {
+      "id": "624ad9a827db",
+      "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+      "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+      "summary": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
+      "date": "2026-12-23T22:19:38+00:00",
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "category": "Industry",
+      "priority": 1,
+      "score": 5,
+      "reason": "未評価",
+      "summary_ja": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X."
+    },
+    {
+      "id": "e50e1488e889",
+      "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+      "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+      "summary": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.",
+      "date": "2026-12-23T18:51:10+00:00",
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "category": "Industry",
+      "priority": 1,
+      "score": 5,
+      "reason": "未評価",
+      "summary_ja": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab."
+    },
+    {
       "id": "800bb5dd8a5e",
       "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
       "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
@@ -691,6 +695,20 @@
       "caveat_ja": "プレビューのみ。提供時期・アクセス・価格は抜粋に記載なし。",
       "caveat_en": "Preview only; availability, access, and pricing are not specified in the excerpt.",
       "translation_status": "machine"
+    },
+    {
+      "id": "af24c0332846",
+      "title": "The Download: The year’s worst tech and biology’s AI reckoning",
+      "url": "https://www.technologyreview.com/2026/12/22/1154532/the-download-worst-tech-2026-biology-ai-reckoning/",
+      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. The six worst technologies of 2026 It’s time for MIT Technology Review’s list of the top technological mistakes,",
+      "date": "2026-12-22T13:10:00+00:00",
+      "source": "MIT Tech Review",
+      "lang": "en",
+      "category": "Research",
+      "priority": 1,
+      "score": 5,
+      "reason": "未評価",
+      "summary_ja": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. The six worst technologies of 2026 It’s time for MIT Technology Review’s list of the top technological mistakes,"
     },
     {
       "id": "b1d8e2fc810a",
