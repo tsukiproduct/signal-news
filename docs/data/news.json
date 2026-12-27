@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-26T16:42:33.880865+00:00",
-  "fetched_at": "2026-12-26T16:41:32.677863+00:00",
-  "total": 38,
+  "updated_at": "2026-12-27T01:11:15.975263+00:00",
+  "fetched_at": "2026-12-27T01:07:43.217840+00:00",
+  "total": 42,
   "curated": true,
   "items": [
     {
@@ -50,30 +50,6 @@
       "try_next_en": "Create gateway-scoped API tokens and verify they cannot access other gateways or logs",
       "caveat_ja": "抜粋にプラン要件、地域利用可否、展開状況の記載なし",
       "caveat_en": "Excerpt does not specify plan requirements, regional availability, or rollout status",
-      "translation_status": "machine"
-    },
-    {
-      "id": "906718444306",
-      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
-      "summary": "Today, we’re announcing Gemini Live 1 and Gemini Live Duplex 1, pushing the frontier of natural, real-time audio and video conversation.",
-      "date": "2026-12-16T20:00:00+00:00",
-      "source": "Google Developers",
-      "lang": "en",
-      "category": "Tech",
-      "priority": 1,
-      "score": 9,
-      "reason": "New conversation models with direct developer impact.",
-      "summary_ja": "Googleは、自然でリアルタイムな音声・映像会話を可能にするGemini Live 1とGemini Live Duplex 1を発表した。",
-      "title_ja": "Gemini Live 1とGemini Live Duplex 1で自然な会話の最先端へ",
-      "title_en": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-      "summary_en": "Google announced Gemini Live 1 and Gemini Live Duplex 1 for natural, real-time audio and video conversations.",
-      "useful_for_ja": "リアルタイム音声・映像エージェントを開発する開発者",
-      "useful_for_en": "Developers building real-time voice and video agents",
-      "try_next_ja": "APIまたはアプリで短いライブ会話を試し、遅延とターン交代を測る。",
-      "try_next_en": "Test a short live conversation in the API or app and measure latency and turn-taking.",
-      "caveat_ja": "モデルの提供状況、対応地域、価格、APIアクセスを資料で確認。",
-      "caveat_en": "Check model availability, supported regions, pricing, and API access in the source.",
       "translation_status": "machine"
     },
     {
@@ -365,6 +341,48 @@
       "translation_status": "machine"
     },
     {
+      "id": "967a1cf82f08",
+      "title": "AIに丸投げ……で失敗 漫画「1週間後に生成AIで恥をかく新入社員」【残り1日】",
+      "url": "https://www.itmedia.co.jp/news/article/2612/27/2000004314/",
+      "summary": "とある企業に入社した新入社員「ニイジマ」が、AI活用の“地雷”を踏みまくっていく様子を通して、会社におけるAIの使い方、その初歩を紹介します。",
+      "date": "2026-12-27T00:30:00+00:00",
+      "source": "ITmedia News",
+      "lang": "ja",
+      "category": "Tech",
+      "priority": 2,
+      "score": 5,
+      "reason": "未評価",
+      "summary_ja": "とある企業に入社した新入社員「ニイジマ」が、AI活用の“地雷”を踏みまくっていく様子を通して、会社におけるAIの使い方、その初歩を紹介します。"
+    },
+    {
+      "id": "ddbd6ee56622",
+      "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+      "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+      "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
+      "date": "2026-12-26T21:30:32+00:00",
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "category": "Industry",
+      "priority": 1,
+      "score": 5,
+      "reason": "未評価",
+      "summary_ja": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange."
+    },
+    {
+      "id": "a31adae3e0f5",
+      "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+      "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+      "summary": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
+      "date": "2026-12-26T18:25:12+00:00",
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "category": "Industry",
+      "priority": 1,
+      "score": 5,
+      "reason": "未評価",
+      "summary_ja": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study."
+    },
+    {
       "id": "d9880e2b4337",
       "title": "AIに調べごとを頼み……失敗 漫画「1週間後に生成AIで恥をかく新入社員」【残り2日】",
       "url": "https://www.itmedia.co.jp/news/article/2612/26/2000004313/",
@@ -553,54 +571,6 @@
       "summary_ja": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab."
     },
     {
-      "id": "800bb5dd8a5e",
-      "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
-      "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
-      "summary": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.",
-      "date": "2026-12-23T18:12:10+00:00",
-      "source": "TechCrunch AI",
-      "lang": "en",
-      "category": "Industry",
-      "priority": 1,
-      "score": 5,
-      "reason": "Acquisition announcement without concrete user-facing change",
-      "summary_ja": "AI攻撃者が悪用する前に脆弱性をパッチするための買収発表。価格・割当・アクセス・ライセンス変更は明示されていません。",
-      "title_ja": "パロアルトネットワークス、Terra Security買収へ。AIセキュリティ脅威に対応",
-      "title_en": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
-      "summary_en": "Acquisition announced to help organizations patch flaws before AI attackers exploit them; no pricing, quota, access, or licensing change specified.",
-      "useful_for_ja": "ベンダー統合とAI脅威対策ツールを検討するセキュリティチーム",
-      "useful_for_en": "Security teams evaluating vendor consolidation and AI threat tooling",
-      "try_next_ja": "買収完了後のパロアルトネットワークス製品統合を監視",
-      "try_next_en": "Monitor Palo Alto Networks product integrations after deal closes",
-      "caveat_ja": "抜粋にスケジュール、対象製品、地域、価格の指定はありません",
-      "caveat_en": "Excerpt does not specify timeline, affected products, regions, or pricing",
-      "translation_status": "machine"
-    },
-    {
-      "id": "e3406e4f99da",
-      "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
-      "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
-      "summary": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses.",
-      "date": "2026-12-23T16:43:29+00:00",
-      "source": "TechCrunch AI",
-      "lang": "en",
-      "category": "Industry",
-      "priority": 1,
-      "score": 5,
-      "reason": "Threat-context report without user-facing product change",
-      "summary_ja": "AI搭載ハッキングによる攻撃対応通報の急増を報告。Cloudflare製品変更、価格、割当、アクセス変更はありません。",
-      "title_ja": "Cloudflare、12月のサイバー攻撃対応通報が3000%増。AIハッキング拡大",
-      "title_en": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
-      "summary_en": "Reports surge in attack-response calls driven by AI-powered hacking; no Cloudflare product change, pricing, quota, or access change for users.",
-      "useful_for_ja": "AI駆動の脅威水準を評価する開発者と運用者",
-      "useful_for_en": "Developers and operators assessing AI-driven threat levels",
-      "try_next_ja": "既存のセキュリティログとインシデント対応体制を見直す",
-      "try_next_en": "Review existing security logs and incident-response readiness",
-      "caveat_ja": "抜粋に対象サービス、地域、対策の指定はありません",
-      "caveat_en": "Excerpt does not specify affected services, regions, or mitigations",
-      "translation_status": "machine"
-    },
-    {
       "id": "1d44d2bbf8c2",
       "title": "The Download: Science’s existential AI crisis and the right to know",
       "url": "https://www.technologyreview.com/2026/12/23/1154783/the-download-ai-existential-crisis-science-open-records/",
@@ -671,6 +641,20 @@
       "caveat_ja": "プレビューのみ。提供時期・アクセス・価格は抜粋に記載なし。",
       "caveat_en": "Preview only; availability, access, and pricing are not specified in the excerpt.",
       "translation_status": "machine"
+    },
+    {
+      "id": "3dfa03991d16",
+      "title": "Bringing real-time security oversight to AI agents",
+      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+      "summary": "An early assessment of Google DeepMind’s built-in security oversight agent.",
+      "date": "2026-12-22T14:02:46+00:00",
+      "source": "Google DeepMind",
+      "lang": "en",
+      "category": "Research",
+      "priority": 1,
+      "score": 5,
+      "reason": "未評価",
+      "summary_ja": "An early assessment of Google DeepMind’s built-in security oversight agent."
     },
     {
       "id": "af24c0332846",
@@ -783,6 +767,34 @@
       "translation_status": "machine"
     },
     {
+      "id": "078ad3d70f50",
+      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+      "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+      "summary": "",
+      "date": "2026-12-16T20:03:38+00:00",
+      "source": "Google DeepMind",
+      "lang": "en",
+      "category": "Research",
+      "priority": 1,
+      "score": 5,
+      "reason": "未評価",
+      "summary_ja": ""
+    },
+    {
+      "id": "2b3a80b64ce1",
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+      "summary": "",
+      "date": "2026-12-16T16:00:35+00:00",
+      "source": "Google DeepMind",
+      "lang": "en",
+      "category": "Research",
+      "priority": 1,
+      "score": 5,
+      "reason": "未評価",
+      "summary_ja": ""
+    },
+    {
       "id": "0dc695fb327b",
       "title": "Hugging Face Memo Series",
       "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
@@ -805,6 +817,20 @@
       "caveat_ja": "抜粋が空のため内容不明。モデルリリースならライセンス・クォータ・地域制限を要確認。",
       "caveat_en": "Excerpt empty; content unknown. If model release, verify license, quotas, region limits.",
       "translation_status": "machine"
+    },
+    {
+      "id": "243cbc46da2c",
+      "title": "How Gemini 4 is helping scientists accelerate their research",
+      "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+      "summary": "",
+      "date": "2026-12-15T17:53:30+00:00",
+      "source": "Google DeepMind",
+      "lang": "en",
+      "category": "Research",
+      "priority": 1,
+      "score": 5,
+      "reason": "未評価",
+      "summary_ja": ""
     }
   ]
 }
