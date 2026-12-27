@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-27T01:11:15.975263+00:00",
-  "fetched_at": "2026-12-27T01:07:43.217840+00:00",
-  "total": 42,
+  "updated_at": "2026-12-27T11:05:41.890156+00:00",
+  "fetched_at": "2026-12-27T11:01:19.338489+00:00",
+  "total": 43,
   "curated": true,
   "items": [
     {
@@ -341,6 +341,20 @@
       "translation_status": "machine"
     },
     {
+      "id": "2cf24cda0354",
+      "title": "履歴書100通に1通「AIだけが読める文字」 20万件調査でわかった“就活ハック”の手口 米研究",
+      "url": "https://www.itmedia.co.jp/news/article/2612/27/2000004423/",
+      "summary": "米ノースカロライナ大学チャペルヒル校、米デューク大学、米UCバークレーなどに所属する研究者らがセキュリティ分野の国際会議「USENIX Security Symposium 2026」で発表した論文「Measuring Real-World Prompt Injection Attacks in LLM-based Resume Screening」は、AIをだます隠し文字入りの履歴書が現実の就職活動でどれほどまん延しているかを調査した研究報告だ。",
+      "date": "2026-12-27T03:00:00+00:00",
+      "source": "ITmedia News",
+      "lang": "ja",
+      "category": "Tech",
+      "priority": 2,
+      "score": 5,
+      "reason": "未評価",
+      "summary_ja": "米ノースカロライナ大学チャペルヒル校、米デューク大学、米UCバークレーなどに所属する研究者らがセキュリティ分野の国際会議「USENIX Security Symposium 2026」で発表した論文「Measuring Real-World Prompt Injection Attacks in LLM-based Resume Screening」は、AIをだます隠し文字入りの履歴書が現実の就職活動でどれほどまん延しているかを調査した研究報告だ。"
+    },
+    {
       "id": "967a1cf82f08",
       "title": "AIに丸投げ……で失敗 漫画「1週間後に生成AIで恥をかく新入社員」【残り1日】",
       "url": "https://www.itmedia.co.jp/news/article/2612/27/2000004314/",
@@ -515,8 +529,18 @@
       "category": "Tech",
       "priority": 2,
       "score": 5,
-      "reason": "未評価",
-      "summary_ja": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that \"we're benefitting from their "
+      "reason": "Article discusses internal concerns and lawsuit filing without describing actual user‑facing changes.",
+      "summary_ja": "訴訟の未確認文書に、Meta社員が自社AIが訓練元サイトの流入を減らすリスクを認めたと記載。",
+      "title_ja": "Meta社員がAI回答で出版社へのトラフィック流出を招く可能性を認識していた",
+      "title_en": "Meta employees knew AI answers could drive traffic away from publishers",
+      "summary_en": "An unredacted lawsuit filing shows Meta staff admitting their AI models may siphon traffic from the publisher sites they were trained on.",
+      "useful_for_ja": "出版社やコンテンツ制作者",
+      "useful_for_en": "publishers and content creators",
+      "try_next_ja": "訴訟文書の全文を確認し、具体的なAIモデルや契約条件の変化があるか確認",
+      "try_next_en": "Review the full filing to see if any concrete changes to AI access or licensing are disclosed",
+      "caveat_ja": "文書の抜粋が限られているため、実際の料金や利用制限の変更は不明",
+      "caveat_en": "The excerpt is incomplete, so concrete pricing or quota changes are not specified",
+      "translation_status": "machine"
     },
     {
       "id": "c8385a7f4cc1",
