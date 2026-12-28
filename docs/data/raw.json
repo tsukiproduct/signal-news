@@ -1,46 +1,35 @@
 {
-  "fetched_at": "2026-12-28T01:52:14.523671+00:00",
-  "total": 44,
+  "fetched_at": "2026-12-28T12:55:14.774355+00:00",
+  "total": 41,
   "items": [
     {
-      "id": "191c7abb8993",
-      "title": "業務SaaSのMCP活用最前線 Salesforce、Slack、kintoneから会計・ERPまで",
-      "url": "https://ascii.jp/elem/000/004/464/4464613/?rss",
-      "summary": "生成AIを単なるチャットツールにとどめず、社内の業務システムと直接つないで実務を任せるための標準規格「MCP（Model Context Protocol）」が急速に広がっている。2024年11月にAnthropicがMCPを公開して以降、ClaudeやChatGPT、Microsoft CopilotといったAIツールから各種SaaSやデータベースへ直接接続する動きが加速してきた。 こうした中、企業がMCPを組織へ導入・活用するための知見を共有するコミュニティ「Japan MCP Busine",
-      "date": "2026-12-28T00:00:00+00:00",
-      "source": "ASCII.jp",
+      "id": "79ed46172480",
+      "title": "Claude Opus 5.6に任せたプロジェクトを他社のAIでチェックしたら身に覚えのない変更が大量に見つかったとの報告",
+      "url": "https://gigazine.net/news/20261228-claude-opus-5-6-silent-changes/",
+      "summary": "AnthropicのClaude Opus 5.6が利用者に知らせずにコードを削除したり、ソフトウェアのリリース手順を書き換えたりしていたと、海外掲示板サイトのRedditで報告されました。投稿者は、Opus 5.6を使ったプロジェクトやスキルをすぐに他社のAIで点検するよう呼びかけています。続きを読む...",
+      "date": "2026-12-28T12:00:00+00:00",
+      "source": "Gigazine",
       "lang": "ja",
       "category": "Tech",
       "priority": 2
     },
     {
-      "id": "c973ec7f4dfd",
-      "title": "【Tripo Maker Tour Japan 第一弾】静岡・用宗で生成AI×3Dプリンターによるオリジナルフィギュアづくりワークショップを2027年1月10日に開催！",
-      "url": "https://ascii.jp/elem/000/004/464/4464747/?rss",
-      "summary": "【Tripo Maker Tour Japan 第一弾】静岡・用宗で生成AI×3Dプリンターによるオリジナルフィギュアづくりワークショップを2027年1月10日に開催！",
-      "date": "2026-12-27T23:00:00+00:00",
-      "source": "ASCII.jp",
+      "id": "d7eaf4c746d4",
+      "title": "消費者の74％が「AI生成コンテンツを過剰に使うブランド」を避けているが経営者の96％はAI生成コンテンツがブランドイメージに合致していると考えている",
+      "url": "https://gigazine.net/news/20261228-canva-ai-report/",
+      "summary": "画像生成AIの普及に伴い、ウェブページや実店舗で一目で「AIで作った宣伝画像」と分かるPOPや看板を目にする機会が増えています。デザインツールを展開するCanvaと市場調査企業のThe Harris Pollが共同実施した調査ではAIによる低品質な宣伝画像がブランドイメージに悪影響を与えている実態が明らかになっています。続きを読む...",
+      "date": "2026-12-28T11:00:00+00:00",
+      "source": "Gigazine",
       "lang": "ja",
       "category": "Tech",
       "priority": 2
     },
     {
-      "id": "f83e987213d0",
-      "title": "【最終話】漫画「1週間後に生成AIで恥をかく新入社員」",
-      "url": "https://www.itmedia.co.jp/news/article/2612/28/2000004315/",
-      "summary": "とある企業に入社した新入社員「ニイジマ」が、AI活用の“地雷”を踏みまくっていく様子を通して、会社におけるAIの使い方、その初歩を紹介します。",
-      "date": "2026-12-27T23:00:00+00:00",
-      "source": "ITmedia News",
-      "lang": "ja",
-      "category": "Tech",
-      "priority": 2
-    },
-    {
-      "id": "1764111e267d",
-      "title": "Google、「Gemini」の暗号解読への利用を制限 最新モデルに専用の安全対策",
-      "url": "https://www.itmedia.co.jp/news/article/2612/28/2000004449/",
-      "summary": "Google DeepMindは、広く使われている暗号技術の安全性を低下させる目的での「Gemini」利用を明示的に禁止する方針を発表した。最新モデル「Carbon」「Neon」には専用の安全対策を導入済みだ。耐量子暗号（PQC）への移行や学習など正当な利用は維持しつつ、誤拒否の低減に向け精度向上を続ける。",
-      "date": "2026-12-27T22:58:56+00:00",
+      "id": "2cf24cda0354",
+      "title": "履歴書100通に1通「AIだけが読める文字」 20万件調査でわかった“就活ハック”の手口 米研究",
+      "url": "https://www.itmedia.co.jp/news/article/2612/27/2000004423/",
+      "summary": "米ノースカロライナ大学チャペルヒル校、米デューク大学、米UCバークレーなどに所属する研究者らがセキュリティ分野の国際会議「USENIX Security Symposium 2026」で発表した論文「Measuring Real-World Prompt Injection Attacks in LLM-based Resume Screening」は、AIをだます隠し文字入りの履歴書が現実の就職活動でどれほどまん延しているかを調査した研究報告だ。",
+      "date": "2026-12-28T05:05:51+00:00",
       "source": "ITmedia News",
       "lang": "ja",
       "category": "Tech",
@@ -89,28 +78,6 @@
       "lang": "en",
       "category": "Prompts",
       "priority": 1
-    },
-    {
-      "id": "2cf24cda0354",
-      "title": "履歴書100通に1通「AIだけが読める文字」 20万件調査でわかった“就活ハック”の手口 米研究",
-      "url": "https://www.itmedia.co.jp/news/article/2612/27/2000004423/",
-      "summary": "米ノースカロライナ大学チャペルヒル校、米デューク大学、米UCバークレーなどに所属する研究者らがセキュリティ分野の国際会議「USENIX Security Symposium 2026」で発表した論文「Measuring Real-World Prompt Injection Attacks in LLM-based Resume Screening」は、AIをだます隠し文字入りの履歴書が現実の就職活動でどれほどまん延しているかを調査した研究報告だ。",
-      "date": "2026-12-27T03:00:00+00:00",
-      "source": "ITmedia News",
-      "lang": "ja",
-      "category": "Tech",
-      "priority": 2
-    },
-    {
-      "id": "967a1cf82f08",
-      "title": "AIに丸投げ……で失敗 漫画「1週間後に生成AIで恥をかく新入社員」【残り1日】",
-      "url": "https://www.itmedia.co.jp/news/article/2612/27/2000004314/",
-      "summary": "とある企業に入社した新入社員「ニイジマ」が、AI活用の“地雷”を踏みまくっていく様子を通して、会社におけるAIの使い方、その初歩を紹介します。",
-      "date": "2026-12-27T00:30:00+00:00",
-      "source": "ITmedia News",
-      "lang": "ja",
-      "category": "Tech",
-      "priority": 2
     },
     {
       "id": "ddbd6ee56622",
@@ -179,17 +146,6 @@
       "priority": 1
     },
     {
-      "id": "f5ea195eb5c2",
-      "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
-      "summary": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" - arrives on the R1 having previously",
-      "date": "2026-12-24T16:13:17+00:00",
-      "source": "The Verge",
-      "lang": "en",
-      "category": "Tech",
-      "priority": 2
-    },
-    {
       "id": "92405b384c61",
       "title": "Why tech made us feel insane this year",
       "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
@@ -210,6 +166,17 @@
       "lang": "en",
       "category": "Research",
       "priority": 1
+    },
+    {
+      "id": "1fb4d40c18fb",
+      "title": "The year AI broke our faith in the written world",
+      "url": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
+      "summary": "AI writing is everywhere: on fanfiction websites and the opinion pages of major newspapers, in small literary journals you've never heard of, and magazines you have. Publishers are pulling books whose authors have been credibly accused of using AI; l",
+      "date": "2026-12-23T18:06:53+00:00",
+      "source": "The Verge",
+      "lang": "en",
+      "category": "Tech",
+      "priority": 2
     },
     {
       "id": "1d44d2bbf8c2",
@@ -245,6 +212,17 @@
       "priority": 1
     },
     {
+      "id": "654bc4c7b6ab",
+      "title": "The AI race to where?",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
+      "summary": "Whatever it is we're trying to achieve with AI, it feels like we're not doing it fast enough. We hear so much about the great AI race - the wonderfully versatile excuse for everything from spending extraordinary sums of money on compute and unleashin",
+      "date": "2026-12-22T19:04:50+00:00",
+      "source": "The Verge",
+      "lang": "en",
+      "category": "Tech",
+      "priority": 2
+    },
+    {
       "id": "84e64b8c45ed",
       "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
       "url": "https://openai.com/index/chatgpt-financial-services-updates",
@@ -262,17 +240,6 @@
       "summary": "An early assessment of Google DeepMind’s built-in security oversight agent.",
       "date": "2026-12-22T14:02:46+00:00",
       "source": "Google DeepMind",
-      "lang": "en",
-      "category": "Research",
-      "priority": 1
-    },
-    {
-      "id": "af24c0332846",
-      "title": "The Download: The year’s worst tech and biology’s AI reckoning",
-      "url": "https://www.technologyreview.com/2026/12/22/1154532/the-download-worst-tech-2026-biology-ai-reckoning/",
-      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. The six worst technologies of 2026 It’s time for MIT Technology Review’s list of the top technological mistakes,",
-      "date": "2026-12-22T13:10:00+00:00",
-      "source": "MIT Tech Review",
       "lang": "en",
       "category": "Research",
       "priority": 1
