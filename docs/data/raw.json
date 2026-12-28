@@ -1,7 +1,73 @@
 {
-  "fetched_at": "2026-12-27T17:08:29.125277+00:00",
-  "total": 43,
+  "fetched_at": "2026-12-28T01:52:14.523671+00:00",
+  "total": 44,
   "items": [
+    {
+      "id": "191c7abb8993",
+      "title": "業務SaaSのMCP活用最前線 Salesforce、Slack、kintoneから会計・ERPまで",
+      "url": "https://ascii.jp/elem/000/004/464/4464613/?rss",
+      "summary": "生成AIを単なるチャットツールにとどめず、社内の業務システムと直接つないで実務を任せるための標準規格「MCP（Model Context Protocol）」が急速に広がっている。2024年11月にAnthropicがMCPを公開して以降、ClaudeやChatGPT、Microsoft CopilotといったAIツールから各種SaaSやデータベースへ直接接続する動きが加速してきた。 こうした中、企業がMCPを組織へ導入・活用するための知見を共有するコミュニティ「Japan MCP Busine",
+      "date": "2026-12-28T00:00:00+00:00",
+      "source": "ASCII.jp",
+      "lang": "ja",
+      "category": "Tech",
+      "priority": 2
+    },
+    {
+      "id": "c973ec7f4dfd",
+      "title": "【Tripo Maker Tour Japan 第一弾】静岡・用宗で生成AI×3Dプリンターによるオリジナルフィギュアづくりワークショップを2027年1月10日に開催！",
+      "url": "https://ascii.jp/elem/000/004/464/4464747/?rss",
+      "summary": "【Tripo Maker Tour Japan 第一弾】静岡・用宗で生成AI×3Dプリンターによるオリジナルフィギュアづくりワークショップを2027年1月10日に開催！",
+      "date": "2026-12-27T23:00:00+00:00",
+      "source": "ASCII.jp",
+      "lang": "ja",
+      "category": "Tech",
+      "priority": 2
+    },
+    {
+      "id": "f83e987213d0",
+      "title": "【最終話】漫画「1週間後に生成AIで恥をかく新入社員」",
+      "url": "https://www.itmedia.co.jp/news/article/2612/28/2000004315/",
+      "summary": "とある企業に入社した新入社員「ニイジマ」が、AI活用の“地雷”を踏みまくっていく様子を通して、会社におけるAIの使い方、その初歩を紹介します。",
+      "date": "2026-12-27T23:00:00+00:00",
+      "source": "ITmedia News",
+      "lang": "ja",
+      "category": "Tech",
+      "priority": 2
+    },
+    {
+      "id": "1764111e267d",
+      "title": "Google、「Gemini」の暗号解読への利用を制限 最新モデルに専用の安全対策",
+      "url": "https://www.itmedia.co.jp/news/article/2612/28/2000004449/",
+      "summary": "Google DeepMindは、広く使われている暗号技術の安全性を低下させる目的での「Gemini」利用を明示的に禁止する方針を発表した。最新モデル「Carbon」「Neon」には専用の安全対策を導入済みだ。耐量子暗号（PQC）への移行や学習など正当な利用は維持しつつ、誤拒否の低減に向け精度向上を続ける。",
+      "date": "2026-12-27T22:58:56+00:00",
+      "source": "ITmedia News",
+      "lang": "ja",
+      "category": "Tech",
+      "priority": 2
+    },
+    {
+      "id": "9cf3196e7a8f",
+      "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+      "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+      "summary": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
+      "date": "2026-12-27T19:32:22+00:00",
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "category": "Industry",
+      "priority": 1
+    },
+    {
+      "id": "f25f5346bd83",
+      "title": "Asia-Pacific ends 2026 on high cyber alert",
+      "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+      "summary": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.",
+      "date": "2026-12-27T17:00:00+00:00",
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "category": "Industry",
+      "priority": 1
+    },
     {
       "id": "437a20e94453",
       "title": "Dedicated cryptanalysis safeguards for Gemini",
@@ -67,17 +133,6 @@
       "lang": "en",
       "category": "Industry",
       "priority": 1
-    },
-    {
-      "id": "d9880e2b4337",
-      "title": "AIに調べごとを頼み……失敗 漫画「1週間後に生成AIで恥をかく新入社員」【残り2日】",
-      "url": "https://www.itmedia.co.jp/news/article/2612/26/2000004313/",
-      "summary": "とある企業に入社した新入社員「ニイジマ」が、AI活用の“地雷”を踏みまくっていく様子を通して、会社におけるAIの使い方、その初歩を紹介します。",
-      "date": "2026-12-26T00:30:00+00:00",
-      "source": "ITmedia News",
-      "lang": "ja",
-      "category": "Tech",
-      "priority": 2
     },
     {
       "id": "14e346f60a47",
@@ -146,17 +201,6 @@
       "priority": 1
     },
     {
-      "id": "92a407871bad",
-      "title": "Popular to-do app Things now works with ChatGPT and Claude",
-      "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
-      "summary": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
-      "date": "2026-12-24T15:00:00+00:00",
-      "source": "TechCrunch AI",
-      "lang": "en",
-      "category": "Industry",
-      "priority": 1
-    },
-    {
       "id": "c8385a7f4cc1",
       "title": "AI is giving people an extreme case of future shock",
       "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
@@ -165,28 +209,6 @@
       "source": "MIT Tech Review",
       "lang": "en",
       "category": "Research",
-      "priority": 1
-    },
-    {
-      "id": "624ad9a827db",
-      "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
-      "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
-      "summary": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
-      "date": "2026-12-23T22:19:38+00:00",
-      "source": "TechCrunch AI",
-      "lang": "en",
-      "category": "Industry",
-      "priority": 1
-    },
-    {
-      "id": "e50e1488e889",
-      "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
-      "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
-      "summary": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.",
-      "date": "2026-12-23T18:51:10+00:00",
-      "source": "TechCrunch AI",
-      "lang": "en",
-      "category": "Industry",
       "priority": 1
     },
     {
@@ -462,17 +484,6 @@
       "source": "AINOW",
       "lang": "ja",
       "category": "AI",
-      "priority": 1
-    },
-    {
-      "id": "010bb2c76482",
-      "title": "Workers AI - DeepSeek V4.1 Flash 1214 now available on Workers AI",
-      "url": "https://developers.cloudflare.com/changelog/post/2026-12-14-deepseek-v4.1-flash-1214-workers-ai/",
-      "summary": "@cf/deepseek-ai/deepseek-v4.1-flash-1214 is now available on Workers AI. DeepSeek V4.1 Flash is a multimodal Mixture-of-Experts model with 552B backbone parameters. It activates 8B parameters per token during prefill and 16B during decode, which keep",
-      "date": "2026-12-14T00:00:00+00:00",
-      "source": "Cloudflare Workers AI",
-      "lang": "en",
-      "category": "Tech",
       "priority": 1
     }
   ]
