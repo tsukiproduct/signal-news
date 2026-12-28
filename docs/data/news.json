@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-28T13:03:02.700141+00:00",
-  "fetched_at": "2026-12-28T12:55:14.774355+00:00",
+  "updated_at": "2026-12-28T21:18:28.535688+00:00",
+  "fetched_at": "2026-12-28T21:13:11.696821+00:00",
   "total": 39,
   "curated": true,
   "items": [
@@ -173,30 +173,6 @@
       "translation_status": "machine"
     },
     {
-      "id": "437a20e94453",
-      "title": "Dedicated cryptanalysis safeguards for Gemini",
-      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
-      "summary": "",
-      "date": "2026-12-27T14:50:31+00:00",
-      "source": "Google DeepMind",
-      "lang": "en",
-      "category": "Research",
-      "priority": 1,
-      "score": 7,
-      "reason": "Research on model safeguards; limited detail.",
-      "summary_ja": "Google DeepMindは、Gemini向けに暗号解読に関する専用のセーフガードを設けたとしている。仕組み、対象モデルやプラン、適用時期は抜粋では不明。",
-      "title_ja": "Gemini向けの専用暗号解読セーフガード",
-      "title_en": "Dedicated cryptanalysis safeguards for Gemini",
-      "summary_en": "Google DeepMind describes dedicated cryptanalysis safeguards for Gemini. The excerpt provides no details on how the safeguards work, which models or plans they cover, or when they take effect.",
-      "useful_for_ja": "Geminiの安全対策を評価するセキュリティ研究者",
-      "useful_for_en": "Security researchers assessing Gemini safeguards",
-      "try_next_ja": "対象モデルで暗号解読を依頼する小さなプロンプトを試し、拒否・注意喚起の挙動を記録する。",
-      "try_next_en": "Test a small set of cryptanalysis prompts against the target model and record refusals or warnings.",
-      "caveat_ja": "対象モデル、提供プラン、適用時期は抜粋に記載なし。公式資料を確認。",
-      "caveat_en": "Model coverage, plan availability and timing are not specified; check official documentation.",
-      "translation_status": "machine"
-    },
-    {
       "id": "a31adae3e0f5",
       "title": "Study finds AI chatbots abandon safe medical advice when users push back",
       "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
@@ -341,30 +317,6 @@
       "translation_status": "machine"
     },
     {
-      "id": "71047083e68f",
-      "title": "シフト作成AIおすすめ10選！ChatGPTで無料で作る手順も解説",
-      "url": "https://ainow.ai/2026/12/15/278702/?utm_source=rss&utm_medium=rss&utm_campaign=%25e3%2582%25b7%25e3%2583%2595%25e3%2583%2588%25e4%25bd%259c%25e6%2588%2590ai%25e3%2581%258a%25e3%2581%2599%25e3%2581%2599%25e3%2582%258110%25e9%2581%25b8%25ef%25bc%2581chatgpt%25e3%2581%25a7%25e7%2584%25a1%25e6%2596%2599%25e3%2581%25a7%25e4%25bd%259c%25e3%2582%258b%25e6%2589%258b%25e9%25a0%2586%25e3%2582%2582%25e8%25a7%25a3",
-      "summary": "シフト作成AIとは、スタッフの希望休や必要人数などの条件をもとに、シフト表のたたき台を自動で作るAIです。ChatGPTのような生成AIと、AIを搭載したシフト管理ツールの2種類があります。 希望休の回収から人員の過不足... The post シフト作成AIおすすめ10選！ChatGPTで無料で作る手順も解説 first appeared on AI専門ニュースメディア AINOW.",
-      "date": "2026-12-14T19:09:33+00:00",
-      "source": "AINOW",
-      "lang": "ja",
-      "category": "AI",
-      "priority": 1,
-      "score": 7,
-      "reason": "Tutorial/listicle with practical guidance but no new product changes.",
-      "summary_ja": "シフト作成AIツール10選とChatGPTでの無料作成手順を紹介。新機能リリースや価格変更はない。",
-      "title_ja": "シフト作成AIおすすめ10選！ChatGPTで無料で作る手順も解説",
-      "title_en": "Top 10 Shift Creation AI Picks! How to Create Free with ChatGPT Explained",
-      "summary_en": "Article recommends 10 shift scheduling AI tools and explains free creation with ChatGPT. No new releases or pricing changes.",
-      "useful_for_ja": "シフト管理担当者、中小事業者",
-      "useful_for_en": "Shift managers, small business owners",
-      "try_next_ja": "記事のChatGPTプロンプトを試し、自社条件でシフト案を生成してみる",
-      "try_next_en": "Try the article's ChatGPT prompt to generate a draft schedule for your constraints",
-      "caveat_ja": "抜粋に各ツールのライセンスや制限の記載なし。個別に利用規約を確認",
-      "caveat_en": "Excerpt lacks each tool's licensing or limitations; verify terms individually",
-      "translation_status": "machine"
-    },
-    {
       "id": "f25f5346bd83",
       "title": "Asia-Pacific ends 2026 on high cyber alert",
       "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
@@ -413,6 +365,62 @@
       "translation_status": "machine"
     },
     {
+      "id": "3352176bbec7",
+      "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+      "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+      "summary": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
+      "date": "2026-12-28T20:33:01+00:00",
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "category": "Industry",
+      "priority": 1,
+      "score": 5,
+      "reason": "未評価",
+      "summary_ja": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027."
+    },
+    {
+      "id": "7d928031c30a",
+      "title": "I’m ready to hand my inbox over to AI",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
+      "summary": "I never want to look directly into my email inbox ever again. I delete the emails, then they come right back the next day. I unsubscribe from a list, and then somehow I'm signed right back up. Managing an inbox is a chore that's rarely worth the effo",
+      "date": "2026-12-28T16:33:04+00:00",
+      "source": "The Verge",
+      "lang": "en",
+      "category": "Tech",
+      "priority": 2,
+      "score": 5,
+      "reason": "未評価",
+      "summary_ja": "I never want to look directly into my email inbox ever again. I delete the emails, then they come right back the next day. I unsubscribe from a list, and then somehow I'm signed right back up. Managing an inbox is a chore that's rarely worth the effo"
+    },
+    {
+      "id": "bb69dc8111a6",
+      "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+      "summary": "President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC. In a Truth Social post on Sunday, Trump writes that the new legislation is \"m",
+      "date": "2026-12-28T15:13:10+00:00",
+      "source": "The Verge",
+      "lang": "en",
+      "category": "Tech",
+      "priority": 2,
+      "score": 5,
+      "reason": "未評価",
+      "summary_ja": "President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC. In a Truth Social post on Sunday, Trump writes that the new legislation is \"m"
+    },
+    {
+      "id": "7b4efa7fa5db",
+      "title": "2026 was the year that AI changed security forever",
+      "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+      "summary": "The good, the bad, and the hype of AI's role in today's security regimens.",
+      "date": "2026-12-28T13:00:38+00:00",
+      "source": "Ars Technica",
+      "lang": "en",
+      "category": "Tech",
+      "priority": 2,
+      "score": 5,
+      "reason": "未評価",
+      "summary_ja": "The good, the bad, and the hype of AI's role in today's security regimens."
+    },
+    {
       "id": "79ed46172480",
       "title": "Claude Opus 5.6に任せたプロジェクトを他社のAIでチェックしたら身に覚えのない変更が大量に見つかったとの報告",
       "url": "https://gigazine.net/news/20261228-claude-opus-5-6-silent-changes/",
@@ -439,6 +447,20 @@
       "score": 5,
       "reason": "未評価",
       "summary_ja": "画像生成AIの普及に伴い、ウェブページや実店舗で一目で「AIで作った宣伝画像」と分かるPOPや看板を目にする機会が増えています。デザインツールを展開するCanvaと市場調査企業のThe Harris Pollが共同実施した調査ではAIによる低品質な宣伝画像がブランドイメージに悪影響を与えている実態が明らかになっています。続きを読む..."
+    },
+    {
+      "id": "25bb7aaa7797",
+      "title": "Can a word-guessing game keep AI under control?",
+      "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+      "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+      "date": "2026-12-28T08:55:00+00:00",
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "category": "Industry",
+      "priority": 1,
+      "score": 5,
+      "reason": "未評価",
+      "summary_ja": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds."
     },
     {
       "id": "2cf24cda0354",
@@ -482,25 +504,15 @@
       "id": "ddbd6ee56622",
       "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
       "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
-      "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
+      "summary": "Even before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
       "date": "2026-12-26T21:30:32+00:00",
       "source": "TechCrunch AI",
       "lang": "en",
       "category": "Industry",
       "priority": 1,
       "score": 5,
-      "reason": "Security context; no direct user-facing change.",
-      "summary_ja": "北朝鮮のハッカーが暗号資産攻撃でAIとソーシャルエンジニアリングを利用したと報じられた。Binanceが数日間出金を停止した63億ドル規模のハッキングの前に、少なくとも5人の取引所従業員の端末が侵害されていたという。",
-      "title_ja": "北朝鮮の暗号資産ハッキング、AIとソーシャルエンジニアリングが後押しと報道",
-      "title_en": "North Korean crypto hacks are reportedly powered by AI and social engineering",
-      "summary_en": "North Korean hackers reportedly used AI and social engineering in crypto attacks. Before a $6.3 billion hack led Binance to pause withdrawals for several days, hackers had reportedly compromised computers of at least five exchange workers.",
-      "useful_for_ja": "暗号資産取引所のセキュリティ担当者",
-      "useful_for_en": "Crypto exchange security teams",
-      "try_next_ja": "従業員アカウントを標的にしたソーシャルエンジニアリング訓練と端末侵害検知を、少人数で試す。",
-      "try_next_en": "Run a small social-engineering drill and endpoint compromise check for employee accounts.",
-      "caveat_ja": "攻撃の帰属、被害額、AIの利用方法の詳細は抜粋になく、報道内容の確認が必要。",
-      "caveat_en": "Attribution, loss figures and AI use details are not in the excerpt; verify the report.",
-      "translation_status": "machine"
+      "reason": "未評価",
+      "summary_ja": "Even before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange."
     },
     {
       "id": "14e346f60a47",
@@ -545,34 +557,6 @@
       "summary_ja": "How I build and release Datasette plugins (Datasette Advent Day 25) My full process for building and shipping a new Datasette plugin, using the datasette-plugin cookiecutter template, GitHub Actions, and a little bit of help from Claude Code. The plu"
     },
     {
-      "id": "f723da147028",
-      "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
-      "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
-      "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
-      "date": "2026-12-24T22:32:42+00:00",
-      "source": "TechCrunch AI",
-      "lang": "en",
-      "category": "Industry",
-      "priority": 1,
-      "score": 5,
-      "reason": "未評価",
-      "summary_ja": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital."
-    },
-    {
-      "id": "92405b384c61",
-      "title": "Why tech made us feel insane this year",
-      "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
-      "summary": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
-      "date": "2026-12-24T16:01:28+00:00",
-      "source": "TechCrunch AI",
-      "lang": "en",
-      "category": "Industry",
-      "priority": 1,
-      "score": 5,
-      "reason": "未評価",
-      "summary_ja": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline."
-    },
-    {
       "id": "c8385a7f4cc1",
       "title": "AI is giving people an extreme case of future shock",
       "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
@@ -595,6 +579,20 @@
       "caveat_ja": "抜粋に利用可能性、プラン、地域、制限の指定はありません",
       "caveat_en": "Excerpt does not specify availability, plan, region, or limitation",
       "translation_status": "machine"
+    },
+    {
+      "id": "1fb4d40c18fb",
+      "title": "The year AI broke our faith in the written world",
+      "url": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
+      "summary": "AI writing is everywhere: on fanfiction websites and the opinion pages of major newspapers, in small literary journals you've never heard of, and magazines you have. Publishers are pulling books whose authors have been credibly accused of using AI; l",
+      "date": "2026-12-23T18:06:53+00:00",
+      "source": "The Verge",
+      "lang": "en",
+      "category": "Tech",
+      "priority": 2,
+      "score": 5,
+      "reason": "未評価",
+      "summary_ja": "AI writing is everywhere: on fanfiction websites and the opinion pages of major newspapers, in small literary journals you've never heard of, and magazines you have. Publishers are pulling books whose authors have been credibly accused of using AI; l"
     },
     {
       "id": "1d44d2bbf8c2",
@@ -645,18 +643,18 @@
       "translation_status": "machine"
     },
     {
-      "id": "3dfa03991d16",
-      "title": "Bringing real-time security oversight to AI agents",
-      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
-      "summary": "An early assessment of Google DeepMind’s built-in security oversight agent.",
-      "date": "2026-12-22T14:02:46+00:00",
-      "source": "Google DeepMind",
+      "id": "654bc4c7b6ab",
+      "title": "The AI race to where?",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
+      "summary": "Whatever it is we're trying to achieve with AI, it feels like we're not doing it fast enough. We hear so much about the great AI race - the wonderfully versatile excuse for everything from spending extraordinary sums of money on compute and unleashin",
+      "date": "2026-12-22T19:04:50+00:00",
+      "source": "The Verge",
       "lang": "en",
-      "category": "Research",
-      "priority": 1,
+      "category": "Tech",
+      "priority": 2,
       "score": 5,
       "reason": "未評価",
-      "summary_ja": "An early assessment of Google DeepMind’s built-in security oversight agent."
+      "summary_ja": "Whatever it is we're trying to achieve with AI, it feels like we're not doing it fast enough. We hear so much about the great AI race - the wonderfully versatile excuse for everything from spending extraordinary sums of money on compute and unleashin"
     },
     {
       "id": "b1d8e2fc810a",
@@ -755,32 +753,18 @@
       "translation_status": "machine"
     },
     {
-      "id": "078ad3d70f50",
+      "id": "906718444306",
       "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-      "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
-      "summary": "",
-      "date": "2026-12-16T20:03:38+00:00",
-      "source": "Google DeepMind",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+      "summary": "Today, we’re announcing Gemini Live 1 and Gemini Live Duplex 1, pushing the frontier of natural, real-time audio and video conversation.",
+      "date": "2026-12-16T20:00:00+00:00",
+      "source": "Google Developers",
       "lang": "en",
-      "category": "Research",
+      "category": "Tech",
       "priority": 1,
       "score": 5,
       "reason": "未評価",
-      "summary_ja": ""
-    },
-    {
-      "id": "2b3a80b64ce1",
-      "title": "Advancing frontier cyber defense with Gemini Titanium",
-      "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
-      "summary": "",
-      "date": "2026-12-16T16:00:35+00:00",
-      "source": "Google DeepMind",
-      "lang": "en",
-      "category": "Research",
-      "priority": 1,
-      "score": 5,
-      "reason": "未評価",
-      "summary_ja": ""
+      "summary_ja": "Today, we’re announcing Gemini Live 1 and Gemini Live Duplex 1, pushing the frontier of natural, real-time audio and video conversation."
     },
     {
       "id": "0dc695fb327b",
@@ -805,20 +789,6 @@
       "caveat_ja": "抜粋が空のため内容不明。モデルリリースならライセンス・クォータ・地域制限を要確認。",
       "caveat_en": "Excerpt empty; content unknown. If model release, verify license, quotas, region limits.",
       "translation_status": "machine"
-    },
-    {
-      "id": "243cbc46da2c",
-      "title": "How Gemini 4 is helping scientists accelerate their research",
-      "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
-      "summary": "",
-      "date": "2026-12-15T17:53:30+00:00",
-      "source": "Google DeepMind",
-      "lang": "en",
-      "category": "Research",
-      "priority": 1,
-      "score": 5,
-      "reason": "未評価",
-      "summary_ja": ""
     }
   ]
 }
