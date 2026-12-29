@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-28T21:18:28.535688+00:00",
-  "fetched_at": "2026-12-28T21:13:11.696821+00:00",
-  "total": 39,
+  "updated_at": "2026-12-29T04:10:55.492515+00:00",
+  "fetched_at": "2026-12-29T04:05:33.129583+00:00",
+  "total": 40,
   "curated": true,
   "items": [
     {
@@ -74,30 +74,6 @@
       "try_next_en": "Migrate existing Decisions API calls to v2 and benchmark long-context/multimodal gains",
       "caveat_ja": "料金、クォータ、日本リージョンでの提供状況は記載なし。Google Cloudドキュメントで確認必要",
       "caveat_en": "Pricing, quotas, Japan region availability not specified; verify in Google Cloud docs",
-      "translation_status": "machine"
-    },
-    {
-      "id": "21f209a8565d",
-      "title": "AI Gateway - Use the REST API with AI Gateway custom domains",
-      "url": "https://developers.cloudflare.com/changelog/post/2026-12-15-custom-domains-rest-api/",
-      "summary": "You can now call the REST API endpoints through an AI Gateway custom domain, such as ai.example.com. Previously, custom domains only served the routes available on gateway.ai.cloudflare.com: provider-native routes (such as /openai/v1/chat/completions",
-      "date": "2026-12-15T00:00:00+00:00",
-      "source": "Cloudflare AI Gateway",
-      "lang": "en",
-      "category": "Tech",
-      "priority": 1,
-      "score": 9,
-      "reason": "Concrete user-facing capability expansion: custom domain REST API access for AI Gateway users.",
-      "summary_ja": "Cloudflare AI Gatewayがカスタムドメイン経由でのREST API呼び出しをサポート。従来はgateway.ai.cloudflare.comのみだったが、独自ドメイン(ai.example.com等)でプロバイダネイティブなエンドポイントが利用可能に。",
-      "title_ja": "AI Gateway - カスタムドメインでREST APIを利用可能に",
-      "title_en": "AI Gateway - Use the REST API with AI Gateway custom domains",
-      "summary_en": "Cloudflare AI Gateway now supports REST API calls via custom domains (e.g., ai.example.com). Previously only gateway.ai.cloudflare.com routes were available; now provider-native endpoints work on custom domains.",
-      "useful_for_ja": "Cloudflare AI Gatewayを利用する開発者、独自ドメイン統合が必要なチーム",
-      "useful_for_en": "Developers using Cloudflare AI Gateway, teams needing custom domain integration",
-      "try_next_ja": "ダッシュボードでカスタムドメインを設定し、RESTエンドポイントをテストする",
-      "try_next_en": "Configure a custom domain in the dashboard and test the REST endpoint",
-      "caveat_ja": "抜粋にプラン要件やリージョン制限の記載なし。Cloudflare公式ドキュメントで確認",
-      "caveat_en": "Excerpt does not specify plan requirements or regional availability; check Cloudflare docs",
       "translation_status": "machine"
     },
     {
@@ -365,6 +341,62 @@
       "translation_status": "machine"
     },
     {
+      "id": "8a53057a0f89",
+      "title": "AIに200万円渡してネットショップを1年運営させてみた──Alibabaの研究者らがシミュレーション 資産14倍の例も",
+      "url": "https://www.itmedia.co.jp/news/article/2612/29/2000004459/",
+      "summary": "中国AlibabaのQwenチームや香港科技大学（HKUST）などに所属する研究者らが発表した論文「E-Commerce Bench: Evaluating LLM Agents on Long-Horizon Autonomous Business Operation」は、AIモデルに1年間のネットショップ経営を任せ、その長期的なビジネス運用能力を検証した研究報告だ。",
+      "date": "2026-12-29T03:00:00+00:00",
+      "source": "ITmedia News",
+      "lang": "ja",
+      "category": "Tech",
+      "priority": 2,
+      "score": 5,
+      "reason": "未評価",
+      "summary_ja": "中国AlibabaのQwenチームや香港科技大学（HKUST）などに所属する研究者らが発表した論文「E-Commerce Bench: Evaluating LLM Agents on Long-Horizon Autonomous Business Operation」は、AIモデルに1年間のネットショップ経営を任せ、その長期的なビジネス運用能力を検証した研究報告だ。"
+    },
+    {
+      "id": "e6e3c21f74d4",
+      "title": "「Claude」アプリに未公表の端末情報収集モジュール Anthropicが削除・経緯説明",
+      "url": "https://www.itmedia.co.jp/news/article/2612/29/2000004472/",
+      "summary": "Anthropicは、「Claude」デスクトップアプリで事前説明なしに端末情報を収集する不正利用防止テストを終了し、関連コードを削除したバージョン20.3155.2を配信した。外部開発者の指摘を受けた措置で、対象は個人向けプラン利用者の10％未満だった。同社はコードが必要範囲を超えていたと認め、収集データの削除を進めている。",
+      "date": "2026-12-29T02:54:02+00:00",
+      "source": "ITmedia News",
+      "lang": "ja",
+      "category": "Tech",
+      "priority": 2,
+      "score": 5,
+      "reason": "未評価",
+      "summary_ja": "Anthropicは、「Claude」デスクトップアプリで事前説明なしに端末情報を収集する不正利用防止テストを終了し、関連コードを削除したバージョン20.3155.2を配信した。外部開発者の指摘を受けた措置で、対象は個人向けプラン利用者の10％未満だった。同社はコードが必要範囲を超えていたと認め、収集データの削除を進めている。"
+    },
+    {
+      "id": "299ab4d00e35",
+      "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+      "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+      "summary": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
+      "date": "2026-12-28T22:30:28+00:00",
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "category": "Industry",
+      "priority": 1,
+      "score": 5,
+      "reason": "未評価",
+      "summary_ja": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats."
+    },
+    {
+      "id": "25bb7aaa7797",
+      "title": "Can a word-guessing game keep AI under control?",
+      "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+      "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+      "date": "2026-12-28T21:27:00+00:00",
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "category": "Industry",
+      "priority": 1,
+      "score": 5,
+      "reason": "未評価",
+      "summary_ja": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds."
+    },
+    {
       "id": "3352176bbec7",
       "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
       "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
@@ -449,20 +481,6 @@
       "summary_ja": "画像生成AIの普及に伴い、ウェブページや実店舗で一目で「AIで作った宣伝画像」と分かるPOPや看板を目にする機会が増えています。デザインツールを展開するCanvaと市場調査企業のThe Harris Pollが共同実施した調査ではAIによる低品質な宣伝画像がブランドイメージに悪影響を与えている実態が明らかになっています。続きを読む..."
     },
     {
-      "id": "25bb7aaa7797",
-      "title": "Can a word-guessing game keep AI under control?",
-      "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
-      "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
-      "date": "2026-12-28T08:55:00+00:00",
-      "source": "TechCrunch AI",
-      "lang": "en",
-      "category": "Industry",
-      "priority": 1,
-      "score": 5,
-      "reason": "未評価",
-      "summary_ja": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds."
-    },
-    {
       "id": "2cf24cda0354",
       "title": "履歴書100通に1通「AIだけが読める文字」 20万件調査でわかった“就活ハック”の手口 米研究",
       "url": "https://www.itmedia.co.jp/news/article/2612/27/2000004423/",
@@ -513,20 +531,6 @@
       "score": 5,
       "reason": "未評価",
       "summary_ja": "Even before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange."
-    },
-    {
-      "id": "14e346f60a47",
-      "title": "2026 was the year AI pace-quitting became a thing",
-      "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
-      "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
-      "date": "2026-12-25T23:25:29+00:00",
-      "source": "TechCrunch AI",
-      "lang": "en",
-      "category": "Industry",
-      "priority": 1,
-      "score": 5,
-      "reason": "未評価",
-      "summary_ja": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond."
     },
     {
       "id": "ee56aca7b227",
