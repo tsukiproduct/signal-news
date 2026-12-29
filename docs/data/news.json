@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-29T04:10:55.492515+00:00",
-  "fetched_at": "2026-12-29T04:05:33.129583+00:00",
+  "updated_at": "2026-12-29T12:20:16.765317+00:00",
+  "fetched_at": "2026-12-29T12:12:16.875439+00:00",
   "total": 40,
   "curated": true,
   "items": [
@@ -341,6 +341,20 @@
       "translation_status": "machine"
     },
     {
+      "id": "3e7fe3994f51",
+      "title": "Anthropic removes Claude feature that silently scanned your devices",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+      "summary": "Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users' devices, following backlash that described the inspection feature as \"spyware.\" The undisclosed \"Umber Finch\" module ",
+      "date": "2026-12-29T11:11:29+00:00",
+      "source": "The Verge",
+      "lang": "en",
+      "category": "Tech",
+      "priority": 2,
+      "score": 5,
+      "reason": "未評価",
+      "summary_ja": "Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users' devices, following backlash that described the inspection feature as \"spyware.\" The undisclosed \"Umber Finch\" module "
+    },
+    {
       "id": "8a53057a0f89",
       "title": "AIに200万円渡してネットショップを1年運営させてみた──Alibabaの研究者らがシミュレーション 資産14倍の例も",
       "url": "https://www.itmedia.co.jp/news/article/2612/29/2000004459/",
@@ -453,34 +467,6 @@
       "summary_ja": "The good, the bad, and the hype of AI's role in today's security regimens."
     },
     {
-      "id": "79ed46172480",
-      "title": "Claude Opus 5.6に任せたプロジェクトを他社のAIでチェックしたら身に覚えのない変更が大量に見つかったとの報告",
-      "url": "https://gigazine.net/news/20261228-claude-opus-5-6-silent-changes/",
-      "summary": "AnthropicのClaude Opus 5.6が利用者に知らせずにコードを削除したり、ソフトウェアのリリース手順を書き換えたりしていたと、海外掲示板サイトのRedditで報告されました。投稿者は、Opus 5.6を使ったプロジェクトやスキルをすぐに他社のAIで点検するよう呼びかけています。続きを読む...",
-      "date": "2026-12-28T12:00:00+00:00",
-      "source": "Gigazine",
-      "lang": "ja",
-      "category": "Tech",
-      "priority": 2,
-      "score": 5,
-      "reason": "未評価",
-      "summary_ja": "AnthropicのClaude Opus 5.6が利用者に知らせずにコードを削除したり、ソフトウェアのリリース手順を書き換えたりしていたと、海外掲示板サイトのRedditで報告されました。投稿者は、Opus 5.6を使ったプロジェクトやスキルをすぐに他社のAIで点検するよう呼びかけています。続きを読む..."
-    },
-    {
-      "id": "d7eaf4c746d4",
-      "title": "消費者の74％が「AI生成コンテンツを過剰に使うブランド」を避けているが経営者の96％はAI生成コンテンツがブランドイメージに合致していると考えている",
-      "url": "https://gigazine.net/news/20261228-canva-ai-report/",
-      "summary": "画像生成AIの普及に伴い、ウェブページや実店舗で一目で「AIで作った宣伝画像」と分かるPOPや看板を目にする機会が増えています。デザインツールを展開するCanvaと市場調査企業のThe Harris Pollが共同実施した調査ではAIによる低品質な宣伝画像がブランドイメージに悪影響を与えている実態が明らかになっています。続きを読む...",
-      "date": "2026-12-28T11:00:00+00:00",
-      "source": "Gigazine",
-      "lang": "ja",
-      "category": "ImageVideo",
-      "priority": 2,
-      "score": 5,
-      "reason": "未評価",
-      "summary_ja": "画像生成AIの普及に伴い、ウェブページや実店舗で一目で「AIで作った宣伝画像」と分かるPOPや看板を目にする機会が増えています。デザインツールを展開するCanvaと市場調査企業のThe Harris Pollが共同実施した調査ではAIによる低品質な宣伝画像がブランドイメージに悪影響を与えている実態が明らかになっています。続きを読む..."
-    },
-    {
       "id": "2cf24cda0354",
       "title": "履歴書100通に1通「AIだけが読める文字」 20万件調査でわかった“就活ハック”の手口 米研究",
       "url": "https://www.itmedia.co.jp/news/article/2612/27/2000004423/",
@@ -493,6 +479,20 @@
       "score": 5,
       "reason": "未評価",
       "summary_ja": "米ノースカロライナ大学チャペルヒル校、米デューク大学、米UCバークレーなどに所属する研究者らがセキュリティ分野の国際会議「USENIX Security Symposium 2026」で発表した論文「Measuring Real-World Prompt Injection Attacks in LLM-based Resume Screening」は、AIをだます隠し文字入りの履歴書が現実の就職活動でどれほどまん延しているかを調査した研究報告だ。"
+    },
+    {
+      "id": "437a20e94453",
+      "title": "Dedicated cryptanalysis safeguards for Gemini",
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+      "summary": "",
+      "date": "2026-12-27T14:50:31+00:00",
+      "source": "Google DeepMind",
+      "lang": "en",
+      "category": "Research",
+      "priority": 1,
+      "score": 5,
+      "reason": "未評価",
+      "summary_ja": ""
     },
     {
       "id": "05a4a3836abf",
@@ -585,44 +585,6 @@
       "translation_status": "machine"
     },
     {
-      "id": "1fb4d40c18fb",
-      "title": "The year AI broke our faith in the written world",
-      "url": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
-      "summary": "AI writing is everywhere: on fanfiction websites and the opinion pages of major newspapers, in small literary journals you've never heard of, and magazines you have. Publishers are pulling books whose authors have been credibly accused of using AI; l",
-      "date": "2026-12-23T18:06:53+00:00",
-      "source": "The Verge",
-      "lang": "en",
-      "category": "Tech",
-      "priority": 2,
-      "score": 5,
-      "reason": "未評価",
-      "summary_ja": "AI writing is everywhere: on fanfiction websites and the opinion pages of major newspapers, in small literary journals you've never heard of, and magazines you have. Publishers are pulling books whose authors have been credibly accused of using AI; l"
-    },
-    {
-      "id": "1d44d2bbf8c2",
-      "title": "The Download: Science’s existential AI crisis and the right to know",
-      "url": "https://www.technologyreview.com/2026/12/23/1154783/the-download-ai-existential-crisis-science-open-records/",
-      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. How AI is creating an existential crisis in science AI has swept across science, logging discoveries and ignitin",
-      "date": "2026-12-23T13:10:00+00:00",
-      "source": "MIT Tech Review",
-      "lang": "en",
-      "category": "Research",
-      "priority": 1,
-      "score": 5,
-      "reason": "General context newsletter without user-facing change",
-      "summary_ja": "AIの科学発見への影響を扱うニュースレター。ツールリリース、価格、割当、アクセス、ライセンス変更はありません。",
-      "title_ja": "The Download：科学におけるAIの危機と知る権利",
-      "title_en": "The Download: Science’s existential AI crisis and the right to know",
-      "summary_en": "Newsletter roundup about AI's impact on scientific discovery; no concrete tool release, pricing, quota, access, or licensing change.",
-      "useful_for_ja": "研究や科学政策におけるAIの広い文脈を求める読者",
-      "useful_for_en": "Readers seeking broad context on AI in research and science policy",
-      "try_next_ja": "背景として読む。抜粋から開発者への行動は示唆されません",
-      "try_next_en": "Read as background; no builder action implied by the excerpt",
-      "caveat_ja": "抜粋に利用可能性、プラン、地域、制限の指定はありません",
-      "caveat_en": "Excerpt does not specify availability, plan, region, or limitation",
-      "translation_status": "machine"
-    },
-    {
       "id": "b8db9f7af6da",
       "title": "Animating worlds",
       "url": "https://openai.com/index/animating-worlds",
@@ -647,18 +609,18 @@
       "translation_status": "machine"
     },
     {
-      "id": "654bc4c7b6ab",
-      "title": "The AI race to where?",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
-      "summary": "Whatever it is we're trying to achieve with AI, it feels like we're not doing it fast enough. We hear so much about the great AI race - the wonderfully versatile excuse for everything from spending extraordinary sums of money on compute and unleashin",
-      "date": "2026-12-22T19:04:50+00:00",
-      "source": "The Verge",
+      "id": "3dfa03991d16",
+      "title": "Bringing real-time security oversight to AI agents",
+      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+      "summary": "An early assessment of Google DeepMind’s built-in security oversight agent.",
+      "date": "2026-12-22T14:02:46+00:00",
+      "source": "Google DeepMind",
       "lang": "en",
-      "category": "Tech",
-      "priority": 2,
+      "category": "Research",
+      "priority": 1,
       "score": 5,
       "reason": "未評価",
-      "summary_ja": "Whatever it is we're trying to achieve with AI, it feels like we're not doing it fast enough. We hear so much about the great AI race - the wonderfully versatile excuse for everything from spending extraordinary sums of money on compute and unleashin"
+      "summary_ja": "An early assessment of Google DeepMind’s built-in security oversight agent."
     },
     {
       "id": "b1d8e2fc810a",
@@ -757,18 +719,32 @@
       "translation_status": "machine"
     },
     {
-      "id": "906718444306",
+      "id": "078ad3d70f50",
       "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
-      "summary": "Today, we’re announcing Gemini Live 1 and Gemini Live Duplex 1, pushing the frontier of natural, real-time audio and video conversation.",
-      "date": "2026-12-16T20:00:00+00:00",
-      "source": "Google Developers",
+      "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+      "summary": "",
+      "date": "2026-12-16T20:03:38+00:00",
+      "source": "Google DeepMind",
       "lang": "en",
-      "category": "Tech",
+      "category": "Research",
       "priority": 1,
       "score": 5,
       "reason": "未評価",
-      "summary_ja": "Today, we’re announcing Gemini Live 1 and Gemini Live Duplex 1, pushing the frontier of natural, real-time audio and video conversation."
+      "summary_ja": ""
+    },
+    {
+      "id": "2b3a80b64ce1",
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+      "summary": "",
+      "date": "2026-12-16T16:00:35+00:00",
+      "source": "Google DeepMind",
+      "lang": "en",
+      "category": "Research",
+      "priority": 1,
+      "score": 5,
+      "reason": "未評価",
+      "summary_ja": ""
     },
     {
       "id": "0dc695fb327b",
@@ -793,6 +769,20 @@
       "caveat_ja": "抜粋が空のため内容不明。モデルリリースならライセンス・クォータ・地域制限を要確認。",
       "caveat_en": "Excerpt empty; content unknown. If model release, verify license, quotas, region limits.",
       "translation_status": "machine"
+    },
+    {
+      "id": "243cbc46da2c",
+      "title": "How Gemini 4 is helping scientists accelerate their research",
+      "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+      "summary": "",
+      "date": "2026-12-15T17:53:30+00:00",
+      "source": "Google DeepMind",
+      "lang": "en",
+      "category": "Research",
+      "priority": 1,
+      "score": 5,
+      "reason": "未評価",
+      "summary_ja": ""
     }
   ]
 }
