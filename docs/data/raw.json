@@ -1,7 +1,29 @@
 {
-  "fetched_at": "2026-12-30T02:21:04.830281+00:00",
-  "total": 40,
+  "fetched_at": "2026-12-30T11:41:25.300217+00:00",
+  "total": 41,
   "items": [
+    {
+      "id": "ea7c0c461ea1",
+      "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
+      "url": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+      "summary": "After making its debut on the Pixel 10 last year, Google is now scrapping the Camera Coach feature that's designed to help you take better photos. In an email sent to Pixel users, Google says Camera Coach will be automatically removed from the Camera",
+      "date": "2026-12-30T11:00:48+00:00",
+      "source": "The Verge",
+      "lang": "en",
+      "category": "Tech",
+      "priority": 2
+    },
+    {
+      "id": "5036517b8a75",
+      "title": "Googleが不正アクセスを受けて「Gemini 4 Hydrogen」と「Gemini 4 Carbon」のコードが流出",
+      "url": "https://gigazine.net/news/20261230-google-gemini-attack/",
+      "summary": "Googleが不正アクセスを受けてAIモデルの「Gemini 4 Hydrogen」と「Gemini 4 Carbon」のコードが流出したことが明らかになりました。続きを読む...",
+      "date": "2026-12-30T07:35:00+00:00",
+      "source": "Gigazine",
+      "lang": "ja",
+      "category": "Tech",
+      "priority": 2
+    },
     {
       "id": "6ab88be4c35c",
       "title": "Jarvis",
@@ -12,17 +34,6 @@
       "lang": "en",
       "category": "Prompts",
       "priority": 1
-    },
-    {
-      "id": "448f0e9a531c",
-      "title": "AndroidユーザーならPixel Watchを選べ！ 決済もヘルスケアもAIも全力で使えるスマートウォッチを試してみた",
-      "url": "https://ascii.jp/elem/000/004/465/4465130/?rss",
-      "summary": "Androidユーザー必見の「Google Pixel Watch 5」レビューです。FeliCa対応で手首決済が可能になり、手首を上げて話すだけでAI（Gemini）が起動するなど使い勝手が大幅進化。AI補正でGPS精度が2倍に向上した点も魅力ですが、2日は持たないバッテリーやiPhone非対応には注意が必要です。",
-      "date": "2026-12-30T00:30:00+00:00",
-      "source": "ASCII.jp",
-      "lang": "ja",
-      "category": "Tech",
-      "priority": 2
     },
     {
       "id": "1113fa956d80",
@@ -146,17 +157,6 @@
       "priority": 2
     },
     {
-      "id": "ee31d4327395",
-      "title": "無料で複数のAIエージェントをローカルPCでチームとして動かせる「OpenBot」、さまざまなAIモデルと接続できセルフホストにも対応",
-      "url": "https://gigazine.net/news/20261229-openbot/",
-      "summary": "複数のAIモデルやコーディングエージェントを使い分けているとチャット履歴や作業ファイルが分散し、1つの作業をまとめて進めにくくなります。そこで、ローカルPCでの動作に加え自前サーバーでのセルフホストにも対応し、Codex・Claude Code・Gemini・GrokなどさまざまなAIと接続して複数のエージェントをチームとして動かせる無料アプリが「OpenBot」です。続きを読む...",
-      "date": "2026-12-29T14:00:00+00:00",
-      "source": "Gigazine",
-      "lang": "ja",
-      "category": "Tech",
-      "priority": 2
-    },
-    {
       "id": "8a53057a0f89",
       "title": "AIに200万円渡してネットショップを1年運営させてみた──Alibabaの研究者らがシミュレーション 資産14倍の例も",
       "url": "https://www.itmedia.co.jp/news/article/2612/29/2000004459/",
@@ -223,6 +223,17 @@
       "priority": 2
     },
     {
+      "id": "437a20e94453",
+      "title": "Dedicated cryptanalysis safeguards for Gemini",
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+      "summary": "",
+      "date": "2026-12-27T14:50:31+00:00",
+      "source": "Google DeepMind",
+      "lang": "en",
+      "category": "Research",
+      "priority": 1
+    },
+    {
       "id": "05a4a3836abf",
       "title": "Endings and Beginnings",
       "url": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/",
@@ -243,28 +254,6 @@
       "lang": "en",
       "category": "Prompts",
       "priority": 1
-    },
-    {
-      "id": "c8385a7f4cc1",
-      "title": "AI is giving people an extreme case of future shock",
-      "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
-      "summary": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was toiling away, organizin",
-      "date": "2026-12-24T10:00:00+00:00",
-      "source": "MIT Tech Review",
-      "lang": "en",
-      "category": "Research",
-      "priority": 1
-    },
-    {
-      "id": "c07af37e6d26",
-      "title": "Claude’s office suite is a logical step toward workplace slopification",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
-      "summary": "Claude's version of Google Docs makes perfect sense. If you spend a lot of time with Claude at work, and I know people who do, then why not have a handy place to build shareable documents right alongside the chatbot? But something slippery nagged at ",
-      "date": "2026-12-23T17:28:42+00:00",
-      "source": "The Verge",
-      "lang": "en",
-      "category": "Tech",
-      "priority": 2
     },
     {
       "id": "b8db9f7af6da",
@@ -295,6 +284,17 @@
       "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
       "date": "2026-12-22T19:00:00+00:00",
       "source": "OpenAI Blog",
+      "lang": "en",
+      "category": "Research",
+      "priority": 1
+    },
+    {
+      "id": "3dfa03991d16",
+      "title": "Bringing real-time security oversight to AI agents",
+      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+      "summary": "An early assessment of Google DeepMind’s built-in security oversight agent.",
+      "date": "2026-12-22T14:02:46+00:00",
+      "source": "Google DeepMind",
       "lang": "en",
       "category": "Research",
       "priority": 1
@@ -410,14 +410,14 @@
       "priority": 1
     },
     {
-      "id": "906718444306",
+      "id": "078ad3d70f50",
       "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
-      "summary": "Today, we’re announcing Gemini Live 1 and Gemini Live Duplex 1, pushing the frontier of natural, real-time audio and video conversation.",
-      "date": "2026-12-16T20:00:00+00:00",
-      "source": "Google Developers",
+      "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+      "summary": "",
+      "date": "2026-12-16T20:03:38+00:00",
+      "source": "Google DeepMind",
       "lang": "en",
-      "category": "Tech",
+      "category": "Research",
       "priority": 1
     },
     {
@@ -429,6 +429,17 @@
       "source": "GitHub AI & ML",
       "lang": "en",
       "category": "Prompts",
+      "priority": 1
+    },
+    {
+      "id": "2b3a80b64ce1",
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+      "summary": "",
+      "date": "2026-12-16T16:00:35+00:00",
+      "source": "Google DeepMind",
+      "lang": "en",
+      "category": "Research",
       "priority": 1
     },
     {

@@ -1,6 +1,19 @@
 {
   "articles": [
     {
+      "id": "2026-12-30_evening-financial-chatgpt-privacy-concerns",
+      "date": "2026-12-30",
+      "file_key": "2026-12-30_evening",
+      "title": "金融特化ChatGPT登場、プライバシー懸念も相次ぐ",
+      "summary": "OpenAIが金融版ChatGPT公開。一方Google・Sony・AnthropicでAI機能削除やデータ収集問題が浮上。",
+      "tags": [
+        "金融AI",
+        "プライバシー",
+        "開発ツール"
+      ],
+      "slug": "financial-chatgpt-privacy-concerns"
+    },
+    {
       "id": "2026-12-23_evening-ai-news-roundup-agent-pricing-and-token-scoping",
       "date": "2026-12-23",
       "file_key": "2026-12-23_evening",
@@ -407,22 +420,7 @@
         "Moss-Image"
       ],
       "slug": "ai-training-shift-new-edge-tools"
-    },
-    {
-      "id": "2026-10-25_evening-openai-stops-live-training-cloudflare-unifies-ai-access",
-      "date": "2026-10-25",
-      "file_key": "2026-10-25_evening",
-      "title": "OpenAIがライブ学習停止、CloudflareがAIモデル統合強化",
-      "summary": "OpenAIがライブインターネットでの学習を中止。CloudflareはDeepSeek V4.1等の新モデル追加と統合SDKでエッジAI開発を加速。",
-      "tags": [
-        "Cloudflare",
-        "OpenAI",
-        "AIエージェント",
-        "エッジコンピューティング",
-        "開発ツール"
-      ],
-      "slug": "openai-stops-live-training-cloudflare-unifies-ai-access"
     }
   ],
-  "updated_at": "2026-12-23T11:28:54.319712+00:00"
+  "updated_at": "2026-12-30T11:44:11.367946+00:00"
 }

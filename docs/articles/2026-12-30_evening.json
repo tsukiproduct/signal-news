@@ -1,0 +1,95 @@
+{
+  "id": "2026-12-30_evening-financial-chatgpt-privacy-concerns",
+  "file_key": "2026-12-30_evening",
+  "date": "2026-12-30",
+  "generated_at": "2026-12-30T11:44:11.367243+00:00",
+  "title": "金融特化ChatGPT登場、プライバシー懸念も相次ぐ",
+  "slug": "financial-chatgpt-privacy-concerns",
+  "summary": "OpenAIが金融版ChatGPT公開。一方Google・Sony・AnthropicでAI機能削除やデータ収集問題が浮上。",
+  "tags": [
+    "金融AI",
+    "プライバシー",
+    "開発ツール"
+  ],
+  "sections": [
+    {
+      "type": "overview",
+      "heading": "今日のAI概観",
+      "body": "OpenAIが金融サービス向けChatGPTをGPT-6.3 Astra搭載で提供開始し、推論・検索・銘柄スクリーニングを強化しました。一方で、GoogleがPixelの撮影支援AIを削除、SonyがPlayStationユーザーデータを事後通知でAI学習に利用、AnthropicがClaudeアプリの未公表端末情報収集を謝罪・削除するなど、AI機能の提供停止とプライバシー懸念が相次ぐ一週間となりました。CloudflareはAI Gatewayのトークン権限をゲートウェイ単位に絞れるようにし、GitHubはCopilotの評価手法を解説しています。"
+    },
+    {
+      "type": "deep_dive",
+      "heading": "注目トピック詳説：金融特化ChatGPTと相次ぐ信頼性課題",
+      "body": "OpenAIが発表した金融サービス向けChatGPTは、GPT-6.3 Astraを搭載し、金融推論・検索・銘柄スクリーニング・データ拡充の4機能を強化しています。金融業務特有の専門用語理解や規制対応、リアルタイムデータ連携が期待されますが、モデル名の「GPT-6.3 Astra」が公式ロードマップにない名称である点は原典確認が必要です。\n\n並行して、ユーザー信頼を揺るがす事案が3件発生しました。GoogleはPixel 10向け「Camera Coach」をローンチ後自動削除し、SonyはPlayStationアカウントデータを数カ月間AI学習に利用したことを事後通知で明らかにしました。AnthropicはClaudeアプリで事前説明なしに端末情報を収集するモジュールを個人プラン10%未満に配布し、バージョン20.3155.2で削除・データ削除を進めています。これらは「機能の過大宣伝」「オプトアウト機会の不在」「透明性欠如」という共通課題を浮き彫りにしています。企業利用ではベンダーのデータガバナンス確認が必須になります。",
+      "source_title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "source_url": "https://openai.com/index/chatgpt-financial-services-updates"
+    },
+    {
+      "type": "prompt_of_day",
+      "heading": "今日のプロンプト",
+      "prompt_title": "Copilotスキル評価テンプレート",
+      "prompt_body": "以下のタスクでGitHub Copilotの提案品質を評価してください：\n1. 期待する出力仕様を自然言語で記述\n2. 同一プロンプトで3回実行し結果を保存\n3. 正確性・可読性・セキュリティ・パフォーマンスの4観点で各5段階採点\n4. 失敗パターンを分類し、改善プロンプトを作成\n5. 再評価でスコア向上を確認",
+      "prompt_usecase": "日常的に使うコーディングタスク（API設計、テスト生成、リファクタリング等）を選び、週1回の評価ルーチンとして運用。スコア推移を記録してプロンプト改善の効果を可視化します。",
+      "prompt_source": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/"
+    },
+    {
+      "type": "practical",
+      "heading": "実践：ビジネスへの応用",
+      "body": "金融特化ChatGPTの登場は、金融機関の業務効率化に直結します。銘柄スクリーニングでは自然言語で「PER15倍未満、配当利回り3%以上、自己資本比率40%以上の日本株」と指示し、候補抽出から根拠レポート生成まで自動化可能です。データ拡充機能で決算短信・有価証券報告書・ニュースを横断検索し、アナリストレポートの初稿作成時間を大幅短縮できます。\n\n一方、Cloudflare AI Gatewayのスコープドトークンは、マイクロサービス構成でのセキュリティ強化に即活用できます。各サービス専用トークンを発行し、漏洩時の影響範囲を単一ゲートウェイに限定可能です。ログ・トラフィックのアプリ間混在も防げます。\n\nプライバシー事案への対応として、ベンダー評価チェックリストに「学習データ利用の事前同意フロー有無」「機能削除時の通知・移行支援」「未公表データ収集の監査履歴」を追加し、契約更新時に確認する運用を推奨します。"
+    },
+    {
+      "type": "weekly_watch",
+      "heading": "今週注目すべきこと",
+      "body": "OpenAI金融版の実性能・料金・提供地域・商用利用条件の詳細公開（原典確認必要）。Google・Sony・Anthropicの相次ぐ信頼失墜事案を受け、主要ベンダーのデータガバナンス方針変更・オプトアウト機能実装の動向。EU AI Act施行に向けた各社コンプライアンス対応。GitHub Copilot評価手法の社内標準化による開発生産性向上の定量検証。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "url": "https://openai.com/index/chatgpt-financial-services-updates",
+      "source": "OpenAI Blog",
+      "category": "Research"
+    },
+    {
+      "title": "AI Gateway - AI Gateway API tokens can now be scoped to specific gateways",
+      "url": "https://developers.cloudflare.com/changelog/post/2026-12-18-gateway-scoped-tokens/",
+      "source": "Cloudflare AI Gateway",
+      "category": "Tech"
+    },
+    {
+      "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
+      "url": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+      "source": "The Verge",
+      "category": "Tech"
+    },
+    {
+      "title": "PlayStation has been training AI on your personal data for months",
+      "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+      "source": "The Verge",
+      "category": "Tech"
+    },
+    {
+      "title": "「Claude」アプリに未公表の端末情報収集モジュール Anthropicが削除・経緯説明",
+      "url": "https://www.itmedia.co.jp/news/article/2612/29/2000004472/",
+      "source": "ITmedia News",
+      "category": "Tech"
+    },
+    {
+      "title": "How to use evals to make GitHub Copilot more effective",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/",
+      "source": "GitHub AI & ML",
+      "category": "Prompts"
+    }
+  ],
+  "affiliate": {
+    "label": "AIを学ぶための入門書セレクション",
+    "url": "https://www.amazon.co.jp/s?k=人工知能+機械学習+入門&tag=tsukiproduct-22",
+    "cta": "Amazon で探す →",
+    "disclosure": "※本リンクはアフィリエイトリンクです（PR）"
+  },
+  "legal": {
+    "ai_disclosure": "この記事はAI（OpenRouter経由のオープンソースLLM）が生成したコンテンツを含みます。",
+    "editorial_note": "事実関係は参照元記事をご確認ください。",
+    "copyright_note": "引用部分の著作権は各原著作者に帰属します。"
+  }
+}
