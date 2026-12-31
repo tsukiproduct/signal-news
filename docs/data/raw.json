@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2026-12-30T18:09:06.687648+00:00",
-  "total": 37,
+  "fetched_at": "2026-12-31T02:04:36.667401+00:00",
+  "total": 35,
   "items": [
     {
       "id": "524361ee2908",
@@ -102,17 +102,6 @@
       "priority": 1
     },
     {
-      "id": "1b859f3aee46",
-      "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
-      "summary": "Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would \"obviously\" outrun their capabilities at some point, reports The New York Times. In a rec",
-      "date": "2026-12-29T23:02:50+00:00",
-      "source": "The Verge",
-      "lang": "en",
-      "category": "Tech",
-      "priority": 2
-    },
-    {
       "id": "48d35d9a1476",
       "title": "Googleにサイバー攻撃 主力AIモデル「Gemini 4」2種のコードが流出",
       "url": "https://www.itmedia.co.jp/news/article/2612/30/2000004477/",
@@ -157,22 +146,33 @@
       "priority": 1
     },
     {
+      "id": "2aff3b21e731",
+      "title": "ローカルLLMとは？必要なスペックやおすすめモデル、導入手順を解説！",
+      "url": "https://ainow.ai/2026/12/29/278766/?utm_source=rss&utm_medium=rss&utm_campaign=%25e3%2583%25ad%25e3%2583%25bc%25e3%2582%25ab%25e3%2583%25abllm%25e3%2581%25a8%25e3%2581%25af%25ef%25bc%259f%25e5%25bf%2585%25e8%25a6%2581%25e3%2581%25aa%25e3%2582%25b9%25e3%2583%259a%25e3%2583%2583%25e3%2582%25af%25e3%2582%2584%25e3%2581%258a%25e3%2581%2599%25e3%2581%2599%25e3%2582%2581%25e3%2583%25a2%25e3%2583%2587",
+      "summary": "社外に出せない情報が多く、生成AIを仕事で使いたくても踏み切れない会社は少なくありません。本記事では、ローカルLLMの意味と、自社に合うかを判断する方法を2026年12月時点の情報で解説します。 ローカルLLMとは、自社... The post ローカルLLMとは？必要なスペックやおすすめモデル、導入手順を解説！ first appeared on AI専門ニュースメディア AINOW.",
+      "date": "2026-12-29T14:24:34+00:00",
+      "source": "AINOW",
+      "lang": "ja",
+      "category": "AI",
+      "priority": 1
+    },
+    {
+      "id": "1403b305fbde",
+      "title": "フィジカルAIとは？生成AIとの違いや活用事例、導入の進め方を解説！",
+      "url": "https://ainow.ai/2026/12/29/278759/?utm_source=rss&utm_medium=rss&utm_campaign=%25e3%2583%2595%25e3%2582%25a3%25e3%2582%25b8%25e3%2582%25ab%25e3%2583%25abai%25e3%2581%25a8%25e3%2581%25af%25ef%25bc%259f%25e7%2594%259f%25e6%2588%2590ai%25e3%2581%25a8%25e3%2581%25ae%25e9%2581%2595%25e3%2581%2584%25e3%2582%2584%25e6%25b4%25bb%25e7%2594%25a8%25e4%25ba%258b%25e4%25be%258b%25e3%2580%2581%25e5%25b0%258e",
+      "summary": "「フィジカルAI」という言葉を聞く機会は増えたものの、自社の仕事とどう関係するのかは見えにくいものです。本記事では、フィジカルAIの意味と、自社で試すまでの進め方を2026年12月時点の情報で解説します。 フィジカルAI... The post フィジカルAIとは？生成AIとの違いや活用事例、導入の進め方を解説！ first appeared on AI専門ニュースメディア AINOW.",
+      "date": "2026-12-29T14:23:42+00:00",
+      "source": "AINOW",
+      "lang": "ja",
+      "category": "AI",
+      "priority": 1
+    },
+    {
       "id": "8a53057a0f89",
       "title": "AIに200万円渡してネットショップを1年運営させてみた──Alibabaの研究者らがシミュレーション 資産14倍の例も",
       "url": "https://www.itmedia.co.jp/news/article/2612/29/2000004459/",
       "summary": "中国AlibabaのQwenチームや香港科技大学（HKUST）などに所属する研究者らが発表した論文「E-Commerce Bench: Evaluating LLM Agents on Long-Horizon Autonomous Business Operation」は、AIモデルに1年間のネットショップ経営を任せ、その長期的なビジネス運用能力を検証した研究報告だ。",
       "date": "2026-12-29T03:00:00+00:00",
-      "source": "ITmedia News",
-      "lang": "ja",
-      "category": "Tech",
-      "priority": 2
-    },
-    {
-      "id": "e6e3c21f74d4",
-      "title": "「Claude」アプリに未公表の端末情報収集モジュール Anthropicが削除・経緯説明",
-      "url": "https://www.itmedia.co.jp/news/article/2612/29/2000004472/",
-      "summary": "Anthropicは、「Claude」デスクトップアプリで事前説明なしに端末情報を収集する不正利用防止テストを終了し、関連コードを削除したバージョン20.3155.2を配信した。外部開発者の指摘を受けた措置で、対象は個人向けプラン利用者の10％未満だった。同社はコードが必要範囲を超えていたと認め、収集データの削除を進めている。",
-      "date": "2026-12-29T02:54:02+00:00",
       "source": "ITmedia News",
       "lang": "ja",
       "category": "Tech",
@@ -385,28 +385,6 @@
       "source": "GitHub AI & ML",
       "lang": "en",
       "category": "Prompts",
-      "priority": 1
-    },
-    {
-      "id": "02f8206eb573",
-      "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
-      "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
-      "summary": "",
-      "date": "2026-12-17T00:00:00+00:00",
-      "source": "Hugging Face Blog",
-      "lang": "en",
-      "category": "Prompts",
-      "priority": 1
-    },
-    {
-      "id": "906718444306",
-      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
-      "summary": "Today, we’re announcing Gemini Live 1 and Gemini Live Duplex 1, pushing the frontier of natural, real-time audio and video conversation.",
-      "date": "2026-12-16T20:00:00+00:00",
-      "source": "Google Developers",
-      "lang": "en",
-      "category": "Tech",
       "priority": 1
     }
   ]

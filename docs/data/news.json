@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-30T18:19:29.046227+00:00",
-  "fetched_at": "2026-12-30T18:09:06.687648+00:00",
-  "total": 37,
+  "updated_at": "2026-12-31T02:18:16.371622+00:00",
+  "fetched_at": "2026-12-31T02:04:36.667401+00:00",
+  "total": 33,
   "curated": true,
   "items": [
     {
@@ -77,30 +77,6 @@
       "translation_status": "machine"
     },
     {
-      "id": "e6e3c21f74d4",
-      "title": "「Claude」アプリに未公表の端末情報収集モジュール Anthropicが削除・経緯説明",
-      "url": "https://www.itmedia.co.jp/news/article/2612/29/2000004472/",
-      "summary": "Anthropicは、「Claude」デスクトップアプリで事前説明なしに端末情報を収集する不正利用防止テストを終了し、関連コードを削除したバージョン20.3155.2を配信した。外部開発者の指摘を受けた措置で、対象は個人向けプラン利用者の10％未満だった。同社はコードが必要範囲を超えていたと認め、収集データの削除を進めている。",
-      "date": "2026-12-29T02:54:02+00:00",
-      "source": "ITmedia News",
-      "lang": "ja",
-      "category": "Tech",
-      "priority": 2,
-      "score": 8,
-      "reason": "未公表のデータ収集が停止され、修正版が配信された具体的変更",
-      "summary_ja": "Anthropicが、事前説明なしに端末情報を収集する不正利用防止テストを終了し、関連コードを削除したバージョン20.3155.2を配信。対象は個人向けプランの10%未満で、収集データの削除を進めている。",
-      "title_ja": "「Claude」アプリから未公表の端末情報収集コードを削除 Anthropicが説明",
-      "title_en": "Anthropic removes undisclosed device-data collection code from Claude app",
-      "summary_en": "Anthropic ended an undisclosed anti-abuse test that collected device data in its Claude desktop app, shipping version 20.3155.2 without the code. Affected under 10% of individual-plan users; collected data is being deleted.",
-      "useful_for_ja": "Claudeデスクトップ利用者とプライバシー・セキュリティ担当者",
-      "useful_for_en": "Claude desktop users and privacy/security reviewers",
-      "try_next_ja": "アプリのバージョンを確認し、必要ならサポートにデータ削除を問い合わせる",
-      "try_next_en": "Check your app version and ask support about deletion if affected",
-      "caveat_ja": "対象バージョンとデータ削除の詳細は要確認。対象地域は抜粋では不明。",
-      "caveat_en": "Verify app version and deletion details; affected regions are not specified.",
-      "translation_status": "machine"
-    },
-    {
       "id": "6ec55bfb4cfd",
       "title": "Introducing OpenAI Voyager",
       "url": "https://openai.com/index/voyager",
@@ -173,6 +149,30 @@
       "translation_status": "machine"
     },
     {
+      "id": "f14215d19b6c",
+      "title": "SwitchBot’s new AI Art Frame made me rethink color E Ink",
+      "url": "https://www.theverge.com/tech/1056125/switchbot-e-ink-ai-art-frame-2-hands-on",
+      "summary": "Ihave never been a big fan of color E Ink displays. I love artwork and photographs with rich, vibrant colors, and E Ink's muted palette has never appealed to me. But after spending some time with SwitchBot's second-generation Art Frame, I'm slowly co",
+      "date": "2026-12-23T22:52:10+00:00",
+      "source": "The Verge",
+      "lang": "en",
+      "category": "Tech",
+      "priority": 2,
+      "score": 7,
+      "reason": "発売済み製品の実機レビューで、購入判断に使える具体的な所感があるため。",
+      "summary_ja": "SwitchBotが第2世代のAI Art Frameを発表。筆者はカラーE Inkのくすんだ発色に否定的だったが、実機を触って印象が変わりつつあると報告している。",
+      "title_ja": "SwitchBot新型AIアートフレーム、カラーE Inkの印象を変えた",
+      "title_en": "SwitchBot's new AI Art Frame rethinks color E Ink",
+      "summary_en": "SwitchBot released a second-generation AI Art Frame; the reviewer, previously skeptical of muted color E Ink, says hands-on use is shifting their view.",
+      "useful_for_ja": "壁掛け表示やデジタルアート機器を検討する人",
+      "useful_for_en": "Anyone considering a wall-mounted digital art display",
+      "try_next_ja": "実機の色再現を照明条件を変えて比較し、自分の用途で許容できるか確認する。",
+      "try_next_en": "Compare its color output under different lighting before deciding.",
+      "caveat_ja": "価格、発売地域、発売時期は抜粋に記載なし。原文で確認を。",
+      "caveat_en": "Price, regions and release date are not in the excerpt; verify at the source.",
+      "translation_status": "machine"
+    },
+    {
       "id": "0c400399be14",
       "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
       "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
@@ -242,30 +242,6 @@
       "try_next_en": "Apply listed best practices to review team Copilot config and cost monitoring",
       "caveat_ja": "公式ドキュメントではなくイベントQ&Aまとめ。仕様変更時は公式Docs優先で確認",
       "caveat_en": "Event Q&A summary, not official docs; prioritize official Docs for spec changes",
-      "translation_status": "machine"
-    },
-    {
-      "id": "02f8206eb573",
-      "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
-      "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
-      "summary": "",
-      "date": "2026-12-17T00:00:00+00:00",
-      "source": "Hugging Face Blog",
-      "lang": "en",
-      "category": "Prompts",
-      "priority": 1,
-      "score": 7,
-      "reason": "Evaluation ecosystem overview useful for developers; falls in tutorial/evaluation category with limitations.",
-      "summary_ja": "Hugging FaceがAIモデル評価のエコシステムを整理し、専門性・アクセス・開放性の観点から現状と課題を分析。",
-      "title_ja": "AI評価エコシステムのマッピング：専門性・アクセス・開放性",
-      "title_en": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
-      "summary_en": "Hugging Face maps the AI evaluation ecosystem, analyzing expertise, access, and openness dimensions.",
-      "useful_for_ja": "モデル選定・評価手法を学ぶ開発者・研究者",
-      "useful_for_en": "Developers and researchers choosing or evaluating models",
-      "try_next_ja": "紹介されている評価フレームワークを自社タスクで試す",
-      "try_next_en": "Test mentioned evaluation frameworks on your tasks",
-      "caveat_ja": "抜粋に詳細がなく、全文で具体的ツール・指標を確認必要",
-      "caveat_en": "Excerpt lacks detail; check full article for specific tools and metrics",
       "translation_status": "machine"
     },
     {
@@ -425,20 +401,6 @@
       "summary_ja": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech."
     },
     {
-      "id": "1b859f3aee46",
-      "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
-      "summary": "Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would \"obviously\" outrun their capabilities at some point, reports The New York Times. In a rec",
-      "date": "2026-12-29T23:02:50+00:00",
-      "source": "The Verge",
-      "lang": "en",
-      "category": "Tech",
-      "priority": 2,
-      "score": 5,
-      "reason": "未評価",
-      "summary_ja": "Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would \"obviously\" outrun their capabilities at some point, reports The New York Times. In a rec"
-    },
-    {
       "id": "48d35d9a1476",
       "title": "Googleにサイバー攻撃 主力AIモデル「Gemini 4」2種のコードが流出",
       "url": "https://www.itmedia.co.jp/news/article/2612/30/2000004477/",
@@ -491,6 +453,34 @@
       "translation_status": "machine"
     },
     {
+      "id": "2aff3b21e731",
+      "title": "ローカルLLMとは？必要なスペックやおすすめモデル、導入手順を解説！",
+      "url": "https://ainow.ai/2026/12/29/278766/?utm_source=rss&utm_medium=rss&utm_campaign=%25e3%2583%25ad%25e3%2583%25bc%25e3%2582%25ab%25e3%2583%25abllm%25e3%2581%25a8%25e3%2581%25af%25ef%25bc%259f%25e5%25bf%2585%25e8%25a6%2581%25e3%2581%25aa%25e3%2582%25b9%25e3%2583%259a%25e3%2583%2583%25e3%2582%25af%25e3%2582%2584%25e3%2581%258a%25e3%2581%2599%25e3%2581%2599%25e3%2582%2581%25e3%2583%25a2%25e3%2583%2587",
+      "summary": "社外に出せない情報が多く、生成AIを仕事で使いたくても踏み切れない会社は少なくありません。本記事では、ローカルLLMの意味と、自社に合うかを判断する方法を2026年12月時点の情報で解説します。 ローカルLLMとは、自社... The post ローカルLLMとは？必要なスペックやおすすめモデル、導入手順を解説！ first appeared on AI専門ニュースメディア AINOW.",
+      "date": "2026-12-29T14:24:34+00:00",
+      "source": "AINOW",
+      "lang": "ja",
+      "category": "AI",
+      "priority": 1,
+      "score": 5,
+      "reason": "未評価",
+      "summary_ja": "社外に出せない情報が多く、生成AIを仕事で使いたくても踏み切れない会社は少なくありません。本記事では、ローカルLLMの意味と、自社に合うかを判断する方法を2026年12月時点の情報で解説します。 ローカルLLMとは、自社... The post ローカルLLMとは？必要なスペックやおすすめモデル、導入手順を解説！ first appeared on AI専門ニュースメディア AINOW."
+    },
+    {
+      "id": "1403b305fbde",
+      "title": "フィジカルAIとは？生成AIとの違いや活用事例、導入の進め方を解説！",
+      "url": "https://ainow.ai/2026/12/29/278759/?utm_source=rss&utm_medium=rss&utm_campaign=%25e3%2583%2595%25e3%2582%25a3%25e3%2582%25b8%25e3%2582%25ab%25e3%2583%25abai%25e3%2581%25a8%25e3%2581%25af%25ef%25bc%259f%25e7%2594%259f%25e6%2588%2590ai%25e3%2581%25a8%25e3%2581%25ae%25e9%2581%2595%25e3%2581%2584%25e3%2582%2584%25e6%25b4%25bb%25e7%2594%25a8%25e4%25ba%258b%25e4%25be%258b%25e3%2580%2581%25e5%25b0%258e",
+      "summary": "「フィジカルAI」という言葉を聞く機会は増えたものの、自社の仕事とどう関係するのかは見えにくいものです。本記事では、フィジカルAIの意味と、自社で試すまでの進め方を2026年12月時点の情報で解説します。 フィジカルAI... The post フィジカルAIとは？生成AIとの違いや活用事例、導入の進め方を解説！ first appeared on AI専門ニュースメディア AINOW.",
+      "date": "2026-12-29T14:23:42+00:00",
+      "source": "AINOW",
+      "lang": "ja",
+      "category": "AI",
+      "priority": 1,
+      "score": 5,
+      "reason": "未評価",
+      "summary_ja": "「フィジカルAI」という言葉を聞く機会は増えたものの、自社の仕事とどう関係するのかは見えにくいものです。本記事では、フィジカルAIの意味と、自社で試すまでの進め方を2026年12月時点の情報で解説します。 フィジカルAI... The post フィジカルAIとは？生成AIとの違いや活用事例、導入の進め方を解説！ first appeared on AI専門ニュースメディア AINOW."
+    },
+    {
       "id": "299ab4d00e35",
       "title": "AI’s gift to workers in 2027 could be more security holes to patch",
       "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
@@ -529,22 +519,18 @@
       "category": "Tech",
       "priority": 2,
       "score": 5,
-      "reason": "未評価",
-      "summary_ja": "Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027. The industry was built with a great deal of support from Nvidia. The chipmaker has invested in neoclo"
-    },
-    {
-      "id": "7b4efa7fa5db",
-      "title": "2026 was the year that AI changed security forever",
-      "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
-      "summary": "The good, the bad, and the hype of AI's role in today's security regimens.",
-      "date": "2026-12-28T13:00:38+00:00",
-      "source": "Ars Technica",
-      "lang": "en",
-      "category": "Tech",
-      "priority": 2,
-      "score": 5,
-      "reason": "未評価",
-      "summary_ja": "The good, the bad, and the hype of AI's role in today's security regimens."
+      "reason": "市場構造と供給リスクの背景情報で、具体的な仕様変更は示されていないため。",
+      "summary_ja": "Nvidiaの支援を受けて育ったGPU賃貸し（ネオクラウド）企業が、2027年に不安定な局面を迎える可能性があると記事は指摘する。",
+      "title_ja": "Nvidiaが資金を注いだAI企業群、2027年に試練か",
+      "title_en": "Nvidia-funded AI companies face a turbulent 2027",
+      "summary_en": "The article says neoclouds — firms renting out Nvidia chips — grew with Nvidia's backing but may face a turbulent 2027.",
+      "useful_for_ja": "AI推論・学習向けにGPUを調達する開発者",
+      "useful_for_en": "Developers buying GPU compute for AI work",
+      "try_next_ja": "GPU調達先を複数確保し、契約条件と供給リスクを一度棚卸しする。",
+      "try_next_en": "List your GPU vendors and check contract terms and supply risk.",
+      "caveat_ja": "抜粋が途中で切れており、具体的な投資額や対象企業は不明。原文で確認を。",
+      "caveat_en": "The excerpt is truncated; investment amounts and named firms are not specified. Check the source.",
+      "translation_status": "machine"
     },
     {
       "id": "05a4a3836abf",
@@ -569,34 +555,6 @@
       "caveat_ja": "個別の主張や根拠の詳細は抜粋になく、リンク先の原文確認が必要。",
       "caveat_en": "Specific claims and evidence are not in the excerpt; check the linked review.",
       "translation_status": "machine"
-    },
-    {
-      "id": "f14215d19b6c",
-      "title": "SwitchBot’s new AI Art Frame made me rethink color E Ink",
-      "url": "https://www.theverge.com/tech/1056125/switchbot-e-ink-ai-art-frame-2-hands-on",
-      "summary": "Ihave never been a big fan of color E Ink displays. I love artwork and photographs with rich, vibrant colors, and E Ink's muted palette has never appealed to me. But after spending some time with SwitchBot's second-generation Art Frame, I'm slowly co",
-      "date": "2026-12-23T22:52:10+00:00",
-      "source": "The Verge",
-      "lang": "en",
-      "category": "Tech",
-      "priority": 2,
-      "score": 5,
-      "reason": "未評価",
-      "summary_ja": "Ihave never been a big fan of color E Ink displays. I love artwork and photographs with rich, vibrant colors, and E Ink's muted palette has never appealed to me. But after spending some time with SwitchBot's second-generation Art Frame, I'm slowly co"
-    },
-    {
-      "id": "dc6d9d015b86",
-      "title": "The year AI hacked it all",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
-      "summary": "2026 was the year of fibermaxxing, Robert Pattinson's omnipresence, and the Knicks' historic championship run. It was also, undoubtedly, the year of AI security disasters - and the people trying to stop them. Starting in April, AI cybersecurity hiccu",
-      "date": "2026-12-23T19:09:02+00:00",
-      "source": "The Verge",
-      "lang": "en",
-      "category": "Tech",
-      "priority": 2,
-      "score": 5,
-      "reason": "未評価",
-      "summary_ja": "2026 was the year of fibermaxxing, Robert Pattinson's omnipresence, and the Knicks' historic championship run. It was also, undoubtedly, the year of AI security disasters - and the people trying to stop them. Starting in April, AI cybersecurity hiccu"
     },
     {
       "id": "b8db9f7af6da",
@@ -717,20 +675,6 @@
       "caveat_ja": "GPT-Adaや関連ツールの一般公開有無は抜粋に記載なし",
       "caveat_en": "Excerpt does not specify whether GPT-Ada or related tools are publicly available",
       "translation_status": "machine"
-    },
-    {
-      "id": "906718444306",
-      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
-      "summary": "Today, we’re announcing Gemini Live 1 and Gemini Live Duplex 1, pushing the frontier of natural, real-time audio and video conversation.",
-      "date": "2026-12-16T20:00:00+00:00",
-      "source": "Google Developers",
-      "lang": "en",
-      "category": "Tech",
-      "priority": 1,
-      "score": 5,
-      "reason": "未評価",
-      "summary_ja": "Today, we’re announcing Gemini Live 1 and Gemini Live Duplex 1, pushing the frontier of natural, real-time audio and video conversation."
     }
   ]
 }
