@@ -1,6 +1,21 @@
 {
   "articles": [
     {
+      "id": "2027-01-01_morning-financial-chatgpt-local-llm-ai-security",
+      "date": "2027-01-01",
+      "file_key": "2027-01-01_morning",
+      "title": "金融特化ChatGPTとローカルLLM導入、AIセキュリティ最前線",
+      "summary": "OpenAI金融版GPT-6.3、Cloudflareゲートウェイ分離、ローカルLLM導入指南、Google Docs AI無効化、セキュリティ専門家インタビュー",
+      "tags": [
+        "金融AI",
+        "ローカルLLM",
+        "AIガバナンス",
+        "セキュリティ",
+        "企業導入"
+      ],
+      "slug": "financial-chatgpt-local-llm-ai-security"
+    },
+    {
       "id": "2026-12-30_evening-financial-chatgpt-privacy-concerns",
       "date": "2026-12-30",
       "file_key": "2026-12-30_evening",
@@ -405,22 +420,7 @@
         "エージェントSDK"
       ],
       "slug": "workers-ai-new-models-clairic"
-    },
-    {
-      "id": "2026-10-26_morning-ai-training-shift-new-edge-tools",
-      "date": "2026-10-26",
-      "file_key": "2026-10-26_morning",
-      "title": "AI トレーニングの転換とエッジツールの新展開",
-      "summary": "OpenAI はライブウェブでのモデル学習を終了、Cloudflare Workers AI で DeepSeek V4.1 Flash と Pipecat PhoneLLM Mini が利用可能に。Copilot セッションの継続と無料の日本語画像生成 AI「Moss-Image」も注目。",
-      "tags": [
-        "OpenAI",
-        "Cloudflare Workers AI",
-        "AI エージェント",
-        "GitHub Copilot",
-        "Moss-Image"
-      ],
-      "slug": "ai-training-shift-new-edge-tools"
     }
   ],
-  "updated_at": "2026-12-30T11:44:11.367946+00:00"
+  "updated_at": "2026-12-31T18:19:58.765310+00:00"
 }

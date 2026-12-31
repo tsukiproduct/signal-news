@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-31T12:07:07.476559+00:00",
-  "fetched_at": "2026-12-31T12:03:08.530718+00:00",
-  "total": 31,
+  "updated_at": "2026-12-31T18:19:19.214643+00:00",
+  "fetched_at": "2026-12-31T18:17:28.409777+00:00",
+  "total": 29,
   "curated": true,
   "items": [
     {
@@ -53,6 +53,30 @@
       "translation_status": "machine"
     },
     {
+      "id": "2aff3b21e731",
+      "title": "ローカルLLMとは？必要なスペックやおすすめモデル、導入手順を解説！",
+      "url": "https://ainow.ai/2026/12/29/278766/?utm_source=rss&utm_medium=rss&utm_campaign=%25e3%2583%25ad%25e3%2583%25bc%25e3%2582%25ab%25e3%2583%25abllm%25e3%2581%25a8%25e3%2581%25af%25ef%25bc%259f%25e5%25bf%2585%25e8%25a6%2581%25e3%2581%25aa%25e3%2582%25b9%25e3%2583%259a%25e3%2583%2583%25e3%2582%25af%25e3%2582%2584%25e3%2581%258a%25e3%2581%2599%25e3%2581%2599%25e3%2582%2581%25e3%2583%25a2%25e3%2583%2587",
+      "summary": "社外に出せない情報が多く、生成AIを仕事で使いたくても踏み切れない会社は少なくありません。本記事では、ローカルLLMの意味と、自社に合うかを判断する方法を2026年12月時点の情報で解説します。 ローカルLLMとは、自社... The post ローカルLLMとは？必要なスペックやおすすめモデル、導入手順を解説！ first appeared on AI専門ニュースメディア AINOW.",
+      "date": "2026-12-29T14:24:34+00:00",
+      "source": "AINOW",
+      "lang": "ja",
+      "category": "AI",
+      "priority": 1,
+      "score": 8,
+      "reason": "Concrete tutorial with evaluation criteria and setup steps for a shipped capability (local inference).",
+      "summary_ja": "社外秘データ扱いのためクラウドAIが使えない組織向けに、ローカルLLMの定義、ハードウェア要件、推奨モデル、導入手順を2026年12月時点の情報で体系的に解説。",
+      "title_ja": "ローカルLLM入門：必要スペック・推奨モデル・導入手順（2026年12月版）",
+      "title_en": "Local LLM guide: specs, recommended models, setup steps (Dec 2026)",
+      "summary_en": "Systematic guide for organizations that cannot use cloud AI: defines local LLMs, hardware requirements, recommended models, and setup procedures as of Dec 2026.",
+      "useful_for_ja": "データ機密性が高く自社GPU環境でLLMを運用したい中小開発チーム",
+      "useful_for_en": "Small dev teams needing on-prem LLMs for sensitive data",
+      "try_next_ja": "記事掲載の推奨モデル（llama.cpp/OLlama等）で小規模検証用インスタンスを立て推論速度を測定",
+      "try_next_en": "Spin up a test instance with a listed model (llama.cpp/Ollama) and benchmark inference speed",
+      "caveat_ja": "ハードウェア価格やモデルライセンス、日本国内での部品調達可否は記事に未記載。導入前に最新価格・ライセンスを確認のこと。",
+      "caveat_en": "Hardware pricing, model licenses, and Japan parts availability not covered; verify before procurement.",
+      "translation_status": "machine"
+    },
+    {
       "id": "6ec55bfb4cfd",
       "title": "Introducing OpenAI Voyager",
       "url": "https://openai.com/index/voyager",
@@ -74,6 +98,30 @@
       "try_next_en": "Check OpenAI’s Voyager program official page",
       "caveat_ja": "アクセス条件・料金・地域制限が不明",
       "caveat_en": "Unclear access conditions, pricing, and regional restrictions",
+      "translation_status": "machine"
+    },
+    {
+      "id": "524361ee2908",
+      "title": "How to get the AI pop-ups in your Google Docs to go away",
+      "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+      "summary": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
+      "date": "2026-12-30T15:27:00+00:00",
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "category": "Industry",
+      "priority": 1,
+      "score": 7,
+      "reason": "Concrete user-facing toggle for an shipped AI feature; practical tutorial.",
+      "summary_ja": "Googleドキュメントで表示される「Geminiで作成」ポップアップを無効化する手順を解説。設定メニューから生成AI機能をオフにできる。",
+      "title_ja": "GoogleドキュメントのGeminiポップアップを消す方法",
+      "title_en": "How to disable Gemini pop-ups in Google Docs",
+      "summary_en": "Explains how to turn off the \"Write with Gemini\" pop-ups in Google Docs via settings, giving users control over the AI writing assistant.",
+      "useful_for_ja": "Geminiの自動提案を邪魔だと感じるドキュメント作成者",
+      "useful_for_en": "Writers who find Gemini suggestions intrusive",
+      "try_next_ja": "ツール＞設定＞一般で「スマート作成」をオフにして動作確認",
+      "try_next_en": "Disable Smart Compose in Tools > Settings > General and verify",
+      "caveat_ja": "管理者が組織レベルで強制有効化している場合は無効化できない可能性あり。記事に詳細な条件の記載なし。",
+      "caveat_en": "Admins may force-enable at org level; article doesn't specify constraints.",
       "translation_status": "machine"
     },
     {
@@ -235,18 +283,18 @@
       "summary_ja": "米ジョージア工科大学やミシガン大学などに所属する研究者らが発表した論文「Learning by Chatting? Investigating the Impact of Generative AI on Information Seeking and Learning」は、AIチャットbotと検索エンジンではどちらが学習効果が高いかを検証した研究報告だ。"
     },
     {
-      "id": "524361ee2908",
-      "title": "How to get the AI pop-ups in your Google Docs to go away",
-      "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
-      "summary": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
-      "date": "2026-12-30T15:27:00+00:00",
-      "source": "TechCrunch AI",
+      "id": "506c81d47683",
+      "title": "2026: a year in art on The Verge",
+      "url": "https://www.theverge.com/tech/1063368/art-2026-best",
+      "summary": "2026 has been the year of the great data center backlash, the 50th anniversary of Apple, pervert glasses, Mayor Mamdani, and seemingly new AI shake-ups and nonsense every day. We collaborated across The Verge to create a 3D-printed Gadsden snake for ",
+      "date": "2026-12-30T16:18:28+00:00",
+      "source": "The Verge",
       "lang": "en",
-      "category": "Industry",
-      "priority": 1,
+      "category": "Tech",
+      "priority": 2,
       "score": 5,
       "reason": "未評価",
-      "summary_ja": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away."
+      "summary_ja": "2026 has been the year of the great data center backlash, the 50th anniversary of Apple, pervert glasses, Mayor Mamdani, and seemingly new AI shake-ups and nonsense every day. We collaborated across The Verge to create a 3D-printed Gadsden snake for "
     },
     {
       "id": "faf6d908292a",
@@ -273,8 +321,18 @@
       "category": "Prompts",
       "priority": 1,
       "score": 5,
-      "reason": "未評価",
-      "summary_ja": "If Google's model weights were not stolen, they should make that crystal clear immediately. The current announcement makes it sound like the weights might indeed have been taken, which would be the first known case of this happening to a leading AI c"
+      "reason": "Industry commentary without direct user-facing change; relevant context only.",
+      "summary_ja": "Googleのモデル重みが盗まれた可能性を示唆する発表への批判。同氏はGoogleに明確な否定を求めている。",
+      "title_ja": "Helen Toner氏の発言：Googleモデル重みの流出疑惑",
+      "title_en": "Quoting Helen Toner: Google model weight leak allegations",
+      "summary_en": "Critiques Google's ambiguous announcement that hints model weights may have been stolen; calls for explicit denial.",
+      "useful_for_ja": "AIセキュリティやサプライチェーンリスクを追う研究者・エンジニア",
+      "useful_for_en": "Researchers tracking AI supply-chain security",
+      "try_next_ja": "Googleの公式ブログやセキュリティ声明を監視し、公式見解を確認",
+      "try_next_en": "Monitor Google's official blog and security advisories for clarification",
+      "caveat_ja": "記事は憶測に基づくコメントであり、事実確認済みの情報ではない。一次ソースを確認のこと。",
+      "caveat_en": "Commentary based on speculation, not confirmed facts; verify primary sources.",
+      "translation_status": "machine"
     },
     {
       "id": "6ab88be4c35c",
@@ -301,34 +359,6 @@
       "translation_status": "machine"
     },
     {
-      "id": "1113fa956d80",
-      "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
-      "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
-      "summary": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
-      "date": "2026-12-30T00:02:26+00:00",
-      "source": "TechCrunch AI",
-      "lang": "en",
-      "category": "Industry",
-      "priority": 1,
-      "score": 5,
-      "reason": "未評価",
-      "summary_ja": "If you think anything is private anymore, ask Alexandr Wang how his day is going."
-    },
-    {
-      "id": "4e4637d23586",
-      "title": "We dug, we pestered, we published: our favorite scoops of 2026",
-      "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
-      "summary": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
-      "date": "2026-12-29T23:23:56+00:00",
-      "source": "TechCrunch AI",
-      "lang": "en",
-      "category": "Industry",
-      "priority": 1,
-      "score": 5,
-      "reason": "未評価",
-      "summary_ja": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech."
-    },
-    {
       "id": "48d35d9a1476",
       "title": "Googleにサイバー攻撃 主力AIモデル「Gemini 4」2種のコードが流出",
       "url": "https://www.itmedia.co.jp/news/article/2612/30/2000004477/",
@@ -341,20 +371,6 @@
       "score": 5,
       "reason": "未評価",
       "summary_ja": "Googleは、サイバー攻撃で主力AIモデル「Gemini 4 Hydrogen」と「Gemini 4 Carbon」のコードが流出したと発表した。攻撃者は12月24?25日に従業員の認証情報に関わる脆弱性を悪用し、独立したテスト環境に侵入した。モデルの重みの有無は不明だが、顧客データや一般サービスへの影響はないとしている。"
-    },
-    {
-      "id": "c169023a145a",
-      "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
-      "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
-      "summary": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.",
-      "date": "2026-12-29T16:05:00+00:00",
-      "source": "TechCrunch AI",
-      "lang": "en",
-      "category": "Industry",
-      "priority": 1,
-      "score": 5,
-      "reason": "未評価",
-      "summary_ja": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments."
     },
     {
       "id": "763a5727c95f",
@@ -379,20 +395,6 @@
       "caveat_ja": "2027年の予測であり、現行プランや地域別提供は記載なし。要継続確認",
       "caveat_en": "Future prediction only; current plans and regional availability unspecified. Monitor.",
       "translation_status": "machine"
-    },
-    {
-      "id": "2aff3b21e731",
-      "title": "ローカルLLMとは？必要なスペックやおすすめモデル、導入手順を解説！",
-      "url": "https://ainow.ai/2026/12/29/278766/?utm_source=rss&utm_medium=rss&utm_campaign=%25e3%2583%25ad%25e3%2583%25bc%25e3%2582%25ab%25e3%2583%25abllm%25e3%2581%25a8%25e3%2581%25af%25ef%25bc%259f%25e5%25bf%2585%25e8%25a6%2581%25e3%2581%25aa%25e3%2582%25b9%25e3%2583%259a%25e3%2583%2583%25e3%2582%25af%25e3%2582%2584%25e3%2581%258a%25e3%2581%2599%25e3%2581%2599%25e3%2582%2581%25e3%2583%25a2%25e3%2583%2587",
-      "summary": "社外に出せない情報が多く、生成AIを仕事で使いたくても踏み切れない会社は少なくありません。本記事では、ローカルLLMの意味と、自社に合うかを判断する方法を2026年12月時点の情報で解説します。 ローカルLLMとは、自社... The post ローカルLLMとは？必要なスペックやおすすめモデル、導入手順を解説！ first appeared on AI専門ニュースメディア AINOW.",
-      "date": "2026-12-29T14:24:34+00:00",
-      "source": "AINOW",
-      "lang": "ja",
-      "category": "AI",
-      "priority": 1,
-      "score": 5,
-      "reason": "未評価",
-      "summary_ja": "社外に出せない情報が多く、生成AIを仕事で使いたくても踏み切れない会社は少なくありません。本記事では、ローカルLLMの意味と、自社に合うかを判断する方法を2026年12月時点の情報で解説します。 ローカルLLMとは、自社... The post ローカルLLMとは？必要なスペックやおすすめモデル、導入手順を解説！ first appeared on AI専門ニュースメディア AINOW."
     },
     {
       "id": "1403b305fbde",
@@ -437,30 +439,6 @@
       "summary_ja": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds."
     },
     {
-      "id": "2801703e3292",
-      "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
-      "summary": "Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027. The industry was built with a great deal of support from Nvidia. The chipmaker has invested in neoclo",
-      "date": "2026-12-28T19:59:20+00:00",
-      "source": "The Verge",
-      "lang": "en",
-      "category": "Tech",
-      "priority": 2,
-      "score": 5,
-      "reason": "市場構造と供給リスクの背景情報で、具体的な仕様変更は示されていないため。",
-      "summary_ja": "Nvidiaの支援を受けて育ったGPU賃貸し（ネオクラウド）企業が、2027年に不安定な局面を迎える可能性があると記事は指摘する。",
-      "title_ja": "Nvidiaが資金を注いだAI企業群、2027年に試練か",
-      "title_en": "Nvidia-funded AI companies face a turbulent 2027",
-      "summary_en": "The article says neoclouds — firms renting out Nvidia chips — grew with Nvidia's backing but may face a turbulent 2027.",
-      "useful_for_ja": "AI推論・学習向けにGPUを調達する開発者",
-      "useful_for_en": "Developers buying GPU compute for AI work",
-      "try_next_ja": "GPU調達先を複数確保し、契約条件と供給リスクを一度棚卸しする。",
-      "try_next_en": "List your GPU vendors and check contract terms and supply risk.",
-      "caveat_ja": "抜粋が途中で切れており、具体的な投資額や対象企業は不明。原文で確認を。",
-      "caveat_en": "The excerpt is truncated; investment amounts and named firms are not specified. Check the source.",
-      "translation_status": "machine"
-    },
-    {
       "id": "9b43c2f9ab7a",
       "title": "2026’s biggest power play",
       "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
@@ -483,6 +461,20 @@
       "caveat_ja": "本文抜粋では、ガス火力の承認・建設状況や最終的な電力数値は不明。",
       "caveat_en": "Excerpt does not specify whether the plants were approved or built, or final power figures.",
       "translation_status": "machine"
+    },
+    {
+      "id": "7b4efa7fa5db",
+      "title": "2026 was the year that AI changed security forever",
+      "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+      "summary": "The good, the bad, and the hype of AI's role in today's security regimens.",
+      "date": "2026-12-28T13:00:38+00:00",
+      "source": "Ars Technica",
+      "lang": "en",
+      "category": "Tech",
+      "priority": 2,
+      "score": 5,
+      "reason": "未評価",
+      "summary_ja": "The good, the bad, and the hype of AI's role in today's security regimens."
     },
     {
       "id": "05a4a3836abf",
