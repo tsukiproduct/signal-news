@@ -1,7 +1,18 @@
 {
-  "fetched_at": "2027-01-01T12:26:38.784737+00:00",
-  "total": 31,
+  "fetched_at": "2027-01-01T18:36:18.253844+00:00",
+  "total": 30,
   "items": [
+    {
+      "id": "521b6952a348",
+      "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+      "summary": "Anthropic said it \"unintentionally\" sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years. In an update on Friday, Anthropic wrote that \"Sift doesn't need all this data, and we shouldn't",
+      "date": "2027-01-01T16:56:47+00:00",
+      "source": "The Verge",
+      "lang": "en",
+      "category": "Tech",
+      "priority": 2
+    },
     {
       "id": "e7af0f2d43f2",
       "title": "無料でAIエージェントの利用先を定額プラン・割安API・無料枠の3段階で自動切り替えしトークン消費も抑えて作業を止めずに続けられるオープンソースのAIルーター「9Router」、40以上のプロバイダーに対応しセルフホストも可能",
@@ -69,6 +80,17 @@
       "priority": 2
     },
     {
+      "id": "51f128507924",
+      "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+      "url": "https://huggingface.co/blog/agentic-resource-discovery",
+      "summary": "",
+      "date": "2026-12-31T00:00:00+00:00",
+      "source": "Hugging Face Blog",
+      "lang": "en",
+      "category": "Prompts",
+      "priority": 1
+    },
+    {
       "id": "506c81d47683",
       "title": "2026: a year in art on The Verge",
       "url": "https://www.theverge.com/tech/1063368/art-2026-best",
@@ -89,17 +111,6 @@
       "lang": "en",
       "category": "Industry",
       "priority": 1
-    },
-    {
-      "id": "faf6d908292a",
-      "title": "Google’s Gemini AI code breach is being investigated by the FBI",
-      "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
-      "summary": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing \"a person familiar with the matter,\" the Financial Times reports that Google is working with the",
-      "date": "2026-12-30T14:28:47+00:00",
-      "source": "The Verge",
-      "lang": "en",
-      "category": "Tech",
-      "priority": 2
     },
     {
       "id": "05f2e87fce12",
@@ -132,17 +143,6 @@
       "source": "TechCrunch AI",
       "lang": "en",
       "category": "Industry",
-      "priority": 1
-    },
-    {
-      "id": "51f128507924",
-      "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
-      "url": "https://huggingface.co/blog/agentic-resource-discovery",
-      "summary": "",
-      "date": "2026-12-30T00:00:00+00:00",
-      "source": "Hugging Face Blog",
-      "lang": "en",
-      "category": "Prompts",
       "priority": 1
     },
     {
@@ -190,17 +190,6 @@
       "priority": 1
     },
     {
-      "id": "763a5727c95f",
-      "title": "AI will get cheaper to use, and pricier to build, in 2027",
-      "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
-      "summary": "AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pricing power in 2027, reshaping how AI companies compete and where investors place their next bets.",
-      "date": "2026-12-29T15:45:00+00:00",
-      "source": "TechCrunch AI",
-      "lang": "en",
-      "category": "Industry",
-      "priority": 1
-    },
-    {
       "id": "2aff3b21e731",
       "title": "ローカルLLMとは？必要なスペックやおすすめモデル、導入手順を解説！",
       "url": "https://ainow.ai/2026/12/29/278766/?utm_source=rss&utm_medium=rss&utm_campaign=%25e3%2583%25ad%25e3%2583%25bc%25e3%2582%25ab%25e3%2583%25abllm%25e3%2581%25a8%25e3%2581%25af%25ef%25bc%259f%25e5%25bf%2585%25e8%25a6%2581%25e3%2581%25aa%25e3%2582%25b9%25e3%2583%259a%25e3%2583%2583%25e3%2582%25af%25e3%2582%2584%25e3%2581%258a%25e3%2581%2599%25e3%2581%2599%25e3%2582%2581%25e3%2583%25a2%25e3%2583%2587",
@@ -229,6 +218,17 @@
       "summary": "The good, the bad, and the hype of AI's role in today's security regimens.",
       "date": "2026-12-28T13:00:38+00:00",
       "source": "Ars Technica",
+      "lang": "en",
+      "category": "Tech",
+      "priority": 2
+    },
+    {
+      "id": "1cdd0296826d",
+      "title": "Meet the new tech laws of 2027",
+      "url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+      "summary": "As of today, AI and social media users in many states are living under new rules meant to limit online mental health hazards, rising energy costs, undisclosed AI deepfakes, and more. The laws include bans on algorithmic social media feeds for kids, d",
+      "date": "2026-12-23T22:19:03+00:00",
+      "source": "The Verge",
       "lang": "en",
       "category": "Tech",
       "priority": 2
@@ -330,17 +330,6 @@
       "source": "OpenAI Blog",
       "lang": "en",
       "category": "Research",
-      "priority": 1
-    },
-    {
-      "id": "b65358795975",
-      "title": "AI Gateway - AI Gateway API tokens can now be scoped to specific gateways",
-      "url": "https://developers.cloudflare.com/changelog/post/2026-12-18-gateway-scoped-tokens/",
-      "summary": "You can now create API tokens that only work on the gateways you choose. Previously, any token with AI Gateway permissions worked on every gateway in the account, so a token made for one application could send traffic through, read the logs of, or sp",
-      "date": "2026-12-18T17:19:38+00:00",
-      "source": "Cloudflare AI Gateway",
-      "lang": "en",
-      "category": "Tech",
       "priority": 1
     }
   ]
