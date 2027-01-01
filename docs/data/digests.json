@@ -1,6 +1,21 @@
 {
   "articles": [
     {
+      "id": "2027-01-01_evening-ai-router-9router-local-llm-guide",
+      "date": "2027-01-01",
+      "file_key": "2027-01-01_evening",
+      "title": "AIルーター9Router登場、ローカルLLM導入指南も",
+      "summary": "9RouterでAPIコスト削減、Cloudflareアクセス制御強化、ローカルLLM導入解説など実用情報を紹介",
+      "tags": [
+        "AIルーター",
+        "コスト最適化",
+        "ローカルLLM",
+        "セキュリティ",
+        "インフラ"
+      ],
+      "slug": "ai-router-9router-local-llm-guide"
+    },
+    {
       "id": "2027-01-01_morning-financial-chatgpt-local-llm-ai-security",
       "date": "2027-01-01",
       "file_key": "2027-01-01_morning",
@@ -407,20 +422,7 @@
         "ビジネス活用"
       ],
       "slug": "gpt6-1-terra-deepseek-v4-1"
-    },
-    {
-      "id": "2026-10-27_afternoon-workers-ai-new-models-clairic",
-      "date": "2026-10-27",
-      "file_key": "2026-10-27_afternoon",
-      "title": "Workers AIで新モデル追加・Clairic抽出モデルのプレビュー公開",
-      "summary": "Cloudflare Workers AIにDeepSeek V4.1 Flash 1017とClairic抽出モデルが追加され、エージェント SDKも統一化。",
-      "tags": [
-        "Workers AI",
-        "AIモデルの追加",
-        "エージェントSDK"
-      ],
-      "slug": "workers-ai-new-models-clairic"
     }
   ],
-  "updated_at": "2026-12-31T18:19:58.765310+00:00"
+  "updated_at": "2027-01-01T12:28:44.504238+00:00"
 }

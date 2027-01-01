@@ -1,14 +1,25 @@
 {
-  "fetched_at": "2027-01-01T02:20:36.457362+00:00",
-  "total": 32,
+  "fetched_at": "2027-01-01T12:26:38.784737+00:00",
+  "total": 31,
   "items": [
     {
-      "id": "0e8f7a94fec4",
-      "title": "これが今のスマホ界の頂点だ！ iPhoneすら相手にならない史上最高のアンドロイド",
-      "url": "https://ascii.jp/elem/000/004/465/4465275/?rss",
-      "summary": "Galaxy S26 Ultraは、性能・カメラ・AI・Sペンなどすべてが最高レベルでまとまった最上位スマホです。のぞき見防止機能など実用性も高く、価格は高額ながら長く使える1台として有力な選択肢です。",
-      "date": "2027-01-01T01:00:00+00:00",
-      "source": "ASCII.jp",
+      "id": "e7af0f2d43f2",
+      "title": "無料でAIエージェントの利用先を定額プラン・割安API・無料枠の3段階で自動切り替えしトークン消費も抑えて作業を止めずに続けられるオープンソースのAIルーター「9Router」、40以上のプロバイダーに対応しセルフホストも可能",
+      "url": "https://gigazine.net/news/20270101-9router/",
+      "summary": "Claude CodeやCodexなどのAIコーディングエージェントで開発を進めていると利用上限に達して作業が止まったりAPI利用料がかさんだりすることがあります。そこで既存の定額プラン・割安API・無料枠の3段階を自動で切り替え、AIとのやり取りで消費する処理単位のトークンも公称で20％から65％抑えられる、MITライセンスの無料オープンソースAIルーターが「9Router」です。続きを読む...",
+      "date": "2027-01-01T09:00:00+00:00",
+      "source": "Gigazine",
+      "lang": "ja",
+      "category": "Tech",
+      "priority": 2
+    },
+    {
+      "id": "ed60f57accea",
+      "title": "「Grok 5」のベータ版がリリースされる、Claude Opus 5.6やGPT-6.3 Astraと競る性能でコスパ良好",
+      "url": "https://gigazine.net/news/20270101-grok-5-beta/",
+      "summary": "SpaceX Super Intelligence(SpaceXSI)がAIモデル「Grok 5」を現地時間の2026年12月31日に発表しました。OpenAIやAnthropicのフラッグシップモデルと競合する性能を備えており、記事作成時点ではベータ版として一部のユーザーに提供されています。続きを読む...",
+      "date": "2027-01-01T06:54:00+00:00",
+      "source": "Gigazine",
       "lang": "ja",
       "category": "Tech",
       "priority": 2
@@ -223,17 +234,6 @@
       "priority": 2
     },
     {
-      "id": "437a20e94453",
-      "title": "Dedicated cryptanalysis safeguards for Gemini",
-      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
-      "summary": "",
-      "date": "2026-12-27T14:50:31+00:00",
-      "source": "Google DeepMind",
-      "lang": "en",
-      "category": "Research",
-      "priority": 1
-    },
-    {
       "id": "b8db9f7af6da",
       "title": "Animating worlds",
       "url": "https://openai.com/index/animating-worlds",
@@ -262,17 +262,6 @@
       "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
       "date": "2026-12-22T19:00:00+00:00",
       "source": "OpenAI Blog",
-      "lang": "en",
-      "category": "Research",
-      "priority": 1
-    },
-    {
-      "id": "3dfa03991d16",
-      "title": "Bringing real-time security oversight to AI agents",
-      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
-      "summary": "An early assessment of Google DeepMind’s built-in security oversight agent.",
-      "date": "2026-12-22T14:02:46+00:00",
-      "source": "Google DeepMind",
       "lang": "en",
       "category": "Research",
       "priority": 1
