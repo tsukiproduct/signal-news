@@ -1,33 +1,9 @@
 {
-  "updated_at": "2027-01-02T02:25:29.189606+00:00",
-  "fetched_at": "2027-01-02T02:21:19.221398+00:00",
+  "updated_at": "2027-01-02T11:16:08.796507+00:00",
+  "fetched_at": "2027-01-02T11:14:50.304663+00:00",
   "total": 32,
   "curated": true,
   "items": [
-    {
-      "id": "e7af0f2d43f2",
-      "title": "無料でAIエージェントの利用先を定額プラン・割安API・無料枠の3段階で自動切り替えしトークン消費も抑えて作業を止めずに続けられるオープンソースのAIルーター「9Router」、40以上のプロバイダーに対応しセルフホストも可能",
-      "url": "https://gigazine.net/news/20270101-9router/",
-      "summary": "Claude CodeやCodexなどのAIコーディングエージェントで開発を進めていると利用上限に達して作業が止まったりAPI利用料がかさんだりすることがあります。そこで既存の定額プラン・割安API・無料枠の3段階を自動で切り替え、AIとのやり取りで消費する処理単位のトークンも公称で20％から65％抑えられる、MITライセンスの無料オープンソースAIルーターが「9Router」です。続きを読む...",
-      "date": "2027-01-01T09:00:00+00:00",
-      "source": "Gigazine",
-      "lang": "ja",
-      "category": "Tech",
-      "priority": 2,
-      "score": 9,
-      "reason": "Concrete, immediately usable open-source tool that directly reduces cost/quota pain for target users.",
-      "summary_ja": "MITライセンスの「9Router」がリリース。定額プラン・割安API・無料枠の3段階を自動切替し、トークン消費を20-65%削減。Claude CodeやCodex利用時の上限・コスト問題を解消、セルフホスト可能。",
-      "title_ja": "オープンソースAIルーター「9Router」登場、40以上のプロバイダーを自動切替・トークン削減",
-      "title_en": "Open-source AI router \"9Router\" auto-switches 40+ providers, cuts tokens 20-65%",
-      "summary_en": "MIT-licensed \"9Router\" released: auto-switches between flat-rate, cheap API, and free tiers across 40+ providers, cutting token use 20-65%. Solves quota/cost limits for Claude Code/Codex users; self-hostable.",
-      "useful_for_ja": "AIコーディングエージェントを多用する開発者、APIコストを抑えたい個人・小規模チーム",
-      "useful_for_en": "Developers heavily using AI coding agents; individuals/small teams wanting to cut API costs",
-      "try_next_ja": "GitHubでリポジトリをクローンし、ローカルで9Routerを起動。手持ちのAPIキーを設定してClaude Codeから接続テスト。",
-      "try_next_en": "Clone the GitHub repo, run 9Router locally, add your API keys, and point Claude Code at it for a test.",
-      "caveat_ja": "抜粋に具体的な対応プロバイダー一覧や設定手順、ベンチマーク詳細なし。公式ドキュメントで確認必要。",
-      "caveat_en": "Excerpt lacks full provider list, setup steps, benchmark details. Check official docs.",
-      "translation_status": "machine"
-    },
     {
       "id": "84e64b8c45ed",
       "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
@@ -269,6 +245,20 @@
       "translation_status": "machine"
     },
     {
+      "id": "b5643f1bccd4",
+      "title": "あなたの子どもはオープンソースAIのハッカーですか？",
+      "url": "https://gigazine.net/news/20270102-opensource-ai-hacker/",
+      "summary": "AIを取り巻く現代の問題を風刺した、「子どもがオープンソースAIハッカーになる兆候」をまとめた「Is your son an open source AI hacker？(あなたの息子はオープンソースAIのハッカーですか？)」というサイトが話題を集めています。続きを読む...",
+      "date": "2027-01-02T10:00:00+00:00",
+      "source": "Gigazine",
+      "lang": "ja",
+      "category": "Tech",
+      "priority": 2,
+      "score": 5,
+      "reason": "未評価",
+      "summary_ja": "AIを取り巻く現代の問題を風刺した、「子どもがオープンソースAIハッカーになる兆候」をまとめた「Is your son an open source AI hacker？(あなたの息子はオープンソースAIのハッカーですか？)」というサイトが話題を集めています。続きを読む..."
+    },
+    {
       "id": "20a19a1c8daf",
       "title": "2026 in LLMs: The year of tools in a loop",
       "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
@@ -311,20 +301,6 @@
       "summary_ja": "Anthropic said it \"unintentionally\" sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years. In an update on Friday, Anthropic wrote that \"Sift doesn't need all this data, and we shouldn't"
     },
     {
-      "id": "ed60f57accea",
-      "title": "「Grok 5」のベータ版がリリースされる、Claude Opus 5.6やGPT-6.3 Astraと競る性能でコスパ良好",
-      "url": "https://gigazine.net/news/20270101-grok-5-beta/",
-      "summary": "SpaceX Super Intelligence(SpaceXSI)がAIモデル「Grok 5」を現地時間の2026年12月31日に発表しました。OpenAIやAnthropicのフラッグシップモデルと競合する性能を備えており、記事作成時点ではベータ版として一部のユーザーに提供されています。続きを読む...",
-      "date": "2027-01-01T06:54:00+00:00",
-      "source": "Gigazine",
-      "lang": "ja",
-      "category": "Tech",
-      "priority": 2,
-      "score": 5,
-      "reason": "未評価",
-      "summary_ja": "SpaceX Super Intelligence(SpaceXSI)がAIモデル「Grok 5」を現地時間の2026年12月31日に発表しました。OpenAIやAnthropicのフラッグシップモデルと競合する性能を備えており、記事作成時点ではベータ版として一部のユーザーに提供されています。続きを読む..."
-    },
-    {
       "id": "6399d2c29093",
       "title": "AI is coming up with math that even experts find strange",
       "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
@@ -365,6 +341,20 @@
       "score": 5,
       "reason": "未評価",
       "summary_ja": ""
+    },
+    {
+      "id": "506c81d47683",
+      "title": "2026: a year in art on The Verge",
+      "url": "https://www.theverge.com/tech/1063368/art-2026-best",
+      "summary": "2026 has been the year of the great data center backlash, the 50th anniversary of Apple, pervert glasses, Mayor Mamdani, and seemingly new AI shake-ups and nonsense every day. We collaborated across The Verge to create a 3D-printed Gadsden snake for ",
+      "date": "2026-12-30T16:18:28+00:00",
+      "source": "The Verge",
+      "lang": "en",
+      "category": "Tech",
+      "priority": 2,
+      "score": 5,
+      "reason": "未評価",
+      "summary_ja": "2026 has been the year of the great data center backlash, the 50th anniversary of Apple, pervert glasses, Mayor Mamdani, and seemingly new AI shake-ups and nonsense every day. We collaborated across The Verge to create a 3D-printed Gadsden snake for "
     },
     {
       "id": "05f2e87fce12",
