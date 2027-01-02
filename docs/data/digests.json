@@ -1,6 +1,19 @@
 {
   "articles": [
     {
+      "id": "2027-01-02_afternoon-ai-router-cost-and-finance-ai",
+      "date": "2027-01-02",
+      "file_key": "2027-01-02_afternoon",
+      "title": "AI利用コスト最適化と金融特化AIの現在地",
+      "summary": "定額・API・無料枠を自動で切り替える9Routerや、金融特化型ChatGPTの更新など、コストと専門性を両立させるAI活用の動きを整理します。",
+      "tags": [
+        "AIルーター",
+        "ローカルLLM",
+        "AIセキュリティ"
+      ],
+      "slug": "ai-router-cost-and-finance-ai"
+    },
+    {
       "id": "2027-01-01_evening-ai-router-9router-local-llm-guide",
       "date": "2027-01-01",
       "file_key": "2027-01-01_evening",
@@ -409,20 +422,7 @@
         "Cloudflare"
       ],
       "slug": "ai-news-weekly-logistics-models"
-    },
-    {
-      "id": "2026-10-27_evening-gpt6-1-terra-deepseek-v4-1",
-      "date": "2026-10-27",
-      "file_key": "2026-10-27_evening",
-      "title": "GPT‑6.1 TerraとDeepSeek V4.1が登場",
-      "summary": "OpenAIの高速AIモデルGPT-6.1 Terra、DeepSeek V4.1 FlashがCloudflare Workersで利用可能に。",
-      "tags": [
-        "AIモデル",
-        "高速推論",
-        "ビジネス活用"
-      ],
-      "slug": "gpt6-1-terra-deepseek-v4-1"
     }
   ],
-  "updated_at": "2027-01-01T12:28:44.504238+00:00"
+  "updated_at": "2027-01-02T02:26:14.798152+00:00"
 }
